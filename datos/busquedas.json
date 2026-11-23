@@ -1,6 +1,6 @@
 {
  "_nota": "Última búsqueda de cada obra en las fuentes lentas (id: el encontrado, o null). La usa scripts/actualizar.py para no repetirlas cada semana; la página no la lee.",
- "generado": "2026-11-19",
+ "generado": "2026-11-23",
  "arxiv": {
   "10.1007/978-3-030-19432-1_7": {
    "fecha": "2026-11-18",

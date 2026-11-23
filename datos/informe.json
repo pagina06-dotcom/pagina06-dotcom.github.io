@@ -1,19 +1,19 @@
 {
- "generado": "2026-11-19",
- "inicio": "2026-11-19T15:01:56+00:00",
- "duracion_s": 158,
+ "generado": "2026-11-23",
+ "inicio": "2026-11-23T07:16:29+00:00",
+ "duracion_s": 151,
  "donde": "GitHub Actions",
  "modo": "completo",
  "etapas": [
   {
    "n": "ORCID: obras, formación y cargos",
-   "s": 1.7,
+   "s": 0.9,
    "r": "114 obras"
   },
   {
    "n": "OpenAlex: perfil y obras",
-   "s": 1.2,
-   "r": "84 obras, 968 citas"
+   "s": 1.1,
+   "r": "84 obras, 977 citas"
   },
   {
    "n": "Unión de ORCID y OpenAlex",
@@ -22,17 +22,17 @@
   },
   {
    "n": "Recuperación de citas (obras solo en ORCID)",
-   "s": 10.3,
-   "r": "5 recuperadas (147 citas), 5 duplicadas unidas"
+   "s": 8.0,
+   "r": "5 recuperadas (151 citas), 5 duplicadas unidas"
   },
   {
    "n": "Sellos: Crossref y DataCite",
-   "s": 18.8,
+   "s": 15.7,
    "r": "70 sellos de Crossref · 9 sellos de DataCite"
   },
   {
    "n": "Sellos: Semantic Scholar y DBLP",
-   "s": 110.6,
+   "s": 108.2,
    "r": "79 sellos de Semantic Scholar · 44 sellos de DBLP"
   },
   {
@@ -47,12 +47,12 @@
   },
   {
    "n": "Obras sin DOI: revisión en Crossref",
-   "s": 15.0,
+   "s": 16.2,
    "r": "8 revisadas"
   },
   {
    "n": "Perfil: cifras, coautores y afiliaciones",
-   "s": 0.7,
+   "s": 0.4,
    "r": "12 afiliaciones"
   }
  ],
@@ -60,27 +60,27 @@
   {
    "fuente": "Semantic Scholar",
    "n": 17,
-   "s": 45.4
+   "s": 41.0
   },
   {
    "fuente": "Crossref",
    "n": 92,
-   "s": 28.2
+   "s": 26.2
   },
   {
    "fuente": "OpenAlex",
    "n": 24,
-   "s": 7.9
+   "s": 5.4
   },
   {
    "fuente": "DataCite",
    "n": 9,
-   "s": 4.3
+   "s": 4.4
   },
   {
    "fuente": "ORCID",
    "n": 7,
-   "s": 1.7
+   "s": 0.9
   }
  ],
  "memoria": {
@@ -95,11 +95,71 @@
  },
  "cambios": {
   "desde": "2026-11-19",
-  "cifras": {},
+  "cifras": {
+   "cites": [
+    968,
+    977
+   ],
+   "cites_recuperadas": [
+    147,
+    151
+   ]
+  },
   "obras_nuevas": [],
   "obras_quitadas": [],
-  "citas": [],
-  "obras_con_citas_nuevas": 0,
+  "citas": [
+   {
+    "t": "Goal Directedness, Chemical Organizations, and Cybernetic Mechanisms",
+    "antes": 25,
+    "ahora": 30
+   },
+   {
+    "t": "Entangled cognition in immersive learning experience",
+    "antes": 27,
+    "ahora": 30
+   },
+   {
+    "t": "From STEM to STEAM: An Enactive and Ecological Continuum",
+    "antes": 72,
+    "ahora": 75
+   },
+   {
+    "t": "New fundamental evidence of non-classical structure in the combination of natural concepts",
+    "antes": 52,
+    "ahora": 54
+   },
+   {
+    "t": "Modeling Human Decision-Making: An Overview of the Brussels Quantum Approach",
+    "antes": 32,
+    "ahora": 33
+   },
+   {
+    "t": "Spin and Wind Directions I: Identifying Entanglement in Nature and Cognition",
+    "antes": 32,
+    "ahora": 33
+   },
+   {
+    "t": "Reaction Networks as a Language for Systemic Modeling: Fundamentals and Examples",
+    "antes": 32,
+    "ahora": 33
+   },
+   {
+    "t": "Testing Quantum Models of Conjunction Fallacy on the World Wide Web",
+    "antes": 18,
+    "ahora": 19
+   },
+   {
+    "t": "Quantum Structure in Cognition and the Foundations of Human Reasoning",
+    "antes": 30,
+    "ahora": 31
+   },
+   {
+    "t": "Cycles and the Qualitative Evolution of Chemical Systems",
+    "antes": 45,
+    "ahora": 46
+   }
+  ],
+  "obras_con_citas_nuevas": 10,
   "sellos": {}
  },
  "manual": {

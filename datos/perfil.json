@@ -1,12 +1,12 @@
 {
- "generado": "2026-11-19",
+ "generado": "2026-11-23",
  "stats": {
   "works": 95,
-  "cites": 968,
+  "cites": 977,
   "h": 20,
   "i10": 30,
   "works_openalex": 88,
-  "cites_recuperadas": 147
+  "cites_recuperadas": 151
  },
  "por_anio": [
   [
@@ -168,8 +168,8 @@
    "ciudad": "Santiago",
    "pais": "Chile",
    "ll": [
-    -33.44749450683594,
-    -70.65763854980469
+    -33.45694,
+    -70.64827
    ],
    "ror": "https://ror.org/04bpsn575",
    "anios": [

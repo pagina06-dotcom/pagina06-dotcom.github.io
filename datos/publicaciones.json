@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-19",
+ "generado": "2026-11-23",
  "obras": [
   {
    "id": "10.1504/ijscor.2026.154981",
@@ -468,7 +468,7 @@
    "id": "10.1177/10597123231183996",
    "t": "Entangled cognition in immersive learning experience",
    "y": 2023,
-   "c": 27,
+   "c": 30,
    "v": "Adaptive Behavior",
    "vtipo": "journal",
    "ty": "article",
@@ -680,7 +680,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "revista",
     "id": null,
-    "fecha": "2026-11-19",
+    "fecha": "2026-11-23",
     "comprobar": "https://api.crossref.org/journals?rows=20&query=Constructivist%20Foundations",
     "cr": null
    }
@@ -709,7 +709,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "revista",
     "id": null,
-    "fecha": "2026-11-19",
+    "fecha": "2026-11-23",
     "comprobar": "https://api.crossref.org/journals?rows=20&query=Constructivist%20Foundations",
     "cr": null
    }
@@ -738,7 +738,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "revista",
     "id": "ISSN 1782-348X",
-    "fecha": "2026-11-19",
+    "fecha": "2026-11-23",
     "comprobar": "https://api.crossref.org/journals/1782-348X",
     "cr": null
    }
@@ -767,7 +767,7 @@
     "estado": "fuente_con_doi",
     "tipo": "revista",
     "id": null,
-    "fecha": "2026-11-19",
+    "fecha": "2026-11-23",
     "comprobar": "https://api.crossref.org/journals?rows=20&query=REVISTA%20DE%20MODELAMIENTO%20MATEM%C3%81TICO%20DE%20SISTEMAS%20BIOL%C3%93GICOS",
     "cr": {
      "t": "Revista de modelamiento matemático de sistemas biológicos",
@@ -869,7 +869,7 @@
    "id": "10.3389/feduc.2021.709560",
    "t": "From STEM to STEAM: An Enactive and Ecological Continuum",
    "y": 2021,
-   "c": 72,
+   "c": 75,
    "v": "Frontiers in Education",
    "vtipo": "journal",
    "ty": "article",
@@ -907,7 +907,7 @@
    "id": "10.3390/e23081039",
    "t": "Goal Directedness, Chemical Organizations, and Cybernetic Mechanisms",
    "y": 2021,
-   "c": 25,
+   "c": 30,
    "v": "Entropy",
    "vtipo": "journal",
    "ty": "article",
@@ -1891,7 +1891,7 @@
     "estado": "crossref_tiene",
     "doi": "10.1007/s10699-019-09639-y",
     "en": "Foundations of Science",
-    "fecha": "2026-11-19",
+    "fecha": "2026-11-23",
     "comprobar": "https://doi.org/10.1007/s10699-019-09639-y",
     "cr": {
      "t": "The Complexity–Stability Debate, Chemical Organization Theory, and the Identification of Non-classical Structures in Ecology",
@@ -1956,7 +1956,7 @@
    "id": "10.1007/s10699-018-9559-x",
    "t": "Modeling Human Decision-Making: An Overview of the Brussels Quantum Approach",
    "y": 2018,
-   "c": 32,
+   "c": 33,
    "v": "Foundations of Science",
    "vtipo": "journal",
    "ty": "article",
@@ -2216,7 +2216,7 @@
    "id": "10.1007/s10699-017-9528-9",
    "t": "Spin and Wind Directions I: Identifying Entanglement in Nature and Cognition",
    "y": 2018,
-   "c": 32,
+   "c": 33,
    "v": "Foundations of Science",
    "vtipo": "journal",
    "ty": "article",
@@ -2262,7 +2262,7 @@
    "id": "10.3390/systems5010011",
    "t": "Reaction Networks as a Language for Systemic Modeling: Fundamentals and Examples",
    "y": 2017,
-   "c": 32,
+   "c": 33,
    "v": "Systems",
    "vtipo": "journal",
    "ty": "article",
@@ -2519,7 +2519,7 @@
    "id": "10.1007/s10773-017-3288-8",
    "t": "Testing Quantum Models of Conjunction Fallacy on the World Wide Web",
    "y": 2017,
-   "c": 18,
+   "c": 19,
    "v": "International Journal of Theoretical Physics",
    "vtipo": "journal",
    "ty": "article",
@@ -2571,7 +2571,7 @@
    "id": "10.1098/rsta.2015.0095",
    "t": "New fundamental evidence of non-classical structure in the combination of natural concepts",
    "y": 2016,
-   "c": 52,
+   "c": 54,
    "v": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
    "vtipo": "journal",
    "ty": "article",
@@ -2645,7 +2645,7 @@
    },
    "sin_doi": {
     "estado": "sin_resultado",
-    "fecha": "2026-11-19"
+    "fecha": "2026-11-23"
    }
   },
   {
@@ -2674,7 +2674,7 @@
    },
    "sin_doi": {
     "estado": "sin_resultado",
-    "fecha": "2026-11-19"
+    "fecha": "2026-11-23"
    }
   },
   {
@@ -2725,7 +2725,7 @@
    "id": "10.1007/s10773-015-2717-9",
    "t": "Quantum Structure in Cognition and the Foundations of Human Reasoning",
    "y": 2015,
-   "c": 30,
+   "c": 31,
    "v": "International Journal of Theoretical Physics",
    "vtipo": "journal",
    "ty": "article",
@@ -3154,7 +3154,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "libro",
     "id": "ISBN 978-956-9409-01-1",
-    "fecha": "2026-11-19",
+    "fecha": "2026-11-23",
     "comprobar": "https://api.crossref.org/works?rows=1&select=container-title,publisher&filter=isbn:978-956-9409-01-1",
     "cr": null
    }
@@ -3413,7 +3413,7 @@
    "id": "10.1371/journal.pone.0045772",
    "t": "Cycles and the Qualitative Evolution of Chemical Systems",
    "y": 2012,
-   "c": 45,
+   "c": 46,
    "v": "PLoS ONE",
    "vtipo": "journal",
    "ty": "article",
