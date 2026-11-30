@@ -227,5 +227,11 @@
   "perfiles": "2026-10-19",
   "premios": "2026-10-19",
   "proyectos": "2026-10-19"
+ },
+ "reintento_s2": {
+  "fecha": "2026-11-30",
+  "s": 178,
+  "estado": "ok",
+  "sellos": 77
  }
 }

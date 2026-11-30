@@ -24,16 +24,16 @@
    "resultado": 9
   },
   "s2": {
-   "estado": "espera",
+   "estado": "ok",
    "fecha": "2026-11-30",
-   "resultado": "HTTP 429: demasiadas consultas",
-   "reintento": true
+   "resultado": 77,
+   "sin_revisar": 1
   },
   "dblp": {
-   "estado": "espera",
+   "estado": "ok",
    "fecha": "2026-11-30",
-   "resultado": "HTTP 429: demasiadas consultas",
-   "reintento": true
+   "resultado": 44,
+   "sin_revisar": 1
   },
   "zbmath": {
    "estado": "ok",
