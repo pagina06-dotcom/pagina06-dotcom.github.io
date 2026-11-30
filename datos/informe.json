@@ -1,39 +1,39 @@
 {
- "generado": "2026-11-23",
- "inicio": "2026-11-23T07:16:29+00:00",
- "duracion_s": 151,
+ "generado": "2026-11-30",
+ "inicio": "2026-11-30T07:17:48+00:00",
+ "duracion_s": 94,
  "donde": "GitHub Actions",
  "modo": "completo",
  "etapas": [
   {
    "n": "ORCID: obras, formación y cargos",
-   "s": 0.9,
+   "s": 1.2,
    "r": "114 obras"
   },
   {
    "n": "OpenAlex: perfil y obras",
    "s": 1.1,
-   "r": "84 obras, 977 citas"
+   "r": "82 obras, 941 citas"
   },
   {
    "n": "Unión de ORCID y OpenAlex",
    "s": 0.0,
-   "r": "100 obras (21 solo en ORCID)"
+   "r": "98 obras (21 solo en ORCID)"
   },
   {
    "n": "Recuperación de citas (obras solo en ORCID)",
-   "s": 8.0,
-   "r": "5 recuperadas (151 citas), 5 duplicadas unidas"
+   "s": 8.9,
+   "r": "5 recuperadas (147 citas), 5 duplicadas unidas"
   },
   {
    "n": "Sellos: Crossref y DataCite",
-   "s": 15.7,
-   "r": "70 sellos de Crossref · 9 sellos de DataCite"
+   "s": 17.5,
+   "r": "68 sellos de Crossref · 9 sellos de DataCite"
   },
   {
    "n": "Sellos: Semantic Scholar y DBLP",
-   "s": 108.2,
-   "r": "79 sellos de Semantic Scholar · 44 sellos de DBLP"
+   "s": 42.5,
+   "r": "Semantic Scholar: espera · DBLP: espera"
   },
   {
    "n": "Sellos: zbMATH Open",
@@ -42,125 +42,181 @@
   },
   {
    "n": "Sellos: arXiv",
-   "s": 0.0,
+   "s": 8.3,
    "r": "34 sellos de arXiv"
   },
   {
    "n": "Obras sin DOI: revisión en Crossref",
-   "s": 16.2,
+   "s": 14.5,
    "r": "8 revisadas"
   },
   {
    "n": "Perfil: cifras, coautores y afiliaciones",
    "s": 0.4,
-   "r": "12 afiliaciones"
+   "r": "11 afiliaciones"
   }
  ],
  "consultas": [
   {
    "fuente": "Semantic Scholar",
-   "n": 17,
-   "s": 41.0
+   "n": 1,
+   "s": 42.5
   },
   {
    "fuente": "Crossref",
-   "n": 92,
-   "s": 26.2
+   "n": 90,
+   "s": 26.6
   },
   {
    "fuente": "OpenAlex",
    "n": 24,
-   "s": 5.4
+   "s": 6.2
   },
   {
    "fuente": "DataCite",
    "n": 9,
-   "s": 4.4
+   "s": 4.1
+  },
+  {
+   "fuente": "arXiv",
+   "n": 2,
+   "s": 2.1
   },
   {
    "fuente": "ORCID",
    "n": 7,
-   "s": 0.9
+   "s": 1.2
   }
  ],
  "memoria": {
   "zbmath": {
    "consultadas": 0,
-   "de_memoria": 79
+   "de_memoria": 77
   },
   "arxiv": {
-   "consultadas": 0,
-   "de_memoria": 64
+   "consultadas": 2,
+   "de_memoria": 62
   }
  },
  "cambios": {
-  "desde": "2026-11-19",
+  "desde": "2026-11-23",
   "cifras": {
+   "works": [
+    95,
+    93
+   ],
    "cites": [
-    968,
-    977
+    977,
+    941
+   ],
+   "i10": [
+    30,
+    27
    ],
    "cites_recuperadas": [
-    147,
-    151
+    151,
+    147
    ]
   },
   "obras_nuevas": [],
-  "obras_quitadas": [],
+  "obras_quitadas": [
+   {
+    "t": "Artificial Chemistry Model as a Language for Artistic Creation",
+    "y": 2021
+   },
+   {
+    "t": "Modelo de Química Artificial como linguagem de criação artística",
+    "y": 2021
+   }
+  ],
   "citas": [
    {
-    "t": "Goal Directedness, Chemical Organizations, and Cybernetic Mechanisms",
-    "antes": 25,
-    "ahora": 30
+    "t": "A Non-Phylogenetic Conceptual Network Architecture for Organizing Classes of Material Artifacts into Cultural Lineages",
+    "antes": 19,
+    "ahora": 10
+   },
+   {
+    "t": "Chemical Organization Theory as a modeling framework for self-organization, autopoiesis and resilience",
+    "antes": 17,
+    "ahora": 11
+   },
+   {
+    "t": "Meaning–Focused and Quantum–Inspired Information Retrieval",
+    "antes": 8,
+    "ahora": 3
+   },
+   {
+    "t": "A Conceptual Network-Based Approach to Inferring the Cultural Evolutionary History of the Baltic Psaltery",
+    "antes": 13,
+    "ahora": 9
    },
    {
     "t": "Entangled cognition in immersive learning experience",
-    "antes": 27,
-    "ahora": 30
+    "antes": 30,
+    "ahora": 33
    },
    {
-    "t": "From STEM to STEAM: An Enactive and Ecological Continuum",
-    "antes": 72,
-    "ahora": 75
+    "t": "Goal Directedness, Chemical Organizations, and Cybernetic Mechanisms",
+    "antes": 30,
+    "ahora": 27
+   },
+   {
+    "t": "A decomposition theorem in chemical organizations",
+    "antes": 12,
+    "ahora": 9
+   },
+   {
+    "t": "Preface of the Special Issue International Symposium “Worlds of Entanglement”",
+    "antes": 5,
+    "ahora": 3
+   },
+   {
+    "t": "Context and Interference Effects in the Combinations of Natural Concepts",
+    "antes": 10,
+    "ahora": 8
    },
    {
     "t": "New fundamental evidence of non-classical structure in the combination of natural concepts",
-    "antes": 52,
-    "ahora": 54
+    "antes": 54,
+    "ahora": 52
    },
    {
-    "t": "Modeling Human Decision-Making: An Overview of the Brussels Quantum Approach",
-    "antes": 32,
-    "ahora": 33
+    "t": "Quantum Structure in Cognition: Fundamentals and Applications",
+    "antes": 22,
+    "ahora": 20
    },
    {
-    "t": "Spin and Wind Directions I: Identifying Entanglement in Nature and Cognition",
-    "antes": 32,
-    "ahora": 33
+    "t": "Chemical Organization Theory as a General Modeling Framework for Self-Sustaining Systems",
+    "antes": 6,
+    "ahora": 7
    },
    {
-    "t": "Reaction Networks as a Language for Systemic Modeling: Fundamentals and Examples",
-    "antes": 32,
-    "ahora": 33
+    "t": "Complexity and Evolution",
+    "antes": 2,
+    "ahora": 1
    },
    {
-    "t": "Testing Quantum Models of Conjunction Fallacy on the World Wide Web",
-    "antes": 18,
-    "ahora": 19
+    "t": "Modelling Worldviews as Stable Metabolisms",
+    "antes": 6,
+    "ahora": 5
    },
    {
-    "t": "Quantum Structure in Cognition and the Foundations of Human Reasoning",
-    "antes": 30,
-    "ahora": 31
-   },
-   {
-    "t": "Cycles and the Qualitative Evolution of Chemical Systems",
-    "antes": 45,
-    "ahora": 46
+    "t": "An Analytic Framework for Systems Resilience Based on Reaction Networks",
+    "antes": 5,
+    "ahora": 4
    }
   ],
-  "obras_con_citas_nuevas": 10,
-  "sellos": {}
+  "obras_con_citas_nuevas": 31,
+  "sellos": {
+   "crossref": [
+    70,
+    68
+   ],
+   "s2": [
+    79,
+    77
+   ]
+  }
  },
  "manual": {
   "escritos": "2026-10-19",

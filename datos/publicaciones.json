@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-23",
+ "generado": "2026-11-30",
  "obras": [
   {
    "id": "10.1504/ijscor.2026.154981",
@@ -161,7 +161,7 @@
    "t": "Synergy and Complementarity: The Generative Basis of Chemical Organizations",
    "y": 2026,
    "c": 0,
-   "v": "arXiv (Cornell University)",
+   "v": "arXiv",
    "vtipo": "repository",
    "ty": "preprint",
    "doi": "10.48550/arxiv.2608.03541",
@@ -346,7 +346,7 @@
    "id": "10.3390/systems12040111",
    "t": "Chemical Organization Theory as a General Modeling Framework for Self-Sustaining Systems",
    "y": 2024,
-   "c": 6,
+   "c": 7,
    "v": "Systems",
    "vtipo": "journal",
    "ty": "article",
@@ -388,7 +388,7 @@
    "t": "Analyizing the Conjunction Fallacy as a Fact",
    "y": 2024,
    "c": 0,
-   "v": "arXiv (Cornell University)",
+   "v": "arXiv",
    "vtipo": "repository",
    "ty": "preprint",
    "doi": "10.48550/arxiv.2402.13615",
@@ -418,11 +418,11 @@
      "venue": "arXiv.org",
      "cites": 1
     },
-    "arxiv": {
-     "id": "2402.13615"
-    },
     "dblp": {
      "id": "journals/corr/abs-2402-13615"
+    },
+    "arxiv": {
+     "id": "2402.13615"
     }
    }
   },
@@ -468,7 +468,7 @@
    "id": "10.1177/10597123231183996",
    "t": "Entangled cognition in immersive learning experience",
    "y": 2023,
-   "c": 30,
+   "c": 33,
    "v": "Adaptive Behavior",
    "vtipo": "journal",
    "ty": "article",
@@ -583,10 +583,43 @@
    }
   },
   {
+   "id": "10.1007/978-3-031-41862-4_8",
+   "t": "Analysing the Conjunction Fallacy as a Fact",
+   "y": 2023,
+   "c": 1,
+   "v": "STEAM-H: Science, Technology, Engineering, Agriculture, Mathematics & Health",
+   "vtipo": "book series",
+   "ty": "book-chapter",
+   "doi": "10.1007/978-3-031-41862-4_8",
+   "au": [
+    "Tomás Veloz",
+    "Olha Sobetska"
+   ],
+   "n": 2,
+   "temas": [
+    "Decision-Making and Behavioral Economics",
+    "Clinical Reasoning and Diagnostic Skills",
+    "Cognitive Science and Education Research"
+   ],
+   "oa": "W4390119276",
+   "fuentes": [
+    "openalex",
+    "orcid"
+   ],
+   "linea": "qc",
+   "linea_estado": "sugerida",
+   "oculta": false,
+   "vf": {
+    "crossref": {
+     "venue": "STEAM-H: Science, Technology, Engineering, Agriculture, Mathematics &amp; Health"
+    }
+   }
+  },
+  {
    "id": "10.3390/e25020286",
    "t": "Complexity and Evolution",
    "y": 2023,
-   "c": 2,
+   "c": 1,
    "v": "Entropy",
    "vtipo": "journal",
    "ty": "editorial",
@@ -624,39 +657,6 @@
    }
   },
   {
-   "id": "10.1007/978-3-031-41862-4_8",
-   "t": "Analysing the Conjunction Fallacy as a Fact",
-   "y": 2023,
-   "c": 1,
-   "v": "STEAM-H: Science, Technology, Engineering, Agriculture, Mathematics & Health",
-   "vtipo": "book series",
-   "ty": "book-chapter",
-   "doi": "10.1007/978-3-031-41862-4_8",
-   "au": [
-    "Tomás Veloz",
-    "Olha Sobetska"
-   ],
-   "n": 2,
-   "temas": [
-    "Decision-Making and Behavioral Economics",
-    "Clinical Reasoning and Diagnostic Skills",
-    "Cognitive Science and Education Research"
-   ],
-   "oa": "W4390119276",
-   "fuentes": [
-    "openalex",
-    "orcid"
-   ],
-   "linea": "qc",
-   "linea_estado": "sugerida",
-   "oculta": false,
-   "vf": {
-    "crossref": {
-     "venue": "STEAM-H: Science, Technology, Engineering, Agriculture, Mathematics &amp; Health"
-    }
-   }
-  },
-  {
    "id": "orcid:166333869",
    "t": "Random Walks on Structures, Autopoiesis and Meta-learning",
    "y": 2023,
@@ -680,7 +680,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "revista",
     "id": null,
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-30",
     "comprobar": "https://api.crossref.org/journals?rows=20&query=Constructivist%20Foundations",
     "cr": null
    }
@@ -709,7 +709,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "revista",
     "id": null,
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-30",
     "comprobar": "https://api.crossref.org/journals?rows=20&query=Constructivist%20Foundations",
     "cr": null
    }
@@ -738,7 +738,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "revista",
     "id": "ISSN 1782-348X",
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-30",
     "comprobar": "https://api.crossref.org/journals/1782-348X",
     "cr": null
    }
@@ -767,7 +767,7 @@
     "estado": "fuente_con_doi",
     "tipo": "revista",
     "id": null,
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-30",
     "comprobar": "https://api.crossref.org/journals?rows=20&query=REVISTA%20DE%20MODELAMIENTO%20MATEM%C3%81TICO%20DE%20SISTEMAS%20BIOL%C3%93GICOS",
     "cr": {
      "t": "Revista de modelamiento matemático de sistemas biológicos",
@@ -829,7 +829,7 @@
    "id": "10.3390/e24101476",
    "t": "Modelling Worldviews as Stable Metabolisms",
    "y": 2022,
-   "c": 6,
+   "c": 5,
    "v": "Entropy",
    "vtipo": "journal",
    "ty": "article",
@@ -907,7 +907,7 @@
    "id": "10.3390/e23081039",
    "t": "Goal Directedness, Chemical Organizations, and Cybernetic Mechanisms",
    "y": 2021,
-   "c": 30,
+   "c": 27,
    "v": "Entropy",
    "vtipo": "journal",
    "ty": "article",
@@ -1064,7 +1064,7 @@
    "id": "oa:W3215694212",
    "t": "An Analytic Framework for Systems Resilience Based on Reaction Networks",
    "y": 2021,
-   "c": 5,
+   "c": 4,
    "v": "Complexity",
    "vtipo": "journal",
    "ty": "article",
@@ -1097,7 +1097,7 @@
    "id": "10.1007/s10699-021-09785-2",
    "t": "Preface of the Special Issue: International Symposium “Worlds of Entanglement” - Second Part",
    "y": 2021,
-   "c": 3,
+   "c": 2,
    "v": "Foundations of Science",
    "vtipo": "journal",
    "ty": "editorial",
@@ -1178,44 +1178,8 @@
    }
   },
   {
-   "id": "10.24135/link2021.v2i1.160",
-   "t": "Artificial Chemistry Model as a Language for Artistic Creation",
-   "y": 2021,
-   "c": 0,
-   "v": "Link Symposium",
-   "vtipo": "conference",
-   "ty": "conference-paper",
-   "doi": "10.24135/link2021.v2i1.160",
-   "au": [
-    "Christian Jendreiko",
-    "Tomás Veloz"
-   ],
-   "n": 2,
-   "temas": [
-    "Music Technology and Sound Studies",
-    "Art, Technology, and Culture",
-    "Cellular Automata and Applications"
-   ],
-   "oa": "W4210317946",
-   "fuentes": [
-    "openalex"
-   ],
-   "linea": "cot",
-   "linea_estado": "sugerida",
-   "oculta": false,
-   "vf": {
-    "crossref": {
-     "venue": "Link Proceedings Collection"
-    },
-    "s2": {
-     "venue": "Link Symposium Abstracts 2020",
-     "cites": 0
-    }
-   }
-  },
-  {
    "id": "10.24135/link2021.v2i1.160.g238",
-   "t": "Modelo de química artificial como lenguaje para la creación artística",
+   "t": "Artificial Chemistry Model as a Language for Artistic Creation",
    "y": 2021,
    "c": 0,
    "v": "Link Symposium",
@@ -1224,51 +1188,16 @@
    "doi": "10.24135/link2021.v2i1.160.g238",
    "au": [
     "Christian Jendreiko",
-    "Tomás Veloz"
+    "Tomás Veloz",
+    "Marcos Mortensen Steagall"
    ],
-   "n": 2,
+   "n": 3,
    "temas": [
     "Music Technology and Sound Studies",
     "Art, Technology, and Culture",
     "Cellular Automata and Applications"
    ],
-   "oa": "W4285079499",
-   "fuentes": [
-    "openalex"
-   ],
-   "linea": "cot",
-   "linea_estado": "sugerida",
-   "oculta": false,
-   "vf": {
-    "crossref": {
-     "venue": "Link Proceedings Collection"
-    },
-    "s2": {
-     "venue": "LINK 2021 Conference Proceedings",
-     "cites": 0
-    }
-   }
-  },
-  {
-   "id": "10.24135/link2021.v2i1.160.g239",
-   "t": "Modelo de Química Artificial como linguagem de criação artística",
-   "y": 2021,
-   "c": 0,
-   "v": "Link Symposium",
-   "vtipo": "conference",
-   "ty": "conference-paper",
-   "doi": "10.24135/link2021.v2i1.160.g239",
-   "au": [
-    "Christian Jendreiko",
-    "Tomás Veloz"
-   ],
-   "n": 2,
-   "temas": [
-    "Music Technology and Sound Studies",
-    "Art, Technology, and Culture",
-    "Cellular Automata and Applications"
-   ],
-   "oa": "W4285079501",
+   "oa": "W4210317946",
    "fuentes": [
     "openalex"
    ],
@@ -1337,7 +1266,7 @@
    "doi": "10.1101/2020.06.10.20127613",
    "au": [
     "Tomás Veloz",
-    "P Maldonado",
+    "Pedro Maldonado",
     "Samuel Ropert",
     "César Ravello",
     "Soraya Mora",
@@ -1378,13 +1307,13 @@
    "t": "On the interplay between mobility and hospitalization capacity: The SEIRHUD model",
    "y": 2020,
    "c": 0,
-   "v": "arXiv (Cornell University)",
+   "v": "Europe PMC (PubMed Central)",
    "vtipo": "repository",
    "ty": "preprint",
    "doi": null,
    "au": [
     "Tomás Veloz",
-    "P Maldonado",
+    "Pedro Maldonado",
     "Samuel Ropert",
     "César Ravello",
     "Sevi Rodríguez Mora",
@@ -1417,7 +1346,7 @@
    "id": "10.1007/s10699-018-9557-z",
    "t": "On the Conceptuality Interpretation of Quantum and Relativity Theories",
    "y": 2020,
-   "c": 38,
+   "c": 37,
    "v": "Foundations of Science",
    "vtipo": "journal",
    "ty": "article",
@@ -1451,11 +1380,11 @@
      "venue": "Foundations of Science",
      "cites": 38
     },
-    "arxiv": {
-     "id": "1711.09668"
-    },
     "zbmath": {
      "id": "1490.81003"
+    },
+    "arxiv": {
+     "id": "1711.09668"
     }
    }
   },
@@ -1527,7 +1456,7 @@
    "id": "10.1140/epjp/i2019-12987-0",
    "t": "Quantum entanglement in physical and cognitive systems: A conceptual analysis and a general representation",
    "y": 2019,
-   "c": 54,
+   "c": 55,
    "v": "The European Physical Journal Plus",
    "vtipo": "journal",
    "ty": "article",
@@ -1602,11 +1531,11 @@
      "venue": "Foundations of Science",
      "cites": 19
     },
-    "arxiv": {
-     "id": "1911.08006"
-    },
     "zbmath": {
      "id": "1491.92135"
+    },
+    "arxiv": {
+     "id": "1911.08006"
     }
    }
   },
@@ -1656,10 +1585,58 @@
    }
   },
   {
+   "id": "10.1007/978-3-030-25913-6_1",
+   "t": "Modeling Meaning Associated with Documental Entities: Introducing the Brussels Quantum Approach",
+   "y": 2019,
+   "c": 3,
+   "v": "STEAM-H: Science, Technology, Engineering, Agriculture, Mathematics & Health",
+   "vtipo": "book series",
+   "ty": "book-chapter",
+   "doi": "10.1007/978-3-030-25913-6_1",
+   "au": [
+    "Diederik Aerts",
+    "Massimiliano Sassoli de Bianchi",
+    "Sandro Sozzo",
+    "Tomás Veloz"
+   ],
+   "n": 4,
+   "temas": [
+    "Quantum Mechanics and Applications",
+    "Cognitive Computing and Networks",
+    "Quantum Computing Algorithms and Architecture"
+   ],
+   "oa": "W2887491794",
+   "fuentes": [
+    "openalex",
+    "orcid"
+   ],
+   "linea": "qc",
+   "linea_estado": "sugerida",
+   "oculta": false,
+   "vf": {
+    "crossref": {
+     "venue": "STEAM-H: Science, Technology, Engineering, Agriculture, Mathematics &amp; Health"
+    },
+    "s2": {
+     "venue": "STEAM-H: Science, Technology, Engineering, Agriculture, Mathematics & Health",
+     "cites": 2
+    },
+    "dblp": {
+     "id": "journals/corr/abs-1808-03677"
+    },
+    "zbmath": {
+     "id": "1439.81007"
+    },
+    "arxiv": {
+     "id": "1808.03677"
+    }
+   }
+  },
+  {
    "id": "10.1007/s10699-019-09636-1",
    "t": "Preface of the Special Issue International Symposium “Worlds of Entanglement”",
    "y": 2019,
-   "c": 5,
+   "c": 3,
    "v": "Foundations of Science",
    "vtipo": "journal",
    "ty": "editorial",
@@ -1697,59 +1674,11 @@
    }
   },
   {
-   "id": "10.1007/978-3-030-25913-6_1",
-   "t": "Modeling Meaning Associated with Documental Entities: Introducing the Brussels Quantum Approach",
-   "y": 2019,
-   "c": 3,
-   "v": "STEAM-H: Science, Technology, Engineering, Agriculture, Mathematics & Health",
-   "vtipo": "book series",
-   "ty": "book-chapter",
-   "doi": "10.1007/978-3-030-25913-6_1",
-   "au": [
-    "Diederik Aerts",
-    "Massimiliano Sassoli de Bianchi",
-    "Sandro Sozzo",
-    "Tomás Veloz"
-   ],
-   "n": 4,
-   "temas": [
-    "Quantum Mechanics and Applications",
-    "Cognitive Computing and Networks",
-    "Quantum Computing Algorithms and Architecture"
-   ],
-   "oa": "W2887491794",
-   "fuentes": [
-    "openalex",
-    "orcid"
-   ],
-   "linea": "qc",
-   "linea_estado": "sugerida",
-   "oculta": false,
-   "vf": {
-    "crossref": {
-     "venue": "STEAM-H: Science, Technology, Engineering, Agriculture, Mathematics &amp; Health"
-    },
-    "s2": {
-     "venue": "STEAM-H: Science, Technology, Engineering, Agriculture, Mathematics & Health",
-     "cites": 2
-    },
-    "arxiv": {
-     "id": "1808.03677"
-    },
-    "dblp": {
-     "id": "journals/corr/abs-1808-03677"
-    },
-    "zbmath": {
-     "id": "1439.81007"
-    }
-   }
-  },
-  {
    "id": "10.48550/arxiv.1909.09708",
    "t": "Measuring Conceptual Entanglement in Collections of Documents",
    "y": 2019,
    "c": 0,
-   "v": "arXiv (Cornell University)",
+   "v": "arXiv",
    "vtipo": "repository",
    "ty": "preprint",
    "doi": "10.48550/arxiv.1909.09708",
@@ -1884,14 +1813,14 @@
      "cites": 19
     },
     "arxiv": {
-     "id": "1911.08006"
+     "id": "1911.08006v1"
     }
    },
    "sin_doi": {
     "estado": "crossref_tiene",
     "doi": "10.1007/s10699-019-09639-y",
     "en": "Foundations of Science",
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-30",
     "comprobar": "https://doi.org/10.1007/s10699-019-09639-y",
     "cr": {
      "t": "The Complexity–Stability Debate, Chemical Organization Theory, and the Identification of Non-classical Structures in Ecology",
@@ -1904,7 +1833,7 @@
    "id": "10.1016/j.tcs.2018.03.019",
    "t": "Towards a quantum World Wide Web",
    "y": 2018,
-   "c": 35,
+   "c": 34,
    "v": "Theoretical Computer Science",
    "vtipo": "journal",
    "ty": "article",
@@ -1941,14 +1870,14 @@
      "venue": "Theoretical Computer Science",
      "cites": 38
     },
-    "arxiv": {
-     "id": "1703.06642"
-    },
     "dblp": {
      "id": "journals/tcs/AertsABBDBSV18"
     },
     "zbmath": {
      "id": "1407.68052"
+    },
+    "arxiv": {
+     "id": "1703.06642"
     }
    }
   },
@@ -1989,11 +1918,11 @@
      "venue": "Foundations of Science",
      "cites": 31
     },
-    "arxiv": {
-     "id": "1807.11036"
-    },
     "zbmath": {
      "id": "1490.81002"
+    },
+    "arxiv": {
+     "id": "1807.11036"
     }
    }
   },
@@ -2124,14 +2053,14 @@
      "venue": "Probing the Meaning of Quantum Mechanics",
      "cites": 4
     },
-    "arxiv": {
-     "id": "1802.10448"
-    },
     "dblp": {
      "id": "journals/corr/abs-1802-10448"
     },
     "zbmath": {
      "id": "1414.81014"
+    },
+    "arxiv": {
+     "id": "1802.10448"
     }
    }
   },
@@ -2262,7 +2191,7 @@
    "id": "10.3390/systems5010011",
    "t": "Reaction Networks as a Language for Systemic Modeling: Fundamentals and Examples",
    "y": 2017,
-   "c": 33,
+   "c": 32,
    "v": "Systems",
    "vtipo": "journal",
    "ty": "article",
@@ -2347,7 +2276,7 @@
    "id": "10.3390/systems5020030",
    "t": "Reaction Networks as a Language for Systemic Modeling: On the Study of Structural Changes",
    "y": 2017,
-   "c": 13,
+   "c": 12,
    "v": "Systems",
    "vtipo": "journal",
    "ty": "article",
@@ -2384,10 +2313,56 @@
    }
   },
   {
+   "id": "10.1007/978-3-319-52289-0_7",
+   "t": "Quantum Cognition Beyond Hilbert Space: Fundamentals and Applications",
+   "y": 2017,
+   "c": 9,
+   "v": "Lecture notes in computer science",
+   "vtipo": "book series",
+   "ty": "conference-paper",
+   "doi": "10.1007/978-3-319-52289-0_7",
+   "au": [
+    "Diederik Aerts",
+    "Lyneth Beltran",
+    "Massimiliano Sassoli de Bianchi",
+    "Sandro Sozzo",
+    "Tomás Veloz"
+   ],
+   "n": 5,
+   "temas": [
+    "Quantum Mechanics and Applications",
+    "Cognitive Science and Education Research",
+    "Quantum Computing Algorithms and Architecture"
+   ],
+   "oa": "W2342516166",
+   "fuentes": [
+    "openalex",
+    "orcid"
+   ],
+   "linea": "qc",
+   "linea_estado": "sugerida",
+   "oculta": false,
+   "vf": {
+    "crossref": {
+     "venue": "Lecture Notes in Computer Science"
+    },
+    "s2": {
+     "venue": "Quantum Interaction",
+     "cites": 6
+    },
+    "dblp": {
+     "id": "conf/qi/AertsBBSV16"
+    },
+    "arxiv": {
+     "id": "1604.08268"
+    }
+   }
+  },
+  {
    "id": "10.1007/978-3-319-57837-8_54",
    "t": "Context and Interference Effects in the Combinations of Natural Concepts",
    "y": 2017,
-   "c": 10,
+   "c": 8,
    "v": "Lecture notes in computer science",
    "vtipo": "book series",
    "ty": "conference-paper",
@@ -2423,57 +2398,11 @@
      "venue": "Context",
      "cites": 8
     },
-    "arxiv": {
-     "id": "1612.06038"
-    },
     "dblp": {
      "id": "journals/corr/AertsABBBSV16"
-    }
-   }
-  },
-  {
-   "id": "10.1007/978-3-319-52289-0_7",
-   "t": "Quantum Cognition Beyond Hilbert Space: Fundamentals and Applications",
-   "y": 2017,
-   "c": 8,
-   "v": "Lecture notes in computer science",
-   "vtipo": "book series",
-   "ty": "conference-paper",
-   "doi": "10.1007/978-3-319-52289-0_7",
-   "au": [
-    "Diederik Aerts",
-    "Lyneth Beltran",
-    "Massimiliano Sassoli de Bianchi",
-    "Sandro Sozzo",
-    "Tomás Veloz"
-   ],
-   "n": 5,
-   "temas": [
-    "Quantum Mechanics and Applications",
-    "Cognitive Science and Education Research",
-    "Quantum Computing Algorithms and Architecture"
-   ],
-   "oa": "W2342516166",
-   "fuentes": [
-    "openalex",
-    "orcid"
-   ],
-   "linea": "qc",
-   "linea_estado": "sugerida",
-   "oculta": false,
-   "vf": {
-    "crossref": {
-     "venue": "Lecture Notes in Computer Science"
-    },
-    "s2": {
-     "venue": "Quantum Interaction",
-     "cites": 6
     },
     "arxiv": {
-     "id": "1604.08268"
-    },
-    "dblp": {
-     "id": "conf/qi/AertsBBSV16"
+     "id": "1612.06038"
     }
    }
   },
@@ -2519,7 +2448,7 @@
    "id": "10.1007/s10773-017-3288-8",
    "t": "Testing Quantum Models of Conjunction Fallacy on the World Wide Web",
    "y": 2017,
-   "c": 19,
+   "c": 18,
    "v": "International Journal of Theoretical Physics",
    "vtipo": "journal",
    "ty": "article",
@@ -2556,14 +2485,14 @@
      "venue": "International Journal of Theoretical Physics",
      "cites": 17
     },
-    "arxiv": {
-     "id": "1609.07721"
-    },
     "dblp": {
      "id": "journals/corr/AertsABBSV16"
     },
     "zbmath": {
      "id": "1387.81005"
+    },
+    "arxiv": {
+     "id": "1609.07721"
     }
    }
   },
@@ -2571,7 +2500,7 @@
    "id": "10.1098/rsta.2015.0095",
    "t": "New fundamental evidence of non-classical structure in the combination of natural concepts",
    "y": 2016,
-   "c": 54,
+   "c": 52,
    "v": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
    "vtipo": "journal",
    "ty": "article",
@@ -2604,11 +2533,11 @@
      "venue": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
      "cites": 54
     },
-    "arxiv": {
-     "id": "1505.04981"
-    },
     "dblp": {
      "id": "journals/corr/AertsSV15a"
+    },
+    "arxiv": {
+     "id": "1505.04981"
     }
    }
   },
@@ -2645,7 +2574,7 @@
    },
    "sin_doi": {
     "estado": "sin_resultado",
-    "fecha": "2026-11-23"
+    "fecha": "2026-11-30"
    }
   },
   {
@@ -2674,14 +2603,14 @@
    },
    "sin_doi": {
     "estado": "sin_resultado",
-    "fecha": "2026-11-23"
+    "fecha": "2026-11-30"
    }
   },
   {
    "id": "10.3389/fpsyg.2015.01447",
    "t": "Quantum structure of negation and conjunction in human thought",
    "y": 2015,
-   "c": 36,
+   "c": 35,
    "v": "Frontiers in Psychology",
    "vtipo": "journal",
    "ty": "article",
@@ -2713,11 +2642,11 @@
      "venue": "Frontiers in Psychology",
      "cites": 33
     },
-    "arxiv": {
-     "id": "1503.04260"
-    },
     "dblp": {
      "id": "journals/corr/AertsSV15"
+    },
+    "arxiv": {
+     "id": "1503.04260"
     }
    }
   },
@@ -2725,7 +2654,7 @@
    "id": "10.1007/s10773-015-2717-9",
    "t": "Quantum Structure in Cognition and the Foundations of Human Reasoning",
    "y": 2015,
-   "c": 31,
+   "c": 30,
    "v": "International Journal of Theoretical Physics",
    "vtipo": "journal",
    "ty": "article",
@@ -2757,14 +2686,14 @@
      "venue": "International Journal of Theoretical Physics",
      "cites": 27
     },
-    "arxiv": {
-     "id": "1412.8704"
-    },
     "dblp": {
      "id": "journals/corr/AertsSV14a"
     },
     "zbmath": {
      "id": "1329.81089"
+    },
+    "arxiv": {
+     "id": "1412.8704"
     }
    }
   },
@@ -2772,7 +2701,7 @@
    "id": "10.1007/s10773-015-2620-4",
    "t": "The Quantum Nature of Identity in Human Thought: Bose-Einstein Statistics for Conceptual Indistinguishability",
    "y": 2015,
-   "c": 25,
+   "c": 24,
    "v": "International Journal of Theoretical Physics",
    "vtipo": "journal",
    "ty": "article",
@@ -2804,14 +2733,14 @@
      "venue": "International Journal of Theoretical Physics",
      "cites": 25
     },
-    "arxiv": {
-     "id": "1410.6854"
-    },
     "dblp": {
      "id": "journals/corr/AertsSV14"
     },
     "zbmath": {
      "id": "1329.81024"
+    },
+    "arxiv": {
+     "id": "1410.6854"
     }
    }
   },
@@ -2819,7 +2748,7 @@
    "id": "oa:W2115372934",
    "t": "Chemical Organization Theory as a modeling framework for self-organization, autopoiesis and resilience",
    "y": 2015,
-   "c": 17,
+   "c": 11,
    "v": "VUBIR (Vrije Universiteit Brussel)",
    "vtipo": "repository",
    "ty": "article",
@@ -3013,7 +2942,7 @@
    "id": "10.1016/j.jmaa.2014.10.045",
    "t": "Existence, computability and stability for solutions of the diffusion equation with general piecewise constant argument",
    "y": 2014,
-   "c": 35,
+   "c": 36,
    "v": "Journal of Mathematical Analysis and Applications",
    "vtipo": "journal",
    "ty": "article",
@@ -3051,12 +2980,12 @@
   },
   {
    "id": "10.1007/978-3-662-45912-6_7",
-   "t": "Meaning-focused and quantum-inspired information retrieval",
+   "t": "Meaning–Focused and Quantum–Inspired Information Retrieval",
    "y": 2014,
-   "c": 8,
+   "c": 3,
    "v": "Lecture notes in computer science",
    "vtipo": "book series",
-   "ty": "article",
+   "ty": "conference-paper",
    "doi": "10.1007/978-3-662-45912-6_7",
    "au": [
     "Diederik Aerts",
@@ -3070,7 +2999,7 @@
     "Quantum Mechanics and Applications",
     "Topic Modeling"
    ],
-   "oa": "W3099500727",
+   "oa": "W3132891169",
    "fuentes": [
     "openalex",
     "orcid"
@@ -3091,7 +3020,7 @@
    "id": "10.1007/978-3-642-54943-4_12",
    "t": "Measuring Conceptual Entanglement in Collections of Documents",
    "y": 2014,
-   "c": 3,
+   "c": 2,
    "v": "Lecture notes in computer science",
    "vtipo": "book series",
    "ty": "conference-paper",
@@ -3122,11 +3051,11 @@
      "venue": "Quantum Interaction",
      "cites": 5
     },
-    "arxiv": {
-     "id": "1909.09708"
-    },
     "dblp": {
      "id": "conf/qi/VelozZA13"
+    },
+    "arxiv": {
+     "id": "1909.09708v1"
     }
    }
   },
@@ -3154,7 +3083,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "libro",
     "id": "ISBN 978-956-9409-01-1",
-    "fecha": "2026-11-23",
+    "fecha": "2026-11-30",
     "comprobar": "https://api.crossref.org/works?rows=1&select=container-title,publisher&filter=isbn:978-956-9409-01-1",
     "cr": null
    }
@@ -3163,10 +3092,10 @@
    "id": "10.48550/arxiv.1309.2981",
    "t": "A Non-Phylogenetic Conceptual Network Architecture for Organizing Classes of Material Artifacts into Cultural Lineages",
    "y": 2013,
-   "c": 19,
-   "v": "arXiv (Cornell University)",
-   "vtipo": "repository",
-   "ty": "preprint",
+   "c": 10,
+   "v": "Proceedings of the Annual Meeting of the Cognitive Science Society",
+   "vtipo": "journal",
+   "ty": "article",
    "doi": "10.48550/arxiv.1309.2981",
    "au": [
     "Liane M. Gabora",
@@ -3201,10 +3130,10 @@
    "id": "10.48550/arxiv.1310.0737",
    "t": "A Conceptual Network-Based Approach to Inferring the Cultural Evolutionary History of the Baltic Psaltery",
    "y": 2013,
-   "c": 13,
-   "v": "arXiv (Cornell University)",
-   "vtipo": "repository",
-   "ty": "preprint",
+   "c": 9,
+   "v": "Proceedings of the Annual Meeting of the Cognitive Science Society",
+   "vtipo": "journal",
+   "ty": "article",
    "doi": "10.48550/arxiv.1310.0737",
    "au": [
     "Tomás Veloz",
@@ -3233,11 +3162,11 @@
      "venue": "Annual Meeting of the Cognitive Science Society",
      "cites": 12
     },
-    "arxiv": {
-     "id": "1310.0737"
-    },
     "dblp": {
      "id": "conf/cogsci/VelozTG12"
+    },
+    "arxiv": {
+     "id": "1310.0737"
     }
    }
   },
@@ -3246,7 +3175,7 @@
    "t": "The Quantum Challenge in Concept Theory and Natural Language Processing",
    "y": 2013,
    "c": 4,
-   "v": "arXiv (Cornell University)",
+   "v": "arXiv",
    "vtipo": "repository",
    "ty": "preprint",
    "doi": "10.48550/arxiv.1306.2838",
@@ -3278,11 +3207,11 @@
      "venue": "arXiv.org",
      "cites": 6
     },
-    "arxiv": {
-     "id": "1306.2838"
-    },
     "dblp": {
      "id": "journals/corr/AertsBSV13"
+    },
+    "arxiv": {
+     "id": "1306.2838"
     }
    }
   },
@@ -3290,8 +3219,8 @@
    "id": "10.48550/arxiv.1309.4744",
    "t": "Modeling the Role of Context Dependency in the Recognition and Manifestation of Entrepreneurial Opportunity",
    "y": 2013,
-   "c": 1,
-   "v": "arXiv (Cornell University)",
+   "c": 0,
+   "v": "arXiv",
    "vtipo": "repository",
    "ty": "preprint",
    "doi": "10.48550/arxiv.1309.4744",
@@ -3304,7 +3233,7 @@
    "temas": [
     "Entrepreneurship Studies and Influences",
     "Migration, Ethnicity, and Economy",
-    "Business Strategies and Innovation"
+    "Corporate Strategy and Business Model Case Studies"
    ],
    "oa": "W1735859478",
    "fuentes": [
@@ -3322,11 +3251,11 @@
      "venue": "AAAI Conference on Artificial Intelligence",
      "cites": 1
     },
-    "arxiv": {
-     "id": "1309.4744"
-    },
     "dblp": {
      "id": "journals/corr/MithaniVG13"
+    },
+    "arxiv": {
+     "id": "1309.4744"
     }
    }
   },
@@ -3487,11 +3416,11 @@
      "venue": "Quantum Interaction",
      "cites": 41
     },
-    "arxiv": {
-     "id": "1208.2362"
-    },
     "dblp": {
      "id": "conf/qi/AertsBGV12"
+    },
+    "arxiv": {
+     "id": "1208.2362"
     }
    }
   },
@@ -3499,7 +3428,7 @@
    "id": "10.1007/s00285-012-0626-6",
    "t": "Reaction networks and evolutionary game theory",
    "y": 2012,
-   "c": 42,
+   "c": 41,
    "v": "Journal of Mathematical Biology",
    "vtipo": "journal",
    "ty": "article",
@@ -3541,8 +3470,8 @@
    "id": "10.48550/arxiv.1104.3344",
    "t": "Quantum Structure in Cognition: Fundamentals and Applications",
    "y": 2011,
-   "c": 22,
-   "v": "arXiv (Cornell University)",
+   "c": 20,
+   "v": "arXiv",
    "vtipo": "repository",
    "ty": "preprint",
    "doi": "10.48550/arxiv.1104.3344",
@@ -3574,11 +3503,11 @@
      "venue": "arXiv.org",
      "cites": 23
     },
-    "arxiv": {
-     "id": "1104.3344"
-    },
     "dblp": {
      "id": "journals/corr/abs-1104-3344"
+    },
+    "arxiv": {
+     "id": "1104.3344"
     }
    }
   },
@@ -3586,7 +3515,7 @@
    "id": "10.1007/978-3-642-24971-6_4",
    "t": "Toward a Formal Model of the Shifting Relationship between Concepts and Contexts during Associative Thought",
    "y": 2011,
-   "c": 18,
+   "c": 19,
    "v": "Lecture notes in computer science",
    "vtipo": "book series",
    "ty": "conference-paper",
@@ -3624,7 +3553,7 @@
    "id": "10.7551/978-0-262-29714-1-ch123",
    "t": "A decomposition theorem in chemical organizations",
    "y": 2011,
-   "c": 12,
+   "c": 9,
    "v": "European Conference on Artificial Life",
    "vtipo": "conference",
    "ty": "article",
@@ -3667,8 +3596,8 @@
    "t": "Toward a Formal Model of the Shifting Relationship between Concepts and Contexts in Associative Thought",
    "y": 2011,
    "c": 0,
-   "v": "eScholarship (California Digital Library)",
-   "vtipo": "repository",
+   "v": "Proceedings of the Annual Meeting of the Cognitive Science Society",
+   "vtipo": "journal",
    "ty": "article",
    "doi": null,
    "au": [
@@ -3757,7 +3686,7 @@
    "temas": [
     "Entrepreneurship Studies and Influences",
     "Migration, Ethnicity, and Economy",
-    "Business Strategies and Innovation"
+    "Corporate Strategy and Business Model Case Studies"
    ],
    "oa": "W2964082351",
    "fuentes": [

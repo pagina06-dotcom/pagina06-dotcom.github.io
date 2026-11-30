@@ -1,12 +1,12 @@
 {
- "generado": "2026-11-23",
+ "generado": "2026-11-30",
  "stats": {
-  "works": 95,
-  "cites": 977,
+  "works": 93,
+  "cites": 941,
   "h": 20,
-  "i10": 30,
-  "works_openalex": 88,
-  "cites_recuperadas": 151
+  "i10": 27,
+  "works_openalex": 86,
+  "cites_recuperadas": 147
  },
  "por_anio": [
   [
@@ -55,7 +55,7 @@
   ],
   [
    2021,
-   11
+   9
   ],
   [
    2022,
@@ -96,6 +96,10 @@
    9
   ],
   [
+   "Pedro Maldonado",
+   8
+  ],
+  [
    "Lester Beltran",
    7
   ],
@@ -105,10 +109,6 @@
   ],
   [
    "Francis Heylighen",
-   6
-  ],
-  [
-   "Pedro Maldonado",
    6
   ],
   [
@@ -216,21 +216,6 @@
     2020,
     2021,
     2022,
-    2023
-   ],
-   "k": "aff"
-  },
-  {
-   "id": "I926574661",
-   "n": "Leipzig University",
-   "ciudad": "Leipzig",
-   "pais": "Germany",
-   "ll": [
-    51.33962,
-    12.37129
-   ],
-   "ror": "https://ror.org/03s7gtk40",
-   "anios": [
     2023
    ],
    "k": "aff"
