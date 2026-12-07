@@ -1,12 +1,12 @@
 {
- "generado": "2026-11-30",
+ "generado": "2026-12-07",
  "stats": {
-  "works": 93,
-  "cites": 941,
-  "h": 20,
-  "i10": 27,
-  "works_openalex": 86,
-  "cites_recuperadas": 147
+  "works": 96,
+  "cites": 1119,
+  "h": 21,
+  "i10": 31,
+  "works_openalex": 96,
+  "cites_recuperadas": 0
  },
  "por_anio": [
   [
@@ -27,7 +27,7 @@
   ],
   [
    2014,
-   5
+   6
   ],
   [
    2015,
@@ -39,7 +39,7 @@
   ],
   [
    2017,
-   7
+   9
   ],
   [
    2018,
@@ -51,7 +51,7 @@
   ],
   [
    2020,
-   6
+   5
   ],
   [
    2021,
@@ -81,15 +81,15 @@
  "coautores": [
   [
    "Diederik Aerts",
-   28
+   30
   ],
   [
    "Sandro Sozzo",
-   24
+   26
   ],
   [
    "Massimiliano Sassoli de Bianchi",
-   16
+   17
   ],
   [
    "Liane M. Gabora",
@@ -101,7 +101,7 @@
   ],
   [
    "Lester Beltran",
-   7
+   8
   ],
   [
    "Pablo Razeto‐Barry",
@@ -135,6 +135,7 @@
     2013,
     2014,
     2015,
+    2016,
     2017,
     2018,
     2019,
@@ -192,6 +193,7 @@
    "ror": "https://ror.org/01r9htc13",
    "anios": [
     2013,
+    2016,
     2017,
     2018,
     2019,
@@ -252,6 +254,7 @@
     2013,
     2014,
     2015,
+    2016,
     2019
    ],
    "k": "aff"

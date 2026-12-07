@@ -1,56 +1,56 @@
 {
- "generado": "2026-11-30",
+ "generado": "2026-12-07",
  "estado": {
   "orcid": {
    "estado": "ok",
-   "fecha": "2026-11-30",
-   "resultado": 114
+   "fecha": "2026-12-07",
+   "resultado": 115
   },
   "openalex": {
    "estado": "ok",
-   "fecha": "2026-11-30",
-   "resultado": 82,
-   "cites": 941,
-   "h": 20
+   "fecha": "2026-12-07",
+   "resultado": 91,
+   "cites": 1119,
+   "h": 21
   },
   "crossref": {
    "estado": "ok",
-   "fecha": "2026-11-30",
-   "resultado": 68
+   "fecha": "2026-12-07",
+   "resultado": 71
   },
   "datacite": {
    "estado": "ok",
-   "fecha": "2026-11-30",
-   "resultado": 9
+   "fecha": "2026-12-07",
+   "resultado": 8
   },
   "s2": {
    "estado": "ok",
-   "fecha": "2026-11-30",
-   "resultado": 77,
-   "sin_revisar": 1
+   "fecha": "2026-12-07",
+   "resultado": 82,
+   "sin_revisar": 6
   },
   "dblp": {
    "estado": "ok",
-   "fecha": "2026-11-30",
-   "resultado": 44,
-   "sin_revisar": 1
+   "fecha": "2026-12-07",
+   "resultado": 47,
+   "sin_revisar": 6
   },
   "zbmath": {
    "estado": "ok",
-   "fecha": "2026-11-30",
-   "resultado": 20
+   "fecha": "2026-12-07",
+   "resultado": 21
   },
   "arxiv": {
    "estado": "ok",
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "resultado": 34
   },
   "recuperacion": {
    "estado": "ok",
-   "fecha": "2026-11-30",
-   "resultado": 5,
-   "citas": 147,
-   "duplicadas": 5,
+   "fecha": "2026-12-07",
+   "resultado": 0,
+   "citas": 0,
+   "duplicadas": 4,
    "sin_autoria": [
     "10.1155/2020/9048191",
     "10.1155/2020/5342606",

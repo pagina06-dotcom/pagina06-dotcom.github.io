@@ -1,220 +1,217 @@
 {
- "generado": "2026-11-30",
- "inicio": "2026-11-30T07:17:48+00:00",
- "duracion_s": 94,
+ "generado": "2026-12-07",
+ "inicio": "2026-12-07T07:20:21+00:00",
+ "duracion_s": 165,
  "donde": "GitHub Actions",
  "modo": "completo",
  "etapas": [
   {
    "n": "ORCID: obras, formación y cargos",
-   "s": 1.2,
-   "r": "114 obras"
+   "s": 1.3,
+   "r": "115 obras"
   },
   {
    "n": "OpenAlex: perfil y obras",
-   "s": 1.1,
-   "r": "82 obras, 941 citas"
+   "s": 1.3,
+   "r": "91 obras, 1119 citas"
   },
   {
    "n": "Unión de ORCID y OpenAlex",
    "s": 0.0,
-   "r": "98 obras (21 solo en ORCID)"
+   "r": "100 obras (15 solo en ORCID)"
   },
   {
    "n": "Recuperación de citas (obras solo en ORCID)",
-   "s": 8.9,
-   "r": "5 recuperadas (147 citas), 5 duplicadas unidas"
+   "s": 5.2,
+   "r": "0 recuperadas (0 citas), 4 duplicadas unidas"
   },
   {
    "n": "Sellos: Crossref y DataCite",
-   "s": 17.5,
-   "r": "68 sellos de Crossref · 9 sellos de DataCite"
+   "s": 14.6,
+   "r": "71 sellos de Crossref · 8 sellos de DataCite"
   },
   {
    "n": "Sellos: Semantic Scholar y DBLP",
-   "s": 42.5,
-   "r": "Semantic Scholar: espera · DBLP: espera"
+   "s": 106.5,
+   "r": "82 sellos de Semantic Scholar · 47 sellos de DBLP"
   },
   {
    "n": "Sellos: zbMATH Open",
-   "s": 0.0,
-   "r": "20 sellos de zbMATH Open"
+   "s": 3.2,
+   "r": "21 sellos de zbMATH Open"
   },
   {
    "n": "Sellos: arXiv",
-   "s": 8.3,
+   "s": 14.2,
    "r": "34 sellos de arXiv"
   },
   {
    "n": "Obras sin DOI: revisión en Crossref",
-   "s": 14.5,
+   "s": 18.0,
    "r": "8 revisadas"
   },
   {
    "n": "Perfil: cifras, coautores y afiliaciones",
-   "s": 0.4,
+   "s": 0.5,
    "r": "11 afiliaciones"
   }
  ],
  "consultas": [
   {
    "fuente": "Semantic Scholar",
-   "n": 1,
-   "s": 42.5
+   "n": 18,
+   "s": 42.3
   },
   {
    "fuente": "Crossref",
-   "n": 90,
-   "s": 26.6
-  },
-  {
-   "fuente": "OpenAlex",
-   "n": 24,
-   "s": 6.2
-  },
-  {
-   "fuente": "DataCite",
-   "n": 9,
-   "s": 4.1
+   "n": 92,
+   "s": 28.2
   },
   {
    "fuente": "arXiv",
-   "n": 2,
-   "s": 2.1
+   "n": 3,
+   "s": 4.9
+  },
+  {
+   "fuente": "OpenAlex",
+   "n": 18,
+   "s": 4.0
+  },
+  {
+   "fuente": "DataCite",
+   "n": 8,
+   "s": 3.2
+  },
+  {
+   "fuente": "zbMATH Open",
+   "n": 4,
+   "s": 2.4
   },
   {
    "fuente": "ORCID",
    "n": 7,
-   "s": 1.2
+   "s": 1.3
   }
  ],
  "memoria": {
   "zbmath": {
-   "consultadas": 0,
-   "de_memoria": 77
+   "consultadas": 4,
+   "de_memoria": 75
   },
   "arxiv": {
-   "consultadas": 2,
-   "de_memoria": 62
+   "consultadas": 3,
+   "de_memoria": 61
   }
  },
  "cambios": {
-  "desde": "2026-11-23",
+  "desde": "2026-11-30",
   "cifras": {
    "works": [
-    95,
-    93
+    93,
+    96
    ],
    "cites": [
-    977,
-    941
+    941,
+    1119
+   ],
+   "h": [
+    20,
+    21
    ],
    "i10": [
-    30,
-    27
+    27,
+    31
    ],
    "cites_recuperadas": [
-    151,
-    147
+    147,
+    0
    ]
   },
-  "obras_nuevas": [],
-  "obras_quitadas": [
+  "obras_nuevas": [
    {
-    "t": "Artificial Chemistry Model as a Language for Artistic Creation",
-    "y": 2021
+    "t": "Synergy and Complementarity: The Generative Basis of Chemical Organizations",
+    "y": 2026
    },
    {
-    "t": "Modelo de Química Artificial como linguagem de criação artística",
-    "y": 2021
+    "t": "Modeling and Using Context: 10th International and Interdisciplinary Conference, CONTEXT 2017, Paris, France, June 20-23, 2017, Proceedings",
+    "y": 2017
+   },
+   {
+    "t": "Meaning–Focused and Quantum–Inspired Information Retrieval",
+    "y": 2014
+   },
+   {
+    "t": "Quantum Interaction: 7th International Conference, QI 2013, Leicester, UK, July 25-27, 2013. Selected Papers",
+    "y": 2014
+   },
+   {
+    "t": "Immergence and the Nature of Novelty",
+    "y": null
+   }
+  ],
+  "obras_quitadas": [
+   {
+    "t": "Synergy and Complementarity: The Generative Basis of Chemical Organizations",
+    "y": 2026
+   },
+   {
+    "t": "Meaning–Focused and Quantum–Inspired Information Retrieval",
+    "y": 2014
    }
   ],
   "citas": [
    {
-    "t": "A Non-Phylogenetic Conceptual Network Architecture for Organizing Classes of Material Artifacts into Cultural Lineages",
-    "antes": 19,
-    "ahora": 10
-   },
-   {
-    "t": "Chemical Organization Theory as a modeling framework for self-organization, autopoiesis and resilience",
-    "antes": 17,
-    "ahora": 11
-   },
-   {
-    "t": "Meaning–Focused and Quantum–Inspired Information Retrieval",
-    "antes": 8,
-    "ahora": 3
-   },
-   {
-    "t": "A Conceptual Network-Based Approach to Inferring the Cultural Evolutionary History of the Baltic Psaltery",
-    "antes": 13,
-    "ahora": 9
-   },
-   {
-    "t": "Entangled cognition in immersive learning experience",
-    "antes": 30,
-    "ahora": 33
-   },
-   {
-    "t": "Goal Directedness, Chemical Organizations, and Cybernetic Mechanisms",
-    "antes": 30,
-    "ahora": 27
-   },
-   {
-    "t": "A decomposition theorem in chemical organizations",
-    "antes": 12,
-    "ahora": 9
-   },
-   {
-    "t": "Preface of the Special Issue International Symposium “Worlds of Entanglement”",
-    "antes": 5,
-    "ahora": 3
-   },
-   {
-    "t": "Context and Interference Effects in the Combinations of Natural Concepts",
-    "antes": 10,
-    "ahora": 8
-   },
-   {
-    "t": "New fundamental evidence of non-classical structure in the combination of natural concepts",
-    "antes": 54,
-    "ahora": 52
-   },
-   {
-    "t": "Quantum Structure in Cognition: Fundamentals and Applications",
-    "antes": 22,
-    "ahora": 20
-   },
-   {
     "t": "Chemical Organization Theory as a General Modeling Framework for Self-Sustaining Systems",
-    "antes": 6,
-    "ahora": 7
+    "antes": 7,
+    "ahora": 9
    },
    {
-    "t": "Complexity and Evolution",
-    "antes": 2,
-    "ahora": 1
+    "t": "Existence, computability and stability for solutions of the diffusion equation with general piecewise constant argument",
+    "antes": 36,
+    "ahora": 38
    },
    {
-    "t": "Modelling Worldviews as Stable Metabolisms",
-    "antes": 6,
-    "ahora": 5
+    "t": "Towards an Analytic Framework for System Resilience Based on Reaction Networks",
+    "antes": 16,
+    "ahora": 17
    },
    {
-    "t": "An Analytic Framework for Systems Resilience Based on Reaction Networks",
-    "antes": 5,
-    "ahora": 4
+    "t": "Beyond planetary-scale feedback self-regulation: Gaia as an autopoietic system",
+    "antes": 30,
+    "ahora": 31
+   },
+   {
+    "t": "The Complexity–Stability Debate, Chemical Organization Theory, and the Identification of Non-classical Structures in Ecology",
+    "antes": 29,
+    "ahora": 30
+   },
+   {
+    "t": "Reaction Networks as a Language for Systemic Modeling: Fundamentals and Examples",
+    "antes": 32,
+    "ahora": 33
    }
   ],
-  "obras_con_citas_nuevas": 31,
+  "obras_con_citas_nuevas": 6,
   "sellos": {
    "crossref": [
-    70,
-    68
+    68,
+    71
+   ],
+   "datacite": [
+    9,
+    8
    ],
    "s2": [
-    79,
-    77
+    77,
+    82
+   ],
+   "zbmath": [
+    20,
+    21
+   ],
+   "dblp": [
+    44,
+    47
    ]
   }
  },
@@ -227,11 +224,5 @@
   "perfiles": "2026-10-19",
   "premios": "2026-10-19",
   "proyectos": "2026-10-19"
- },
- "reintento_s2": {
-  "fecha": "2026-11-30",
-  "s": 178,
-  "estado": "ok",
-  "sellos": 77
  }
 }
