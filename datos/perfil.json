@@ -1,11 +1,11 @@
 {
- "generado": "2026-12-07",
+ "generado": "2026-12-14",
  "stats": {
-  "works": 96,
-  "cites": 1119,
+  "works": 95,
+  "cites": 1128,
   "h": 21,
-  "i10": 31,
-  "works_openalex": 96,
+  "i10": 32,
+  "works_openalex": 95,
   "cites_recuperadas": 0
  },
  "por_anio": [
@@ -51,7 +51,7 @@
   ],
   [
    2020,
-   5
+   4
   ],
   [
    2021,
@@ -96,12 +96,12 @@
    9
   ],
   [
-   "Pedro Maldonado",
+   "Lester Beltran",
    8
   ],
   [
-   "Lester Beltran",
-   8
+   "Pedro Maldonado",
+   7
   ],
   [
    "Pablo Razeto‐Barry",
@@ -193,6 +193,7 @@
    "ror": "https://ror.org/01r9htc13",
    "anios": [
     2013,
+    2015,
     2016,
     2017,
     2018,

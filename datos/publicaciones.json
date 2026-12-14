@@ -1,6 +1,47 @@
 {
- "generado": "2026-12-07",
+ "generado": "2026-12-14",
  "obras": [
+  {
+   "id": "10.3390/e28070754",
+   "t": "Modeling and Simulating Complex Conflict Management Using Reaction Networks",
+   "y": 2026,
+   "c": 1,
+   "v": "Entropy",
+   "vtipo": "journal",
+   "ty": "article",
+   "doi": "10.3390/e28070754",
+   "au": [
+    "Tomás Veloz",
+    "Dirk de Bruin",
+    "Cedric de Coning"
+   ],
+   "n": 3,
+   "temas": [
+    "Political Conflict and Governance",
+    "Peacebuilding and International Security",
+    "Complex Systems and Dynamics"
+   ],
+   "oa": "W7166840673",
+   "fuentes": [
+    "openalex",
+    "orcid"
+   ],
+   "linea": "wicked",
+   "linea_estado": "sugerida",
+   "oculta": false,
+   "vf": {
+    "crossref": {
+     "venue": "Entropy"
+    },
+    "s2": {
+     "venue": "Entropy",
+     "cites": 0
+    },
+    "dblp": {
+     "id": "journals/entropy/VelozBC26"
+    }
+   }
+  },
   {
    "id": "10.1504/ijscor.2026.154981",
    "t": "Synchronisation in supply chain resilience: closing resilience gaps and seizing opportunities",
@@ -73,52 +114,11 @@
    }
   },
   {
-   "id": "10.3390/e28070754",
-   "t": "Modeling and Simulating Complex Conflict Management Using Reaction Networks",
-   "y": 2026,
-   "c": 0,
-   "v": "Entropy",
-   "vtipo": "journal",
-   "ty": "article",
-   "doi": "10.3390/e28070754",
-   "au": [
-    "Tomás Veloz",
-    "Dirk de Bruin",
-    "Cedric de Coning"
-   ],
-   "n": 3,
-   "temas": [
-    "Political Conflict and Governance",
-    "Peacebuilding and International Security",
-    "Complex Systems and Dynamics"
-   ],
-   "oa": "W7166840673",
-   "fuentes": [
-    "openalex",
-    "orcid"
-   ],
-   "linea": "wicked",
-   "linea_estado": "sugerida",
-   "oculta": false,
-   "vf": {
-    "crossref": {
-     "venue": "Entropy"
-    },
-    "s2": {
-     "venue": "Entropy",
-     "cites": 0
-    },
-    "dblp": {
-     "id": "journals/entropy/VelozBC26"
-    }
-   }
-  },
-  {
    "id": "10.61467/2007.1558.2026.v17i4.1317",
    "t": "Unveiling Structural Dynamics in Supply Chains' Resilience: A Multi-Effect High-Frequency Panel Analysis",
    "y": 2026,
    "c": 0,
-   "v": "International Journal of Combinatorial Optimization Problems and Informatics.",
+   "v": "International Journal of Combinatorial Optimization Problems and Informatics",
    "vtipo": "journal",
    "ty": "article",
    "doi": "10.61467/2007.1558.2026.v17i4.1317",
@@ -238,7 +238,7 @@
    "id": "10.3389/fcogn.2025.1618381",
    "t": "Toward aitiopoietic cognition: bridging the evolutionary divide between biological and machine-learned causal systems",
    "y": 2025,
-   "c": 2,
+   "c": 4,
    "v": "Frontiers in Cognition",
    "vtipo": "journal",
    "ty": "review",
@@ -266,7 +266,7 @@
     },
     "s2": {
      "venue": "Frontiers in cognition",
-     "cites": 1
+     "cites": 2
     }
    }
   },
@@ -477,7 +477,7 @@
    "id": "10.1177/10597123231183996",
    "t": "Entangled cognition in immersive learning experience",
    "y": 2023,
-   "c": 33,
+   "c": 34,
    "v": "Adaptive Behavior",
    "vtipo": "journal",
    "ty": "article",
@@ -556,7 +556,7 @@
    "id": "10.1007/978-3-031-41862-4",
    "t": "Trends and Challenges in Cognitive Modeling: An Interdisciplinary Approach Towards Thinking, Memory, and Decision-Making Simulations",
    "y": 2023,
-   "c": 4,
+   "c": 3,
    "v": "STEAM-H: Science, Technology, Engineering, Agriculture, Mathematics & Health",
    "vtipo": "book series",
    "ty": "book",
@@ -689,7 +689,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "revista",
     "id": null,
-    "fecha": "2026-12-07",
+    "fecha": "2026-12-14",
     "comprobar": "https://api.crossref.org/journals?rows=20&query=Constructivist%20Foundations",
     "cr": null
    }
@@ -718,7 +718,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "revista",
     "id": null,
-    "fecha": "2026-12-07",
+    "fecha": "2026-12-14",
     "comprobar": "https://api.crossref.org/journals?rows=20&query=Constructivist%20Foundations",
     "cr": null
    }
@@ -747,7 +747,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "revista",
     "id": "ISSN 1782-348X",
-    "fecha": "2026-12-07",
+    "fecha": "2026-12-14",
     "comprobar": "https://api.crossref.org/journals/1782-348X",
     "cr": null
    }
@@ -776,7 +776,7 @@
     "estado": "fuente_con_doi",
     "tipo": "revista",
     "id": null,
-    "fecha": "2026-12-07",
+    "fecha": "2026-12-14",
     "comprobar": "https://api.crossref.org/journals?rows=20&query=REVISTA%20DE%20MODELAMIENTO%20MATEM%C3%81TICO%20DE%20SISTEMAS%20BIOL%C3%93GICOS",
     "cr": {
      "t": "Revista de modelamiento matemático de sistemas biológicos",
@@ -1312,46 +1312,6 @@
    }
   },
   {
-   "id": "oa:W3035321408",
-   "t": "On the interplay between mobility and hospitalization capacity: The SEIRHUD model",
-   "y": 2020,
-   "c": 0,
-   "v": "Europe PMC (PubMed Central)",
-   "vtipo": "repository",
-   "ty": "preprint",
-   "doi": null,
-   "au": [
-    "Tomás Veloz",
-    "Pedro Maldonado",
-    "Samuel Ropert",
-    "César Ravello",
-    "Sevi Rodríguez Mora",
-    "A Barrios",
-    "T Villaseca",
-    "C Valdenegro",
-    "Tomás Pérez‐Acle"
-   ],
-   "n": 9,
-   "temas": [
-    "COVID-19 epidemiological studies",
-    "Mathematical and Theoretical Epidemiology and Ecology Models",
-    "COVID-19 Prevention and Impact"
-   ],
-   "oa": "W3035321408",
-   "fuentes": [
-    "openalex"
-   ],
-   "linea": "wicked",
-   "linea_estado": "sugerida",
-   "oculta": false,
-   "vf": {
-    "s2": {
-     "venue": "",
-     "cites": 0
-    }
-   }
-  },
-  {
    "id": "10.1155/2020/9048191",
    "t": "Predicting Excavation-Induced Tunnel Response by Process-Based Modelling",
    "y": 2020,
@@ -1775,14 +1735,14 @@
      "cites": 20
     },
     "arxiv": {
-     "id": "1911.08006"
+     "id": "1911.08006v1"
     }
    },
    "sin_doi": {
     "estado": "crossref_tiene",
     "doi": "10.1007/s10699-019-09639-y",
     "en": "Foundations of Science",
-    "fecha": "2026-12-07",
+    "fecha": "2026-12-14",
     "comprobar": "https://doi.org/10.1007/s10699-019-09639-y",
     "cr": {
      "t": "The Complexity–Stability Debate, Chemical Organization Theory, and the Identification of Non-classical Structures in Ecology",
@@ -1795,7 +1755,7 @@
    "id": "10.1007/s10699-018-9557-z",
    "t": "On the Conceptuality Interpretation of Quantum and Relativity Theories",
    "y": 2018,
-   "c": 37,
+   "c": 41,
    "v": "Foundations of Science",
    "vtipo": "journal",
    "ty": "article",
@@ -1840,7 +1800,7 @@
    "id": "10.1016/j.tcs.2018.03.019",
    "t": "Towards a quantum World Wide Web",
    "y": 2018,
-   "c": 34,
+   "c": 35,
    "v": "Theoretical Computer Science",
    "vtipo": "journal",
    "ty": "article",
@@ -1892,7 +1852,7 @@
    "id": "10.1007/s10699-018-9559-x",
    "t": "Modeling Human Decision-Making: An Overview of the Brussels Quantum Approach",
    "y": 2018,
-   "c": 33,
+   "c": 34,
    "v": "Foundations of Science",
    "vtipo": "journal",
    "ty": "article",
@@ -2152,7 +2112,7 @@
    "id": "10.1007/s10699-017-9528-9",
    "t": "Spin and Wind Directions I: Identifying Entanglement in Nature and Cognition",
    "y": 2017,
-   "c": 33,
+   "c": 34,
    "v": "Foundations of Science",
    "vtipo": "journal",
    "ty": "article",
@@ -2373,7 +2333,7 @@
    "id": "10.1007/978-3-319-52289-0_7",
    "t": "Quantum Cognition Beyond Hilbert Space: Fundamentals and Applications",
    "y": 2017,
-   "c": 9,
+   "c": 10,
    "v": "Lecture notes in computer science",
    "vtipo": "book series",
    "ty": "conference-paper",
@@ -2505,7 +2465,7 @@
    "id": "10.1007/978-3-319-57837-8",
    "t": "Modeling and Using Context: 10th International and Interdisciplinary Conference, CONTEXT 2017, Paris, France, June 20-23, 2017, Proceedings",
    "y": 2017,
-   "c": 7,
+   "c": 8,
    "v": "Lecture notes in computer science",
    "vtipo": "book series",
    "ty": "conference-paper",
@@ -2622,7 +2582,7 @@
    },
    "sin_doi": {
     "estado": "sin_resultado",
-    "fecha": "2026-12-07"
+    "fecha": "2026-12-14"
    }
   },
   {
@@ -2651,7 +2611,7 @@
    },
    "sin_doi": {
     "estado": "sin_resultado",
-    "fecha": "2026-12-07"
+    "fecha": "2026-12-14"
    }
   },
   {
@@ -2749,7 +2709,7 @@
    "id": "10.1007/s10773-015-2620-4",
    "t": "The Quantum Nature of Identity in Human Thought: Bose-Einstein Statistics for Conceptual Indistinguishability",
    "y": 2015,
-   "c": 24,
+   "c": 23,
    "v": "International Journal of Theoretical Physics",
    "vtipo": "journal",
    "ty": "article",
@@ -2831,7 +2791,7 @@
    "id": "10.3389/fpsyg.2015.01734",
    "t": "Unitary Transformations in the Quantum Model for Conceptual Conjunctions and Its Application to Data Representation",
    "y": 2015,
-   "c": 7,
+   "c": 6,
    "v": "Frontiers in Psychology",
    "vtipo": "journal",
    "ty": "article",
@@ -2946,7 +2906,7 @@
    "id": "10.1016/j.jmaa.2014.10.045",
    "t": "Existence, computability and stability for solutions of the diffusion equation with general piecewise constant argument",
    "y": 2014,
-   "c": 38,
+   "c": 39,
    "v": "Journal of Mathematical Analysis and Applications",
    "vtipo": "journal",
    "ty": "article",
@@ -3119,7 +3079,7 @@
    "id": "10.1007/978-3-642-54943-4_12",
    "t": "Measuring Conceptual Entanglement in Collections of Documents",
    "y": 2014,
-   "c": 2,
+   "c": 3,
    "v": "Lecture notes in computer science",
    "vtipo": "book series",
    "ty": "conference-paper",
@@ -3182,7 +3142,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "libro",
     "id": "ISBN 978-956-9409-01-1",
-    "fecha": "2026-12-07",
+    "fecha": "2026-12-14",
     "comprobar": "https://api.crossref.org/works?rows=1&select=container-title,publisher&filter=isbn:978-956-9409-01-1",
     "cr": null
    }
@@ -3229,7 +3189,7 @@
    "id": "10.48550/arxiv.1310.0737",
    "t": "A Conceptual Network-Based Approach to Inferring the Cultural Evolutionary History of the Baltic Psaltery",
    "y": 2013,
-   "c": 9,
+   "c": 8,
    "v": "Proceedings of the Annual Meeting of the Cognitive Science Society",
    "vtipo": "journal",
    "ty": "article",
@@ -3438,47 +3398,6 @@
    }
   },
   {
-   "id": "10.1371/journal.pone.0045772",
-   "t": "Cycles and the Qualitative Evolution of Chemical Systems",
-   "y": 2012,
-   "c": 46,
-   "v": "PLoS ONE",
-   "vtipo": "journal",
-   "ty": "article",
-   "doi": "10.1371/journal.pone.0045772",
-   "au": [
-    "Peter Kreyssig",
-    "Gabi Escuela",
-    "Bryan Reynaert",
-    "Tomás Veloz",
-    "Bashar Ibrahim",
-    "Peter Dittrich"
-   ],
-   "n": 6,
-   "temas": [
-    "Gene Regulatory Network Analysis",
-    "Origins and Evolution of Life",
-    "Complex Systems and Dynamics"
-   ],
-   "oa": "W2044688788",
-   "fuentes": [
-    "openalex",
-    "orcid"
-   ],
-   "linea": "cot",
-   "linea_estado": "sugerida",
-   "oculta": false,
-   "vf": {
-    "crossref": {
-     "venue": "PLoS ONE"
-    },
-    "s2": {
-     "venue": "PLoS ONE",
-     "cites": 40
-    }
-   }
-  },
-  {
    "id": "10.1007/978-3-642-35659-9_4",
    "t": "The Guppy Effect as Interference",
    "y": 2012,
@@ -3524,10 +3443,51 @@
    }
   },
   {
+   "id": "10.1371/journal.pone.0045772",
+   "t": "Cycles and the Qualitative Evolution of Chemical Systems",
+   "y": 2012,
+   "c": 44,
+   "v": "PLoS ONE",
+   "vtipo": "journal",
+   "ty": "article",
+   "doi": "10.1371/journal.pone.0045772",
+   "au": [
+    "Peter Kreyssig",
+    "Gabi Escuela",
+    "Bryan Reynaert",
+    "Tomás Veloz",
+    "Bashar Ibrahim",
+    "Peter Dittrich"
+   ],
+   "n": 6,
+   "temas": [
+    "Gene Regulatory Network Analysis",
+    "Origins and Evolution of Life",
+    "Complex Systems and Dynamics"
+   ],
+   "oa": "W2044688788",
+   "fuentes": [
+    "openalex",
+    "orcid"
+   ],
+   "linea": "cot",
+   "linea_estado": "sugerida",
+   "oculta": false,
+   "vf": {
+    "crossref": {
+     "venue": "PLoS ONE"
+    },
+    "s2": {
+     "venue": "PLoS ONE",
+     "cites": 40
+    }
+   }
+  },
+  {
    "id": "10.1007/s00285-012-0626-6",
    "t": "Reaction networks and evolutionary game theory",
    "y": 2012,
-   "c": 41,
+   "c": 42,
    "v": "Journal of Mathematical Biology",
    "vtipo": "journal",
    "ty": "article",
@@ -3614,7 +3574,7 @@
    "id": "10.1007/978-3-642-24971-6_4",
    "t": "Toward a Formal Model of the Shifting Relationship between Concepts and Contexts during Associative Thought",
    "y": 2011,
-   "c": 19,
+   "c": 18,
    "v": "Lecture notes in computer science",
    "vtipo": "book series",
    "ty": "conference-paper",
