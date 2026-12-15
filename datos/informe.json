@@ -1,18 +1,18 @@
 {
- "generado": "2026-12-14",
- "inicio": "2026-12-14T07:59:38+00:00",
- "duracion_s": 171,
+ "generado": "2026-12-15",
+ "inicio": "2026-12-15T16:46:17+00:00",
+ "duracion_s": 151,
  "donde": "GitHub Actions",
  "modo": "completo",
  "etapas": [
   {
    "n": "ORCID: obras, formación y cargos",
-   "s": 0.9,
+   "s": 1.5,
    "r": "115 obras"
   },
   {
    "n": "OpenAlex: perfil y obras",
-   "s": 1.1,
+   "s": 1.8,
    "r": "90 obras, 1128 citas"
   },
   {
@@ -22,17 +22,17 @@
   },
   {
    "n": "Recuperación de citas (obras solo en ORCID)",
-   "s": 6.6,
+   "s": 9.6,
    "r": "0 recuperadas (0 citas), 4 duplicadas unidas"
   },
   {
    "n": "Sellos: Crossref y DataCite",
-   "s": 20.1,
+   "s": 25.7,
    "r": "71 sellos de Crossref · 8 sellos de DataCite"
   },
   {
    "n": "Sellos: Semantic Scholar y DBLP",
-   "s": 99.1,
+   "s": 98.9,
    "r": "81 sellos de Semantic Scholar · 47 sellos de DBLP"
   },
   {
@@ -47,40 +47,45 @@
   },
   {
    "n": "Obras sin DOI: revisión en Crossref",
-   "s": 42.9,
+   "s": 9.6,
    "r": "8 revisadas"
   },
   {
    "n": "Perfil: cifras, coautores y afiliaciones",
-   "s": 0.3,
+   "s": 0.6,
    "r": "11 afiliaciones"
+  },
+  {
+   "n": "Informe semanal: quién cita cada obra y motivos de los cambios",
+   "s": 3.3,
+   "r": "687 obras que citan"
   }
  ],
  "consultas": [
   {
-   "fuente": "Crossref",
-   "n": 92,
-   "s": 58.9
-  },
-  {
    "fuente": "Semantic Scholar",
    "n": 17,
-   "s": 37.9
+   "s": 37.7
+  },
+  {
+   "fuente": "Crossref",
+   "n": 92,
+   "s": 29.6
   },
   {
    "fuente": "OpenAlex",
-   "n": 18,
-   "s": 5.0
+   "n": 23,
+   "s": 12.3
   },
   {
    "fuente": "DataCite",
    "n": 8,
-   "s": 2.9
+   "s": 4.5
   },
   {
    "fuente": "ORCID",
    "n": 7,
-   "s": 0.9
+   "s": 1.5
   }
  ],
  "memoria": {
@@ -90,116 +95,17 @@
   },
   "arxiv": {
    "consultadas": 0,
-   "de_memoria": 64
+   "de_memoria": 63
   }
  },
  "cambios": {
-  "desde": "2026-12-07",
-  "cifras": {
-   "works": [
-    96,
-    95
-   ],
-   "cites": [
-    1119,
-    1128
-   ],
-   "i10": [
-    31,
-    32
-   ]
-  },
+  "desde": "2026-12-14",
+  "cifras": {},
   "obras_nuevas": [],
-  "obras_quitadas": [
-   {
-    "t": "On the interplay between mobility and hospitalization capacity: The SEIRHUD model",
-    "y": 2020
-   }
-  ],
-  "citas": [
-   {
-    "t": "On the Conceptuality Interpretation of Quantum and Relativity Theories",
-    "antes": 37,
-    "ahora": 41
-   },
-   {
-    "t": "Toward aitiopoietic cognition: bridging the evolutionary divide between biological and machine-learned causal systems",
-    "antes": 2,
-    "ahora": 4
-   },
-   {
-    "t": "Cycles and the Qualitative Evolution of Chemical Systems",
-    "antes": 46,
-    "ahora": 44
-   },
-   {
-    "t": "Modeling and Simulating Complex Conflict Management Using Reaction Networks",
-    "antes": 0,
-    "ahora": 1
-   },
-   {
-    "t": "Entangled cognition in immersive learning experience",
-    "antes": 33,
-    "ahora": 34
-   },
-   {
-    "t": "Trends and Challenges in Cognitive Modeling: An Interdisciplinary Approach Towards Thinking, Memory, and Decision-Making Simulations",
-    "antes": 4,
-    "ahora": 3
-   },
-   {
-    "t": "Towards a quantum World Wide Web",
-    "antes": 34,
-    "ahora": 35
-   },
-   {
-    "t": "Modeling Human Decision-Making: An Overview of the Brussels Quantum Approach",
-    "antes": 33,
-    "ahora": 34
-   },
-   {
-    "t": "Spin and Wind Directions I: Identifying Entanglement in Nature and Cognition",
-    "antes": 33,
-    "ahora": 34
-   },
-   {
-    "t": "Quantum Cognition Beyond Hilbert Space: Fundamentals and Applications",
-    "antes": 9,
-    "ahora": 10
-   },
-   {
-    "t": "Modeling and Using Context: 10th International and Interdisciplinary Conference, CONTEXT 2017, Paris, France, June 20-23, 2017, Proceedings",
-    "antes": 7,
-    "ahora": 8
-   },
-   {
-    "t": "The Quantum Nature of Identity in Human Thought: Bose-Einstein Statistics for Conceptual Indistinguishability",
-    "antes": 24,
-    "ahora": 23
-   },
-   {
-    "t": "Unitary Transformations in the Quantum Model for Conceptual Conjunctions and Its Application to Data Representation",
-    "antes": 7,
-    "ahora": 6
-   },
-   {
-    "t": "Existence, computability and stability for solutions of the diffusion equation with general piecewise constant argument",
-    "antes": 38,
-    "ahora": 39
-   },
-   {
-    "t": "Measuring Conceptual Entanglement in Collections of Documents",
-    "antes": 2,
-    "ahora": 3
-   }
-  ],
-  "obras_con_citas_nuevas": 18,
-  "sellos": {
-   "s2": [
-    82,
-    81
-   ]
-  }
+  "obras_quitadas": [],
+  "citas": [],
+  "obras_con_citas_nuevas": 0,
+  "sellos": {}
  },
  "manual": {
   "escritos": "2026-10-19",

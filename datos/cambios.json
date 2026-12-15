@@ -1,6 +1,18 @@
 {
- "generado": "2026-12-14",
+ "generado": "2026-12-15",
  "semanas": [
+  {
+   "fecha": "2026-12-15",
+   "desde": "2026-12-14",
+   "cifras": {},
+   "nuevas": [],
+   "eliminadas": [],
+   "modificadas": [],
+   "citas": [],
+   "sin_citantes": false,
+   "trayectoria": [],
+   "sellos": {}
+  },
   {
    "fecha": "2026-12-14",
    "desde": "2026-12-07",
