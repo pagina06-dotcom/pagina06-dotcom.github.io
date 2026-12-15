@@ -7,16 +7,18 @@ Plantillas del sitio según el handoff de Claude Design (dirección «Grilla»),
 | `index.html` | Sitio público (vista visitante): 9 pantallas, ES/EN, claro/oscuro, escritorio y móvil |
 | `admin.html` | Plantillas **estáticas** de administración: edición sobre el sitio y «Mi panel». Muestran qué se puede editar; los botones no guardan nada |
 | `scripts/actualizar.py` | Recolector de datos (solo biblioteca estándar de Python) |
+| `scripts/informe_semanal.py` | Informe semanal: qué cambió en el contenido y por qué |
 | `contenido/*.json` | Lo que se carga por formulario: textos, perfiles, charlas, proyectos, escritos, correcciones |
 | `datos/*.json` | Lo que genera el recolector. No se edita a mano |
 | `datos/sitio.js` | Paquete que lee la página (contenido + datos) |
 | `.github/workflows/actualizar.yml` | Ejecución semanal en GitHub Actions |
+| `pruebas/` | Pruebas automáticas del recolector |
 
 ## Abrir
 
 Doble clic en `index.html` (funciona sin servidor). Para la vista de Tomás, `admin.html`, o el enlace «Vista Tomás (plantilla)» en el pie.
 
-Rutas útiles: `#home/line-cot`, `#area-cooperation/sust`, `#area-free`, `#publications`, `#journey`, `#sources`; en `admin.html` también `#panel`, `#panel/pubs`, `#panel/profiles`, `#panel/content`, `#panel/sources` y, solo en local, `#panel/build`.
+Rutas útiles: `#home/line-cot`, `#area-cooperation/sust`, `#area-free`, `#publications`, `#journey`, `#sources`; en `admin.html` también `#panel`, `#panel/pubs`, `#panel/profiles`, `#panel/content`, `#panel/sources`, `#panel/changes` y, solo en local, `#panel/build`.
 
 ### Solo automático (herramienta local)
 
@@ -34,6 +36,8 @@ Cada ejecución del recolector escribe `datos/informe.json` y lo imprime en la t
 python scripts/actualizar.py            # todo (unos 4 min; arXiv pide 3 s entre consultas)
 python scripts/actualizar.py --rapido   # sin buscar arXiv por título
 python scripts/actualizar.py --sin-red  # solo rearma datos/sitio.js después de editar contenido/
+python scripts/actualizar.py --aceptar-cambios  # publica aunque haya cambios bruscos, después de revisarlos
+python -m unittest discover pruebas     # pruebas de la protección y del informe semanal (sin red)
 ```
 
 Fuentes que consulta: ORCID y OpenAlex (base de la lista), Crossref, DataCite, Semantic Scholar, zbMATH Open y arXiv (sellos de verificación). DBLP se lee desde Semantic Scholar. Las ubicaciones del mapa vienen de las instituciones de OpenAlex.
@@ -41,6 +45,10 @@ Fuentes que consulta: ORCID y OpenAlex (base de la lista), Crossref, DataCite, S
 **Búsquedas lentas.** zbMATH tarda unos 7 s por DOI y arXiv pide 3 s entre consultas por título. `datos/busquedas.json` recuerda la última búsqueda de cada obra en esas dos fuentes, así que cada semana solo se buscan las obras nuevas y, por turno, las 8 revisadas hace más tiempo (al menos 4 semanas). Si se borra ese archivo, la siguiente ejecución vuelve a buscarlas todas (unos 15 minutos).
 
 Si una fuente falla, se conservan sus sellos anteriores y la página de Fuentes lo indica. Si ORCID u OpenAlex fallan, no se sobrescribe nada.
+
+**Cambios bruscos.** Si las cifras bajan de golpe o aparecen muchas obras nuevas, la actualización **no se publica**: el sitio mantiene los datos anteriores y se abre un *issue* con la etiqueta `datos-retenidos`. Si el cambio es real, se publica desde Actions → «Actualizar datos» → Run workflow, marcando «Publicar aunque haya cambios bruscos». Si es un error de la fuente, no hay que hacer nada: cuando se corrige, se publica sola. Umbrales y detalle en la [decisión 0009](docs/tecnico/decisiones/0009-proteccion-ante-caidas-bruscas.md).
+
+**Informe semanal.** Cada actualización explica qué cambió en el sitio y por qué: publicaciones nuevas, eliminadas o corregidas, y qué citas ganó o perdió cada obra. Se ve en «Mi panel» → Cambios y llega como comentario al *issue* «Informe semanal de cambios». Detalle en la [decisión 0012](docs/tecnico/decisiones/0012-informe-semanal-de-cambios.md).
 
 **Clave de OpenAlex.** Desde noviembre de 2026 OpenAlex cobra cada consulta contra un presupuesto diario. Sin clave, ese presupuesto es pequeño (US$ 0,10) y lo comparten todos los que salen por la misma IP, como pasa en GitHub Actions. Con una clave gratuita (https://openalex.org/settings/api) el presupuesto es de US$ 1 al día, de sobra para una ejecución semanal. La clave se lee de la variable de entorno `OPENALEX_API_KEY`; en GitHub va como secreto del repositorio con ese mismo nombre.
 

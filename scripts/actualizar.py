@@ -5,6 +5,9 @@ Consulta las fuentes académicas, une los duplicados y escribe:
   datos/perfil.json          cifras, publicaciones por año, coautores, afiliaciones con ubicación
   datos/fuentes.json         estado y fecha de cada sincronización
   datos/busquedas.json       memoria de las búsquedas en arXiv y zbMATH (no va a la página)
+  datos/cambios.json         informe semanal: qué cambió en el contenido y por qué (historial; ver informe_semanal.py)
+  datos/cambios.js           lo mismo, para Mi panel
+  datos/citantes.json        quién cita cada obra, para explicar los cambios de citas (no va a la página)
   datos/informe.json         cómo fue esta ejecución: etapas, tiempos, consultas y qué cambió (Mi panel)
   datos/sitio.js             publicaciones, perfil, fuentes e informe + contenido/*.json, listo para la página
 
@@ -13,9 +16,12 @@ Uso:
   python scripts/actualizar.py --rapido   sin la búsqueda de arXiv por título
   python scripts/actualizar.py --sin-red  solo vuelve a armar datos/sitio.js (tras editar contenido/)
   python scripts/actualizar.py --solo-s2  solo reintenta Semantic Scholar (lo usa el flujo si pidió esperar)
+  python scripts/actualizar.py --aceptar-cambios  publica aunque haya cambios bruscos (tras revisarlos)
 
 Reglas: no se inventa nada. Si una fuente falla se conservan sus datos de la semana anterior;
 si fallan ORCID u OpenAlex (la base de la lista) no se sobrescribe nada.
+Si una cifra cambia de golpe respecto de lo publicado, no se publica: se mantienen los datos anteriores y el
+script termina con el código 3 para que el flujo semanal avise (decisión 0009).
 Las obras que solo trae ORCID se buscan en OpenAlex por DOI o título para recuperar sus citas.
 Variables de entorno opcionales: OPENALEX_API_KEY (recomendada) y CONTACTO_API.
 Solo usa la biblioteca estándar de Python 3.10+.
@@ -33,6 +39,8 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+
+import informe_semanal as semanal
 
 ORCID = "0000-0003-3014-8340"
 OPENALEX_AUTHOR = "A5026723884"
@@ -72,6 +80,13 @@ def etapa(nombre, t0, resultado):
     ETAPAS.append({"n": nombre, "s": round(time.time() - t0, 1), "r": resultado})
 REVISAR_POR_SEMANA = 8   # obras ya revisadas que se vuelven a buscar cada semana, por fuente (las más antiguas primero)
 REVISAR_DIAS = 28        # y solo si su última búsqueda tiene al menos estos días
+
+# Protección ante caídas bruscas (decisión 0009): umbrales respecto de lo publicado. Ver revisar_cambios.
+MAX_BAJA_CITAS = 20      # se retiene si las citas del perfil bajan más que esto…
+MAX_BAJA_CITAS_PCT = 3   # …o más que este porcentaje
+MIN_BAJA_OBRAS = 3       # se retiene si hay al menos estas obras visibles menos
+MAX_OBRAS_NUEVAS = 10    # se retiene si aparecen más obras nuevas que esto (posible homónimo)
+SALIDA_RETENIDO = 3      # código de salida cuando no se publica por un cambio brusco
 
 
 # ---------------------------------------------------------------- utilidades
@@ -224,6 +239,38 @@ def openalex_obras():
     return obras
 
 
+def openalex_buscar(oa):
+    """Un registro de OpenAlex por su id. Si se fusionó con otro, OpenAlex redirige y responde el que quedó."""
+    return pedir(oa_url(f"https://api.openalex.org/works/{oa}?select=id,title,type,is_paratext,is_retracted,"
+                        "authorships,referenced_works"))
+
+
+def openalex_citantes(obras):
+    """Qué obras citan a cada una: {"obras": {id: [citantes]}, "citantes": {id: [título, año]}}."""
+    ids = sorted({o["oa"] for o in obras if o.get("oa") and o.get("c")})
+    por_obra, citantes = {i: [] for i in ids}, {}
+    for i in range(0, len(ids), 50):
+        vistos, pagina = set(), 1
+        while True:  # con page= y no con cursor=: sin clave, OpenAlex solo permite page= después de la primera página
+            d = pedir(oa_url("https://api.openalex.org/works?filter=cites:" + "|".join(ids[i:i + 50]) +
+                             "&select=id,title,publication_year,referenced_works&sort=publication_date:desc"
+                             f"&per_page=200&page={pagina}"))
+            for w in d["results"]:
+                wid = w["id"].rsplit("/", 1)[-1]
+                vistos.add(wid)
+                citantes[wid] = [w.get("title"), w.get("publication_year")]
+                for ref in w.get("referenced_works") or []:
+                    ref = ref.rsplit("/", 1)[-1]
+                    if ref in por_obra and wid not in por_obra[ref]:
+                        por_obra[ref].append(wid)
+            if not d["results"] or len(vistos) >= d["meta"]["count"]:
+                break
+            pagina += 1
+        if len(vistos) != d["meta"]["count"]:  # una lista incompleta se vería como citas perdidas
+            raise RuntimeError(f"OpenAlex entregó {len(vistos)} de {d['meta']['count']} obras que citan")
+    return {"obras": {k: sorted(v) for k, v in por_obra.items()}, "citantes": dict(sorted(citantes.items()))}
+
+
 def openalex_instituciones(ids):
     out = {}
     ids = list(ids)
@@ -301,6 +348,7 @@ def unir(oa, orc, corr, autor_id):
             if not previa["doi"] and o["doi"]:
                 previa.update(id=o["id"], doi=o["doi"], v=o["v"], vtipo=o["vtipo"])
             previa["arxiv_oa"] = previa["arxiv_oa"] or o["arxiv_oa"]
+            previa.setdefault("absorbe", []).extend([o["oa"], o["id"]])
             continue
         obras.append(o)
         if doi:
@@ -330,6 +378,7 @@ def unir(oa, orc, corr, autor_id):
         if previa:
             if "orcid" not in previa["fuentes"]:
                 previa["fuentes"].append("orcid")
+            previa.setdefault("absorbe", []).extend([w["doi"], f"orcid:{w['put']}"])
             continue
         if w["ty"] in excluir_tipos or w["ty"] in ("other", "data-set", "lecture-speech"):
             continue
@@ -404,6 +453,7 @@ def recuperar_citas(obras, previas, autor_id, estado):
                 destino = en_lista[wid]
                 if "orcid" not in destino["fuentes"]:
                     destino["fuentes"].append("orcid")
+                destino.setdefault("absorbe", []).append(o["id"])
                 duplicadas.append(o)
                 continue
             f = ficha_openalex(w, autor_id)
@@ -841,7 +891,7 @@ def armar_perfil(autor, obras, corr, orcid_info):
 # ---------------------------------------------------------------- informe de la ejecución
 def comparar(previas, obras, perfil_prev, perfil):
     """Qué cambió respecto de la ejecución anterior: cifras del perfil, obras, citas por obra y sellos.
-    Es la misma comparación que necesita la protección ante caídas bruscas (tarea 2.3, decisión 0009)."""
+    Va en el informe de la ejecución; el informe semanal, con los motivos, está en informe_semanal.py."""
     if not previas or not perfil_prev:
         return None
     sp, sn = perfil_prev.get("stats", {}), perfil.get("stats", {})
@@ -909,6 +959,79 @@ def imprimir_informe(inf):
         log("    sin cambios")
 
 
+# ---------------------------------------------------------------- protección ante caídas bruscas
+def revisar_cambios(previas, obras, perfil_prev, perfil, corr, lineas):
+    """Compara lo recolectado con lo publicado y devuelve los cambios que superan un umbral (decisión 0009).
+
+    Lista vacía: se puede publicar. Cada motivo es {"k": qué cambió, "antes": …, "ahora": …}.
+    Las subidas normales no se retienen. Las obras que se quitan a mano en contenido/ (excluidas u
+    ocultas) tampoco cuentan como caída: ya las decidió una persona.
+    """
+    if not previas or not perfil_prev:
+        return []  # primera ejecución: no hay con qué comparar
+    sp, sn = perfil_prev.get("stats", {}), perfil.get("stats", {})
+    motivos = []
+
+    def retener(k, antes, ahora):
+        motivos.append({"k": k, "antes": antes, "ahora": ahora})
+
+    for k in ("cites", "h", "i10"):
+        antes, ahora = sp.get(k), sn.get(k)
+        if not antes:
+            continue
+        baja = antes - (ahora or 0)
+        if not ahora or (k != "cites" and baja > 0) or (
+                k == "cites" and (baja > MAX_BAJA_CITAS or baja > antes * MAX_BAJA_CITAS_PCT / 100)):
+            retener(k, antes, ahora)
+
+    quitadas = set(corr.get("obras_excluidas", [])) | set(lineas.get("ocultas", []))
+    tipos = set(corr.get("tipos_excluidos", []))
+    titulos = re.compile(corr.get("titulos_excluidos") or r"(?!)", re.I)
+    antes = sum(1 for o in previas if not o.get("oculta") and o["id"] not in quitadas and o.get("ty") not in tipos
+                and not (o["fuentes"] == ["orcid"] and titulos.search(o["t"])))
+    ahora = sum(1 for o in obras if not o.get("oculta"))
+    if antes - ahora >= MIN_BAJA_OBRAS or (antes and not ahora):
+        retener("works", antes, ahora)
+
+    # Una obra que solo cambió de identificador (p. ej. ahora tiene DOI) conserva su título: no es nueva.
+    ids, tits = {o["id"] for o in previas}, {norm(o["t"]) for o in previas}
+    nuevas = sum(1 for o in obras if o["id"] not in ids and norm(o["t"]) not in tits)
+    if nuevas > MAX_OBRAS_NUEVAS:
+        retener("nuevas", 0, nuevas)
+    return motivos
+
+
+def texto_aviso(motivos, semana):
+    """Detalle de una actualización retenida, en Markdown: es el texto del issue que abre el flujo semanal."""
+    nombres = {"cites": "Citas (OpenAlex)", "h": "Índice h", "i10": "Índice i10", "works": "Obras visibles",
+               "nuevas": "Obras nuevas en la semana"}
+    ls = [f"La actualización del {HOY} trajo cambios bruscos y **no se publicó**. "
+          f"El sitio sigue mostrando los datos del {semana['desde']}.", "",
+          "| Por qué se retuvo | Publicado | Recolectado |", "|---|---|---|"]
+    ls += [f"| {nombres[m['k']]} | {m['antes']} | {'vacío' if m['ahora'] is None else m['ahora']} |" for m in motivos]
+    ls += ["", "**Qué hacer**", "",
+           "- Si el cambio es **real**: Actions → «Actualizar datos» → Run workflow, con «Publicar aunque haya "
+           "cambios bruscos» marcado.",
+           "- Si es un **error de la fuente**: no hay que hacer nada. El próximo lunes se vuelve a consultar y, "
+           "si se corrigió, se publica sola y este aviso se cierra.",
+           "- Si aparecen obras que **no son suyas**: agregarlas a `obras_excluidas` en "
+           "`contenido/correcciones.json`.", "", "## Qué cambiaría en el sitio", ""]
+    return "\n".join(ls) + "\n" + semanal.a_markdown(semana, encabezado=False)
+
+
+def retener_publicacion(motivos):
+    """Deja los datos publicados como están y solo anota en fuentes.json que hay una actualización en revisión.
+    La anotación desaparece sola con la siguiente publicación, que vuelve a escribir el archivo."""
+    ruta = os.path.join(DATOS, "fuentes.json")
+    fu = leer_json(ruta)
+    fu["retenido"] = {"fecha": HOY, "motivos": motivos}
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    if repo:
+        fu["retenido"]["aviso"] = f"https://github.com/{repo}/issues?q=is%3Aopen+label%3Adatos-retenidos"
+    escribir_json(ruta, fu)
+    armar_paquete()
+
+
 # ---------------------------------------------------------------- paquete para la página
 def armar_paquete():
     contenido = {}
@@ -927,6 +1050,12 @@ def armar_paquete():
         f.write("window.SITIO = ")
         json.dump(paquete, f, ensure_ascii=False, separators=(",", ":"))
         f.write(";\n")
+    historial = leer_json(os.path.join(DATOS, "cambios.json"))
+    if historial:  # aparte de sitio.js: solo lo carga Mi panel
+        with open(os.path.join(DATOS, "cambios.js"), "w", encoding="utf-8") as f:
+            f.write("// Generado por scripts/actualizar.py. No editar a mano.\nwindow.CAMBIOS = ")
+            json.dump(historial, f, ensure_ascii=False, separators=(",", ":"))
+            f.write(";\n")
     log("datos/sitio.js listo")
 
 
@@ -936,6 +1065,9 @@ def main():
     ap.add_argument("--rapido", action="store_true", help="omite la búsqueda de arXiv por título")
     ap.add_argument("--sin-red", action="store_true", help="solo vuelve a armar datos/sitio.js")
     ap.add_argument("--solo-s2", action="store_true", help="solo reintenta Semantic Scholar sobre los datos publicados")
+    ap.add_argument("--aceptar-cambios", action="store_true", help="publica aunque haya cambios bruscos")
+    ap.add_argument("--aviso", metavar="RUTA", help="archivo donde dejar el detalle si la actualización se retiene")
+    ap.add_argument("--informe", metavar="RUTA", help="archivo donde dejar el informe semanal de cambios (Markdown)")
     a = ap.parse_args()
     os.makedirs(DATOS, exist_ok=True)
     if a.sin_red:
@@ -1003,6 +1135,41 @@ def main():
     perfil_prev = leer_json(os.path.join(DATOS, "perfil.json"))
     for o in obras:
         o.pop("coau", None)
+
+    cambios = comparar(previas, obras, perfil_prev, perfil)
+
+    log("Informe semanal: qué cambió y por qué…")
+    t0 = time.time()
+    ruta_cit = os.path.join(DATOS, "citantes.json")
+    citantes_prev, citantes = leer_json(ruta_cit), None
+    try:
+        citantes = openalex_citantes(obras)
+    except Exception as e:  # noqa: BLE001 - el informe sale igual, sin el detalle de quién cita
+        log(f"  ! quién cita cada obra: {e}")
+    semana = semanal.construir(HOY, previas, obras, perfil_prev, perfil, corr, lineas, OPENALEX_AUTHOR,
+                               openalex_buscar, citantes_prev, citantes)
+    for o in obras:
+        o.pop("absorbe", None)
+    etapa("Informe semanal: quién cita cada obra y motivos de los cambios", t0,
+          f"{len(citantes['citantes'])} obras que citan" if citantes else "sin detalle de citas")
+
+    motivos = revisar_cambios(previas, obras, perfil_prev, perfil, corr, lineas)
+    if motivos:
+        log("")
+        log("Cambios bruscos respecto de lo publicado: " +
+            ", ".join(f"{m['k']} {m['antes']} -> {m['ahora']}" for m in motivos))
+        if a.aceptar_cambios:
+            log("  se publican igual (--aceptar-cambios)")
+        else:
+            imprimir_informe(armar_informe(inicio, t_inicio, "rapido" if a.rapido else "completo", cambios))
+            if a.aviso:
+                with open(a.aviso, "w", encoding="utf-8") as f:
+                    f.write(texto_aviso(motivos, semana))
+            retener_publicacion(motivos)
+            log(f"RETENIDO: no se publicó nada; se mantienen los datos del {cambios['desde']}. "
+                "Si el cambio es real, repetir con --aceptar-cambios.")
+            sys.exit(SALIDA_RETENIDO)
+
     escribir_json(os.path.join(DATOS, "publicaciones.json"), {"generado": HOY, "obras": obras})
     escribir_json(os.path.join(DATOS, "perfil.json"), perfil)
     escribir_json(os.path.join(DATOS, "fuentes.json"), {"generado": HOY, "estado": estado})
@@ -1014,9 +1181,19 @@ def main():
         **{f: {k: v for k, v in sorted(memoria[f].items()) if k in ids} for f in MEMORIA_FUENTES}})
     cobertura = {k: sum(1 for o in obras if k in o["vf"]) for k in SELLOS}
     log("Sellos: " + ", ".join(f"{k} {v}" for k, v in cobertura.items()))
-    informe = armar_informe(inicio, t_inicio, "rapido" if a.rapido else "completo",
-                            comparar(previas, obras, perfil_prev, perfil))
+    informe = armar_informe(inicio, t_inicio, "rapido" if a.rapido else "completo", cambios)
     escribir_json(os.path.join(DATOS, "informe.json"), informe)
+    if citantes:
+        escribir_json(ruta_cit, {"_nota": "Qué obras citan a cada una según OpenAlex (id de la obra -> ids que la "
+                                          "citan; id que cita -> título y año). La usa el informe semanal para "
+                                          "explicar los cambios de citas; la página no la lee.",
+                                 "generado": HOY, **citantes})
+    if semana:
+        ruta_cam = os.path.join(DATOS, "cambios.json")
+        escribir_json(ruta_cam, semanal.agregar(leer_json(ruta_cam), semana))
+        if a.informe:
+            with open(a.informe, "w", encoding="utf-8") as f:
+                f.write(semanal.a_markdown(semana))
     armar_paquete()
     imprimir_informe(informe)
 

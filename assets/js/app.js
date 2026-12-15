@@ -150,6 +150,21 @@ const T = {
   noneYet: ['Nothing yet.', 'Aún no hay nada.'],
   srcT: ['Sources', 'Fuentes'], srcS: ['Sources are queried automatically every Monday. This is the state of the last query.', 'Las fuentes se consultan automáticamente cada lunes. Este es el estado de la última consulta.'],
   thSrc: ['SOURCE', 'FUENTE'], thSt: ['STATE', 'ESTADO'], thLast: ['LAST SYNC', 'ÚLTIMA SINCRONIZACIÓN'], thRes: ['RESULT', 'RESULTADO'], resN: ['{n} records', '{n} registros'],
+  /* informe semanal de cambios (decisión 0012) */
+  pChg: ['Changes', 'Cambios'], chT: ['Weekly changes', 'Cambios de cada semana'], seeChg: ['What changed →', 'Qué cambió →'],
+  chS: ['What changed on the site after each update, and why. The reasons come from the sources themselves.', 'Qué cambió en el sitio después de cada actualización y por qué. Los motivos salen de las propias fuentes.'],
+  chNone: ['There is no report yet. It appears after the next update.', 'Aún no hay informes. Aparecen después de la próxima actualización.'],
+  chWeek: ['Update of {d}', 'Actualización del {d}'], chSince: ['Compared with {d}', 'Comparado con el {d}'], chZero: ['No changes: the sources returned the same data.', 'Sin cambios: las fuentes entregaron lo mismo.'],
+  chPrev: ['Previous weeks', 'Semanas anteriores'], chRebuilt: ['Rebuilt afterwards from the published data', 'Reconstruido después a partir de los datos publicados'],
+  chNew: ['New publications', 'Publicaciones nuevas'], chGone: ['Publications no longer listed', 'Publicaciones que ya no están'], chMod: ['Publications with corrected data', 'Publicaciones con datos corregidos'],
+  chCit: ['Publications whose citations changed', 'Publicaciones que cambiaron sus citas'], chPath: ['Journey', 'Trayectoria'],
+  chCitN: ['New citation', 'Nueva cita'], chCitL: ['No longer counted', 'Ya no cuenta'], chNoCit: ['There is no record of who cited each work for this comparison, so citations have no detail.', 'No se guardó quién citaba cada obra para esta comparación, así que las citas van sin detalle.'],
+  chMore: ['… and {n} more', '… y {n} más'],
+  /* actualización retenida por un cambio brusco (decisión 0009) */
+  heldK: ['Under review', 'En revisión'],
+  heldSrc: ['The query of {d} brought sudden changes and is being reviewed before publishing. The site keeps the data of {g}.', 'La consulta del {d} trajo cambios bruscos y se está revisando antes de publicarla. El sitio mantiene los datos del {g}.'],
+  heldT: ['Update held back', 'Actualización retenida'], heldBtn: ['Review on GitHub ↗', 'Revisar en GitHub ↗'], heldNone: ['empty', 'vacío'],
+  'k.nuevas': ['new works', 'obras nuevas'],
   /* informe de la actualización (Mi panel) */
   pBuild: ['Update', 'Actualización'], seeBuild: ['How it went →', 'Cómo fue →'],
   bT: ['Last update', 'Última actualización'], bDev: ['Developer tool: only visible when the site is opened on this computer.', 'Herramienta de desarrollo: solo se ve al abrir el sitio en este computador.'], bS: ['How the site was built in the last run of the collector: what it queried, how long each step took and what changed since the previous run.', 'Cómo se armó el sitio en la última ejecución del recolector: qué consultó, cuánto tardó cada paso y qué cambió desde la ejecución anterior.'],
@@ -664,7 +679,9 @@ function play() {
 // Estado de una fuente. Un 429 ("demasiadas consultas") no es una falla: la fuente pidió esperar.
 const limite = e => !!e && (e.estado === 'espera' || (e.estado === 'error' && /^HTTP Error 429/.test(String(e.resultado))));
 const estK = e => !e ? null : e.estado === 'ok' ? 'ok' : limite(e) ? 'limit' : 'err';
-const proxAct = () => { const n = new Date(GEN + 'T00:00:00Z'); do n.setUTCDate(n.getUTCDate() + 1); while (n.getUTCDay() !== 1); return n.toISOString().slice(0, 10); };
+// Actualización retenida (decisión 0009): se consultó, pero un cambio brusco dejó publicados los datos anteriores.
+const HELD = DD.fuentes.retenido;
+const proxAct = () => { const n = new Date((HELD && HELD.fecha > GEN ? HELD.fecha : GEN) + 'T00:00:00Z'); do n.setUTCDate(n.getUTCDate() + 1); while (n.getUTCDay() !== 1); return n.toISOString().slice(0, 10); };
 const estRes = e => limite(e) ? t(e.reintento ? 'res429soon' : 'res429next', { d: fd(proxAct()) })
   : typeof e.resultado === 'number' ? t('resN', { n: e.resultado }) + (e.sin_revisar ? ' · ' + t('resPend', { k: e.sin_revisar }) : '') : e.resultado;
 function sourcesPage() {
@@ -676,6 +693,7 @@ function sourcesPage() {
   const s2cs = VIS.map(w => (w.vf && w.vf.s2 && w.vf.s2.cites) || 0).sort((a, b) => b - a), s2h = s2cs.filter((c, i) => c >= i + 1).length;
   const pst = DD.perfil.stats, s2k = estK(est.s2) || 'ok';
   return `<div class="wrap page">${pageHead(t('nav.sources'), t('src.sub'), prov(true, t('synced'), GEN))}
+  ${HELD ? `<p class="note">${t('heldSrc', { d: fd(HELD.fecha), g: fd(GEN) })}</p>` : ''}
   <section class="sec"><h2 class="h2" style="margin-bottom:18px">${t('how')}</h2><div class="steps">${cat.pasos.map((p, i) => `<div><b>0${i + 1}</b><h3>${esc(L(p[0]))}</h3><p>${esc(L(p[1]))}</p></div>`).join('')}</div></section>
   <section class="sec"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:18px"><h2 class="h2">${t('srcList')}</h2>
     <div class="legend2">${['ok', 'plan', 'block'].map(k => `<span class="sts" style="font-family:var(--sans);font-size:12.5px"><span class="sq-i ${mark(k)}"></span>${t('st.' + k)}</span>`).join('')}</div></div>
@@ -693,12 +711,12 @@ function sourcesPage() {
 /* ---------- Mi panel (plantillas estáticas) ---------- */
 function panel(sec) {
   const nRev = VIS.filter(w => w.linea_estado !== 'confirmada').length;
-  const nav = [['', 'pSum'], ['pubs', 'pPubs', nRev], ['profiles', 'pProf'], ['content', 'pMan'], ['sources', 'pSrc'], ...(LOCAL ? [['build', 'pBuild', t('devK')]] : [])];  // Actualización: herramienta de desarrollo, solo en local
+  const nav = [['', 'pSum'], ['pubs', 'pPubs', nRev], ['profiles', 'pProf'], ['content', 'pMan'], ['sources', 'pSrc'], ['changes', 'pChg'], ...(LOCAL ? [['build', 'pBuild', t('devK')]] : [])];  // Actualización: herramienta de desarrollo, solo en local
   const side = `<aside class="panel-side"><div class="b">${esc(C.perfil.nombre)}</div><div class="s">${t('panelS')}</div>
     <nav>${nav.map(([id, k, c]) => `<a href="#panel${id ? '/' + id : ''}" ${sec === id ? 'aria-current="page"' : ''}>${t(k)}${c ? `<small>${c}</small>` : ''}</a>`).join('')}</nav>
     <div class="vista">${t('view')}<div class="vsw"><a class="on" href="#home">Tomás</a><a href="index.html#home">${t('visitor')}</a></div>
       <div style="margin-top:14px">${t('langL')}</div><div class="vsw" role="group" aria-label="Language / Idioma">${['en', 'es'].map(l => `<button type="button" data-lang="${l}" class="${lang === l ? 'on' : ''}" aria-pressed="${lang === l}">${l.toUpperCase()}</button>`).join('')}</div></div></aside>`;
-  const body = { '': pSummary, pubs: pReview, profiles: pProfiles, content: pContent, sources: pSources, build: LOCAL ? pBuild : pSummary }[sec] || pSummary;
+  const body = { '': pSummary, pubs: pReview, profiles: pProfiles, content: pContent, sources: pSources, changes: pChanges, build: LOCAL ? pBuild : pSummary }[sec] || pSummary;
   return `<div class="panel">${side}<main class="panel-main">${body(nRev)}</main></div>`;
 }
 const pTitle = (k, s, right) => `<div style="display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap"><div><h1 class="h1">${t(k)}</h1><p class="lead" style="margin-top:6px;font-size:15px">${s}</p></div>${right || ''}</div>`;
@@ -739,11 +757,12 @@ function pSummary(nRev) {
     <details class="pdet"><summary>${t('seeWhich')}</summary><ul>${items.map(x => `<li>${fmt(x)}</li>`).join('')}</ul></details></div>
     <a class="btn sm" href="${href}"${ext ? ' target="_blank" rel="noopener"' : ''}>${t(btn)}</a></div>` : '';
   return `${pTitle('pSum', t('sumSub'))}
-  <div class="kpis"><div><span class="eyebrow" style="font-size:11px;color:var(--muted)">${t('lastUpd')}</span><b>${fd(GEN)}</b><small>■ ${t('correct')}${DD.informe && LOCAL ? ` · <a href="#panel/build">${t('seeBuild')}</a>` : ''}</small></div>
+  <div class="kpis"><div><span class="eyebrow" style="font-size:11px;color:var(--muted)">${t('lastUpd')}</span><b>${fd(GEN)}</b><small>${HELD ? '□ ' + t('heldK') : '■ ' + t('correct')}${CAMBIOS.length ? ` · <a href="#panel/changes">${t('seeChg')}</a>` : ''}${DD.informe && LOCAL ? ` · <a href="#panel/build">${t('seeBuild')}</a>` : ''}</small></div>
     <div><span class="eyebrow" style="font-size:11px;color:var(--muted)">${t('nextUpd')}</span><b>${fd(proxAct())}</b><small>${t('weeklyC')}</small></div>
     <div><span class="eyebrow" style="font-size:11px;color:var(--muted)">${t('pubFigs')}</span><b>${st.works} · ${st.cites} · ${st.h} · ${st.i10}</b><small>${t('figsNote')}</small></div></div>
   <div style="display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;margin-top:40px" class="sumgrid">
     <section><h2 class="h2" style="font-size:22px;margin-bottom:12px">${t('pendT')}</h2>
+      ${HELD ? `<div class="prow"><b>!</b><div><div class="t">${t('heldT')}</div><div class="m">${t('heldSrc', { d: fd(HELD.fecha), g: fd(GEN) })}<br>${HELD.motivos.map(m => `${t('k.' + m.k)}: ${m.k === 'nuevas' ? m.ahora : `${m.antes} → ${m.ahora ?? t('heldNone')}`}`).join(' · ')}</div></div>${HELD.aviso ? `<a class="btn solid sm" href="${esc(HELD.aviso)}" target="_blank" rel="noopener">${t('heldBtn')}</a>` : ''}</div>` : ''}
       <div class="prow"><b>${nRev}</b><div><div class="t">${t('pend1')}</div><div class="m">${t('pend1s')}</div></div><a class="btn solid sm" href="#panel/pubs">${t('review')}</a></div>
       ${!(PROF.free.subs || []).length ? `<div class="prow"><b>1</b><div><div class="t">${t('pend2')}</div><div class="m">${t('pend2s')}</div></div><a class="btn sm" href="#area-free">${t('configure')}</a></div>` : ''}
       ${empt.map(([k, ss]) => `<div class="prow"><b>${ss.length}</b><div><div class="t">${t('pend3', { p: esc(L(PROF[k].t)) })}</div><div class="m">${ss.map(s => esc(L(s.t))).join(', ')}.</div></div><a class="btn sm" href="#area-${k}/${ss[0].id}">${t('addContent')}</a></div>`).join('')}
@@ -792,6 +811,32 @@ function pContent() {
   ${list(t('writingT'), C.escritos.escritos, x => `<b>${esc(x.t)}</b> <span class="muted">· ${esc(x.y)}</span>`)}
   ${list(t('awards'), C.premios.premios, x => `<b>${esc(L(x.t))}</b> <span class="muted">· ${esc(x.y)}</span>`)}
   ${list(t('courses'), [], () => '')}${list(t('works2'), [], () => '')}`;
+}
+/* Informe semanal (datos/cambios.js): qué cambió en el contenido y por qué. No incluye nada del código. */
+const CAMBIOS = (window.CAMBIOS || {}).semanas || [];
+function cambiosSemana(x) {
+  const anio = o => o.y ? ` <span class="muted">· ${o.y}</span>` : '', de = (a, b) => `<span class="mono">${a ?? '—'} → <b>${b ?? '—'}</b></span>`;
+  const doi = o => o.doi ? `<a href="https://doi.org/${esc(encodeURI(o.doi))}" target="_blank" rel="noopener">${esc(o.t)}</a>` : esc(o.t);
+  const por = p => p ? `<div class="m">${esc(L(p))}</div>` : '';
+  const sec = (k, n, filas) => filas.length ? `<h3 class="h3">${t(k)}${n ? ` <span class="muted">(${filas.length})</span>` : ''}</h3><ul class="blist chg">${filas.map(f => `<li>${f}</li>`).join('')}</ul>` : '';
+  const sinC = x.sin_citantes ? `<p class="muted" style="font-size:13.5px">${t('chNoCit')}</p>` : '';
+  const mas = (n, xs) => n > xs.length ? `<div class="m">${t('chMore', { n: n - xs.length })}</div>` : '';
+  const html = sec('bFigs', 0, Object.entries(x.cifras).map(([k, c]) => `${t('k.' + k)}: ${de(c.antes, c.ahora)}${por(c.porque)}`))
+    + sec('chNew', 1, x.nuevas.map(o => doi(o) + anio(o) + por(o.porque)))
+    + sec('chGone', 1, x.eliminadas.map(o => esc(o.t) + anio(o) + por(o.porque)))
+    + sec('chMod', 1, x.modificadas.map(o => doi(o) + anio(o) + o.porque.map(por).join('')))
+    + sec('chCit', 1, x.citas.map(o => `${doi(o)} ${de(o.antes, o.ahora)}${por(o.porque)}`
+      + o.nuevas.map(c => `<div class="m">+ ${t('chCitN')}: ${esc(c.t || '—')}${anio(c)}</div>`).join('') + mas(o.n_nuevas, o.nuevas)
+      + o.perdidas.map(c => `<div class="m">− ${t('chCitL')}: ${esc(c.t || '—')}${anio(c)}. ${esc(L(c.porque))}</div>`).join('') + mas(o.n_perdidas, o.perdidas)))
+    + sinC + sec('chPath', 0, x.trayectoria.map(p => esc(L(p))))
+    + sec('bSeals', 0, Object.entries(x.sellos).map(([k, [a, b]]) => `${esc(VS[k] || k)}: ${de(a, b)}`));
+  return `<p class="muted" style="font-size:14px">${t('chSince', { d: fd(x.desde) })}${x.reconstruido ? ` · ${t('chRebuilt')}` : ''}</p>${html || `<p>${t('chZero')}</p>`}`;
+}
+function pChanges() {
+  const [u, ...resto] = CAMBIOS;
+  return `${pTitle('chT', t('chS'))}${!u ? `<p class="note" style="margin-top:24px">${t('chNone')}</p>` : `
+  <section style="margin-top:32px"><h2 class="h2" style="font-size:22px;margin-bottom:6px">${t('chWeek', { d: fd(u.fecha) })}</h2>${cambiosSemana(u)}</section>
+  ${resto.length ? `<section style="margin-top:40px"><h2 class="h2" style="font-size:22px;margin-bottom:6px">${t('chPrev')}</h2>${resto.map(x => `<details class="pdet chgw"><summary>${t('chWeek', { d: fd(x.fecha) })}</summary>${cambiosSemana(x)}</details>`).join('')}</section>` : ''}`}`;
 }
 /* Informe de la última ejecución del recolector (datos/informe.json): pasos, tiempos, consultas y cambios. */
 function pBuild() {

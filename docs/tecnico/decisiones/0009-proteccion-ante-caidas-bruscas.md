@@ -1,7 +1,7 @@
 # 0009 · Protección ante caídas bruscas en las fuentes
 
-- **Estado:** propuesta (evaluación de la tarea 2.3). Falta decidir la opción y los umbrales.
-- **Fecha:** 2026-11-17
+- **Estado:** aceptada
+- **Fecha:** 2026-12-15 (evaluada el 2026-11-17, tarea 2.3)
 
 ## Contexto
 
@@ -9,9 +9,11 @@ El sitio publica solo, cada lunes, lo que traen las fuentes. Si una fuente cambi
 
 La tarea 2.2 ([0006](0006-recuperar-citas-sin-sumarlas-al-perfil.md)) resuelve **ese** caso para las obras, pero no protege las cifras del perfil ni otros cambios.
 
+Volvió a pasar el 30-nov-2026, ya con el sitio publicado: las citas bajaron de 977 a 941 y el i10 de 30 a 27, y esas cifras estuvieron a la vista una semana. El 7-dic OpenAlex volvió a vincular las obras y el perfil subió a 1119.
+
 ### Qué puede pasar
 
-| Caso | Ejemplo | ¿Ya está cubierto? |
+| Caso | Ejemplo | ¿Estaba cubierto antes de esta decisión? |
 |---|---|---|
 | A. Una fuente no responde | Semantic Scholar devuelve 429 | **Sí:** se conservan sus datos anteriores ([0005](0005-no-inventar-datos.md)) |
 | B. ORCID u OpenAlex no responden | Caída del servicio | **Sí:** el script se detiene y no sobrescribe nada |
@@ -30,29 +32,37 @@ La tarea 2.2 ([0006](0006-recuperar-citas-sin-sumarlas-al-perfil.md)) resuelve *
 | 3. Publicar y marcar | Se publica igual, con un aviso visible «cifra en revisión» y un *issue* | El sitio siempre está al día | El visitante ve la caída; el aviso confunde | 2–3 h |
 | 4. Suavizar | Mostrar el máximo de las últimas semanas | Sin intervención | **Inventa cifras**: contradice [0005](0005-no-inventar-datos.md). Descartada | — |
 
-## Propuesta
+## Decisión
 
-**Opción 2: retener y avisar**, con estos umbrales iniciales (se ajustan con el uso):
+**Opción 2: retener y avisar.** Antes de escribir, el recolector compara lo recolectado con lo publicado:
 
-| Qué se compara con la semana anterior | Se retiene si… |
-|---|---|
-| Citas del perfil (`stats.cites`) | bajan más de 3 % o más de 20 citas |
-| Índice h o i10 | bajan |
-| Obras visibles (`stats.works`) | bajan en 3 o más |
-| Obras nuevas en la semana | son más de 10 (posible homónimo) |
-| Cualquier cifra del perfil | llega vacía o en cero |
+| Qué se compara con lo publicado | Se retiene si… | Constante en `scripts/actualizar.py` |
+|---|---|---|
+| Citas del perfil (`stats.cites`) | bajan más de 20 citas o más de 3 % | `MAX_BAJA_CITAS`, `MAX_BAJA_CITAS_PCT` |
+| Índice h o i10 | bajan | — |
+| Obras visibles | hay 3 o más menos | `MIN_BAJA_OBRAS` |
+| Obras nuevas | son más de 10 (posible homónimo) | `MAX_OBRAS_NUEVAS` |
+| Citas, h o i10 | llegan vacíos o en cero | — |
 
-Las subidas normales (nuevas citas, una o dos obras nuevas) se publican sin revisión.
+Con estos umbrales, de las actualizaciones del 18-nov al 14-dic-2026 solo se habría retenido la del 30-nov. Se ajustan con el uso.
 
-### Cómo se implementaría
+### Qué no se retiene
 
-1. En `scripts/actualizar.py`, antes de escribir `datos/`, comparar con los archivos actuales. Si algo supera un umbral, escribir el detalle en un archivo temporal y terminar con un código de salida especial, sin tocar `datos/`.
-2. En el workflow:
-   - un paso que, con ese código, abra un *issue* con el detalle (permiso `issues: write`, con el token automático de Actions);
-   - una opción `aceptar_cambios` en «Run workflow» que publica aunque se superen los umbrales.
-3. En `datos/fuentes.json`, registrar `"retenido": true` con la fecha, para que la página de Fuentes indique que los datos están en revisión.
+- Las subidas normales: citas nuevas, hasta 10 obras nuevas.
+- Las obras que se quitan a mano en `contenido/` (`obras_excluidas`, `ocultas`): ya las decidió una persona.
+- Una obra que solo cambia de identificador, por ejemplo porque ahora tiene DOI: se reconoce por el título.
 
-## A decidir
+### Qué pasa cuando se retiene
 
-- [ ] ¿Opción 2? ¿Los umbrales propuestos sirven como punto de partida?
-- [ ] ¿Quién recibe el aviso: solo Victor, o también Tomás?
+1. `actualizar.py` no toca los datos publicados. Solo anota en `datos/fuentes.json` la clave `retenido` (fecha y motivos) y termina con el código 3.
+2. El flujo semanal abre un *issue* con la etiqueta `datos-retenidos`, con las cifras y el detalle de qué cambiaría y por qué ([0012](0012-informe-semanal-de-cambios.md)). Si ya hay uno abierto, le agrega un comentario. La ejecución queda en rojo.
+3. El *issue* se asigna a la cuenta dueña del repositorio, o a la que indique la variable `AVISAR_A`.
+4. La página de Fuentes dice que la última consulta está en revisión y de qué fecha son los datos que se ven. «Mi panel» muestra además los motivos y el enlace al aviso.
+
+### Cómo se resuelve
+
+- **El cambio es real:** Actions → «Actualizar datos» → Run workflow, marcando «Publicar aunque haya cambios bruscos». Es lo mismo que `python scripts/actualizar.py --aceptar-cambios`.
+- **Es un error de la fuente:** no hay que hacer nada. Cada lunes se vuelve a consultar y, cuando las cifras se recuperan, se publica sola.
+- En ambos casos el aviso se cierra solo al publicar.
+
+Un cambio del propio recolector también puede activar la protección, por ejemplo si une más duplicados. En ese caso se publica con `--aceptar-cambios`.

@@ -6,9 +6,15 @@ on:
   schedule:
     - cron: "0 6 * * 1"   # lunes 06:00 UTC
   workflow_dispatch:
+    inputs:
+      aceptar_cambios:
+        description: "Publicar aunque haya cambios bruscos (solo después de revisarlos)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
+  issues: write   # aviso de actualización retenida (decisión 0009)
 
 jobs:
   actualizar:
@@ -19,20 +25,34 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      # Código 3: hubo cambios bruscos y no se publicó (decisión 0009). Cualquier otro error detiene el flujo.
       - name: Recolectar
+        id: recolectar
         env:
+          ACEPTAR: ${{ inputs.aceptar_cambios && '--aceptar-cambios' || '' }}
           CONTACTO_API: ${{ vars.CONTACTO_API }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
-        run: python scripts/actualizar.py
+        run: |
+          codigo=0
+          python scripts/actualizar.py $ACEPTAR --aviso "$RUNNER_TEMP/aviso.md" --informe "$RUNNER_TEMP/informe.md" || codigo=$?
+          if [ "$codigo" = 3 ]; then
+            echo "retenido=si" >> "$GITHUB_OUTPUT"
+          elif [ "$codigo" != 0 ]; then
+            exit "$codigo"
+          fi
+      # Si se retuvo, lo único que cambia es la marca «en revisión»; los datos publicados quedan igual.
       - name: Publicar cambios
+        env:
+          MENSAJE: ${{ steps.recolectar.outputs.retenido == 'si' && 'actualización retenida' || 'actualización semanal' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add datos/
-          git diff --cached --quiet || git commit -m "datos: actualización semanal $(date +%F)"
+          git diff --cached --quiet || git commit -m "datos: $MENSAJE $(date +%F)"
           git push
       # Si Semantic Scholar pidió esperar (429), el panel ya dice "se vuelve a consultar en unos minutos".
       - name: Reintentar Semantic Scholar
+        if: steps.recolectar.outputs.retenido != 'si'
         env:
           CONTACTO_API: ${{ vars.CONTACTO_API }}
         run: |
@@ -43,3 +63,47 @@ jobs:
             git diff --cached --quiet || git commit -m "datos: reintento de Semantic Scholar $(date +%F)"
             git push
           fi
+      # Un solo issue abierto a la vez: si la semana siguiente sigue retenida, se agrega un comentario.
+      # A quién se asigna: la variable AVISAR_A del repositorio o, si no existe, la cuenta dueña.
+      - name: Avisar que la actualización se retuvo
+        if: steps.recolectar.outputs.retenido == 'si'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AVISAR_A: ${{ vars.AVISAR_A || github.repository_owner }}
+        run: |
+          gh label create datos-retenidos --color B60205 --description "Actualización semanal sin publicar, por revisar" --force
+          abierto=$(gh issue list --label datos-retenidos --state open --json number --jq '.[0].number // empty')
+          if [ -n "$abierto" ]; then
+            gh issue comment "$abierto" --body-file "$RUNNER_TEMP/aviso.md"
+          else
+            nuevo=$(gh issue create --title "Actualización retenida: cambios bruscos por revisar" --label datos-retenidos --body-file "$RUNNER_TEMP/aviso.md")
+            gh issue edit "$nuevo" --add-assignee "$AVISAR_A" || echo "::warning::No se pudo asignar el aviso a $AVISAR_A"
+          fi
+          echo "::error::Cambios bruscos en las fuentes: la actualización no se publicó. Ver el issue con la etiqueta datos-retenidos."
+          exit 1   # la ejecución queda en rojo a propósito, para que se note
+      # Informe semanal (decisión 0012): un solo issue permanente y un comentario por actualización; GitHub lo
+      # envía por correo a quien esté asignado. Si falla, los datos ya están publicados: no se marca como error.
+      - name: Enviar el informe semanal
+        if: steps.recolectar.outputs.retenido != 'si'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AVISAR_A: ${{ vars.AVISAR_A || github.repository_owner }}
+        run: |
+          [ -s "$RUNNER_TEMP/informe.md" ] || exit 0
+          gh label create informe-semanal --color 1D76DB --description "Qué cambió en el sitio cada semana" --force
+          n=$(gh issue list --label informe-semanal --state open --json number --jq '.[0].number // empty')
+          if [ -z "$n" ]; then
+            url=$(gh issue create --title "Informe semanal de cambios" --label informe-semanal --body "Cada actualización agrega aquí un comentario con lo que cambió en el sitio y por qué: publicaciones, citas y trayectoria. No cerrar este issue.")
+            n=${url##*/}
+            gh issue edit "$n" --add-assignee "$AVISAR_A" || echo "::warning::No se pudo asignar el informe a $AVISAR_A"
+          fi
+          gh issue comment "$n" --body-file "$RUNNER_TEMP/informe.md"
+      - name: Cerrar el aviso si ya se publicó
+        if: steps.recolectar.outputs.retenido != 'si'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in $(gh issue list --label datos-retenidos --state open --json number --jq '.[].number'); do
+            gh issue close "$n" --comment "Datos publicados el $(date +%F)."
+          done

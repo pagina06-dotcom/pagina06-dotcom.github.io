@@ -134,6 +134,14 @@ Si una fuente falla, se conservan sus sellos de la semana anterior y `datos/fuen
 
 Una entrada por fuente (`orcid`, `openalex`, `crossref`, `datacite`, `s2`, `dblp`, `zbmath`, `arxiv`) y por proceso (`recuperacion`). `estado` es `ok` o `error`; `resultado` es el número de registros o el mensaje de error. La página de Fuentes del sitio lee este archivo.
 
+Si la última actualización se retuvo por un cambio brusco ([0009](decisiones/0009-proteccion-ante-caidas-bruscas.md)), el archivo lleva además `retenido`. Desaparece con la siguiente publicación:
+
+```json
+"retenido": { "fecha": "2026-11-30", "motivos": [ { "k": "cites", "antes": 977, "ahora": 941 } ], "aviso": "https://github.com/…/issues?…" }
+```
+
+`k` es `cites`, `h`, `i10`, `works` (obras visibles) o `nuevas` (obras nuevas en la semana).
+
 ### 3.5 `busquedas.json`: memoria de las búsquedas lentas
 
 ```json
@@ -173,6 +181,27 @@ Dos fuentes de sellos son lentas: zbMATH tarda unos 7 s por DOI y arXiv pide 3 s
 | `reintento_s2` | Solo si el flujo reintentó Semantic Scholar (`--solo-s2`) |
 
 Entra en `sitio.js` y se muestra en Mi panel → Actualización, solo al abrir el sitio en local (herramienta de desarrollo). El recolector imprime el mismo resumen en la terminal.
+
+### 3.7 `cambios.json` y `cambios.js`: informe semanal
+
+Qué cambió en el contenido en cada actualización y por qué ([0012](decisiones/0012-informe-semanal-de-cambios.md)). `semanas` guarda hasta 26 informes, el más reciente primero. `cambios.js` es lo mismo, para «Mi panel».
+
+| Campo | Significado |
+|---|---|
+| `fecha`, `desde` | Fecha de la actualización y de los datos con que se comparó |
+| `cifras` | Por cada cifra que cambió (`works`, `cites`, `h`, `i10`): `antes`, `ahora`, `porque` |
+| `nuevas`, `eliminadas`, `modificadas` | Obras con `t`, `y`, `doi` y `porque` |
+| `citas` | Obras con `antes`, `ahora`, quién la cita ahora (`nuevas`, `n_nuevas`) y quién dejó de contar (`perdidas`, `n_perdidas`) |
+| `sin_citantes` | `true` si no había registro anterior de quién cita |
+| `trayectoria` | Cambios en formación, cargos e instituciones |
+| `sellos` | `[antes, ahora]` por fuente |
+| `reconstruido` | `true` en los informes hechos después, a partir de los datos publicados |
+
+`porque` es un texto `[inglés, español]`.
+
+### 3.8 `citantes.json`: quién cita cada obra
+
+`obras` (id de OpenAlex de la obra → ids que la citan) y `citantes` (id → `[título, año]`). Solo sirve para explicar los cambios de citas de la semana siguiente; la página no lo lee.
 
 ## 4. Contenido editable (`contenido/`)
 
