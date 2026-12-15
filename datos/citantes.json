@@ -1,0 +1,3958 @@
+{
+ "_nota": "Qué obras citan a cada una según OpenAlex (id de la obra -> ids que la citan; id que cita -> título y año). La usa el informe semanal para explicar los cambios de citas; la página no la lee.",
+ "generado": "2026-12-15",
+ "obras": {
+  "W1422654747": [
+   "W2978564980",
+   "W2989999075",
+   "W3162700728"
+  ],
+  "W1552350532": [
+   "W1122742452",
+   "W1602026409",
+   "W2062965047",
+   "W2070160870",
+   "W2225076184",
+   "W2293809318",
+   "W3017120257",
+   "W7134951423",
+   "W7164579726"
+  ],
+  "W1564053605": [
+   "W2569178083",
+   "W2898685491",
+   "W2948713649",
+   "W4224133005",
+   "W4297382889",
+   "W4312213888",
+   "W4399834895",
+   "W4410826742"
+  ],
+  "W1567975588": [
+   "W1947472008",
+   "W2062965047",
+   "W2088987710",
+   "W2401478259",
+   "W2556391838",
+   "W2605314871",
+   "W2752929558",
+   "W2789307282",
+   "W2789451515",
+   "W2791939282",
+   "W2792204165",
+   "W2897443919",
+   "W2907176537",
+   "W3039732669",
+   "W3092821367",
+   "W3136514167",
+   "W3168982779",
+   "W4221102768",
+   "W4296300207",
+   "W7158543190"
+  ],
+  "W1602026409": [
+   "W2156902004",
+   "W2604863531",
+   "W2765391331",
+   "W2895867299"
+  ],
+  "W1613087941": [
+   "W1580059540",
+   "W1759793593",
+   "W1818533712",
+   "W2225076184",
+   "W2235621574",
+   "W2395234069",
+   "W2590324701",
+   "W2598576732",
+   "W2900196585",
+   "W2901420311",
+   "W2944439771",
+   "W3041776900",
+   "W3094903265",
+   "W4213422253",
+   "W4232907226",
+   "W4313427982",
+   "W4399834895"
+  ],
+  "W1771472876": [
+   "W1913993879",
+   "W2097212070",
+   "W2186993535",
+   "W2211627966",
+   "W2263924878",
+   "W2263949698",
+   "W2342516166",
+   "W2524079042",
+   "W2527600101",
+   "W2553979336",
+   "W2562431403",
+   "W2562968750",
+   "W2624172193",
+   "W2753321237",
+   "W2787873728",
+   "W2807445571",
+   "W2883281068",
+   "W2888883456",
+   "W2890433505",
+   "W2891709353",
+   "W2898131902",
+   "W2902226170",
+   "W2942219642",
+   "W2978564980",
+   "W2990104612",
+   "W3013122905",
+   "W3017578021",
+   "W3022937283",
+   "W3040233034",
+   "W3117225063",
+   "W3134579142",
+   "W3210348850",
+   "W4205451681",
+   "W4224305793",
+   "W4293528169",
+   "W4327682165",
+   "W4376607219",
+   "W4383265176",
+   "W4384564607",
+   "W4385791193",
+   "W4402476614",
+   "W4402641832",
+   "W4407820979",
+   "W4409815561",
+   "W4412004422",
+   "W4412488139",
+   "W7117585548",
+   "W7135019230",
+   "W7139078717",
+   "W7151551879"
+  ],
+  "W1818533712": [
+   "W1552350532",
+   "W1602026409",
+   "W1696579707",
+   "W2062965047",
+   "W2064586232",
+   "W2090060335",
+   "W2111417231",
+   "W2147986396",
+   "W2156902004",
+   "W2187695885",
+   "W2209251994",
+   "W2218197447",
+   "W2235621574",
+   "W2403955979",
+   "W2530019639",
+   "W2569797036",
+   "W2582810483",
+   "W2587214910",
+   "W2765391331",
+   "W2898877633",
+   "W2944439771",
+   "W2952096141",
+   "W2963187775",
+   "W2978564980",
+   "W3022812413",
+   "W3099500727",
+   "W3132891169",
+   "W4214637195",
+   "W4224305793",
+   "W4292712324",
+   "W4293528169",
+   "W4294193036",
+   "W4382045353",
+   "W4382284367",
+   "W4382362536",
+   "W4387533487",
+   "W4390119430",
+   "W4401369554",
+   "W4402618331",
+   "W4414769092",
+   "W7133541723",
+   "W7148565582",
+   "W7167904591",
+   "W7222427527"
+  ],
+  "W1991041849": [
+   "W2208552489",
+   "W2608107484",
+   "W2782575280",
+   "W2796254084",
+   "W2803634166",
+   "W2808286499",
+   "W2907469738",
+   "W3002493446",
+   "W3031378268",
+   "W3088916485",
+   "W3112810987",
+   "W3129681319",
+   "W3162478620",
+   "W3201450619",
+   "W3204032746",
+   "W4207042048",
+   "W4210363192",
+   "W4235040010",
+   "W4236166796",
+   "W4307878328",
+   "W4360593850",
+   "W4361796217",
+   "W4380882408",
+   "W4385433537",
+   "W4389482472",
+   "W4402961589",
+   "W4404276511",
+   "W4411715705",
+   "W4414579661",
+   "W4415087755",
+   "W57848938",
+   "W7138928759",
+   "W7153981684",
+   "W7164734469",
+   "W7166061496",
+   "W7197003544",
+   "W7240815460",
+   "W7241641722",
+   "W7241705683"
+  ],
+  "W2023205416": [
+   "W2076311205",
+   "W2102089979",
+   "W2111951435",
+   "W2115372934",
+   "W2521660219",
+   "W2586827018",
+   "W2739673359",
+   "W2751473477",
+   "W2770082463",
+   "W2776911035",
+   "W2888152939",
+   "W2889702513",
+   "W2940907552",
+   "W2955325176",
+   "W2966977243",
+   "W2967872274",
+   "W2985873120",
+   "W3036771124",
+   "W3040773752",
+   "W3118804957",
+   "W3133221138",
+   "W3138795770",
+   "W3189838072",
+   "W3216082007",
+   "W4250003787",
+   "W4293404498",
+   "W4306651821",
+   "W4317538704",
+   "W4388044693",
+   "W4392195094",
+   "W4393235269",
+   "W4407125400",
+   "W4412639315",
+   "W7118896272",
+   "W7148561379",
+   "W7154980877",
+   "W7167366134",
+   "W7172515406"
+  ],
+  "W2044688788": [
+   "W1734060480",
+   "W1939532014",
+   "W1965630605",
+   "W1981110975",
+   "W1993033701",
+   "W2002130364",
+   "W2024494620",
+   "W2029148348",
+   "W2044190316",
+   "W2054136413",
+   "W2055815983",
+   "W2082102376",
+   "W2082620384",
+   "W2586827018",
+   "W2604804688",
+   "W2626658976",
+   "W2742124184",
+   "W2803905384",
+   "W2918381461",
+   "W2940907552",
+   "W2945601503",
+   "W2985873120",
+   "W2990696124",
+   "W2994813299",
+   "W3006682189",
+   "W3043017930",
+   "W3045455864",
+   "W3048396061",
+   "W3092095326",
+   "W3110625162",
+   "W3115241073",
+   "W3133221138",
+   "W3157579223",
+   "W3216082007",
+   "W4210976547",
+   "W4211177562",
+   "W4229059541",
+   "W4282835904",
+   "W4362661478",
+   "W4380884801",
+   "W4403648747",
+   "W4406205538",
+   "W7172515406"
+  ],
+  "W2070160870": [
+   "W1602618379",
+   "W1771472876",
+   "W2097212070",
+   "W2134453970",
+   "W2211627966",
+   "W2263924878",
+   "W2298827021",
+   "W2735522296",
+   "W2770075313",
+   "W2883281068",
+   "W2898116326",
+   "W2944439771",
+   "W2978564980",
+   "W3015877461",
+   "W3095128604",
+   "W3146902738",
+   "W3205000659",
+   "W4226238045",
+   "W4385791193",
+   "W4387796536",
+   "W4389145772",
+   "W4412488139",
+   "W7163417935"
+  ],
+  "W2097212070": [
+   "W1602618379",
+   "W1771472876",
+   "W1913993879",
+   "W2211627966",
+   "W2263924878",
+   "W2342516166",
+   "W2398356593",
+   "W2524079042",
+   "W2562968750",
+   "W2765697504",
+   "W2787873728",
+   "W2807519251",
+   "W2883281068",
+   "W2887491794",
+   "W2897443919",
+   "W2898877633",
+   "W2942219642",
+   "W2952686495",
+   "W2978564980",
+   "W2991280788",
+   "W3040233034",
+   "W3168982779",
+   "W3205000659",
+   "W4280650966",
+   "W4284994165",
+   "W4285203183",
+   "W4293528169",
+   "W4366495019",
+   "W4366506491",
+   "W4381887282",
+   "W4410785635",
+   "W4411710861",
+   "W4416768191",
+   "W7132345453"
+  ],
+  "W2102089979": [
+   "W1939532014",
+   "W1993033701",
+   "W2029148348",
+   "W2082620384",
+   "W2115372934",
+   "W2513813071",
+   "W2586827018",
+   "W2603542455",
+   "W2604804688",
+   "W2626658976",
+   "W2742124184",
+   "W2772491215",
+   "W2786646764",
+   "W2803905384",
+   "W2918381461",
+   "W2940907552",
+   "W2945601503",
+   "W2985873120",
+   "W2990696124",
+   "W2994813299",
+   "W3043017930",
+   "W3115241073",
+   "W3118804957",
+   "W3133221138",
+   "W3194037614",
+   "W3205436443",
+   "W3216082007",
+   "W4211177562",
+   "W4229059541",
+   "W4362661478",
+   "W4387531715",
+   "W4403389985",
+   "W4403648747",
+   "W4406205538",
+   "W7136061843"
+  ],
+  "W2115372934": [
+   "W2381314254",
+   "W2566152613",
+   "W2891900945",
+   "W2985873120",
+   "W3110345540",
+   "W3132666330",
+   "W3162928228",
+   "W4282835904",
+   "W4386055247",
+   "W7116700637"
+  ],
+  "W2132300843": [
+   "W1413579979",
+   "W2023205416",
+   "W2082455496",
+   "W2115372934",
+   "W2586827018",
+   "W2603542455",
+   "W2940907552",
+   "W2985873120",
+   "W3110625162",
+   "W3118804957",
+   "W3133221138",
+   "W3194037614",
+   "W3216082007",
+   "W4210505024",
+   "W4281746823",
+   "W4306651821",
+   "W4393235269",
+   "W4412639315",
+   "W7166840673",
+   "W7172515406"
+  ],
+  "W2133253438": [
+   "W2127621900",
+   "W2395234069",
+   "W3041776900",
+   "W4213422253",
+   "W4224133005",
+   "W4297382889",
+   "W4312213888",
+   "W4399834895",
+   "W4410826742",
+   "W643874393"
+  ],
+  "W2134453970": [
+   "W1122742452",
+   "W1602618379",
+   "W1771472876",
+   "W1973639715",
+   "W1986738777",
+   "W2097212070",
+   "W2211627966",
+   "W2263924878",
+   "W2499729039",
+   "W2524079042",
+   "W2765391331",
+   "W2787873728",
+   "W2883281068",
+   "W2887491794",
+   "W2897423904",
+   "W2987973180",
+   "W3015938445",
+   "W3113980158",
+   "W3131349718",
+   "W3194925155",
+   "W3215023930",
+   "W4231336917",
+   "W4402476614",
+   "W4403222695",
+   "W4404826334",
+   "W4415909842",
+   "W4416768191",
+   "W7214088057",
+   "W777486201"
+  ],
+  "W2203448447": [
+   "W2211627966",
+   "W2256117879",
+   "W2553979336",
+   "W2622037396",
+   "W2765620856",
+   "W2770075313",
+   "W2787873728",
+   "W2802441406",
+   "W2887491794",
+   "W2898491638",
+   "W2922873815",
+   "W2948311753",
+   "W2978564980",
+   "W2997037034",
+   "W3095128604",
+   "W3123216939",
+   "W3127691782",
+   "W3203831525",
+   "W3205000659",
+   "W3210348850",
+   "W4200314524",
+   "W4205451681",
+   "W4226238045",
+   "W4382045512",
+   "W4382050583",
+   "W4387796536",
+   "W4409125968",
+   "W4412004422",
+   "W7117989620",
+   "W7140187243",
+   "W7153991274",
+   "W7250537348"
+  ],
+  "W2218197447": [
+   "W2765697504",
+   "W2902237463",
+   "W2978564980",
+   "W3205000659",
+   "W4394819071",
+   "W4407034319"
+  ],
+  "W2225076184": [
+   "W2555539656",
+   "W2968787232",
+   "W3000436493",
+   "W3039732669",
+   "W4224305793"
+  ],
+  "W2342516166": [
+   "W2622037396",
+   "W2761073049",
+   "W2788247460",
+   "W2975278408",
+   "W4220794897",
+   "W4250784356",
+   "W4312206445",
+   "W7122810009",
+   "W7162416930",
+   "W7204888975"
+  ],
+  "W2524079042": [
+   "W2604863531",
+   "W2765391331",
+   "W2787873728",
+   "W2795666568",
+   "W2887491794",
+   "W2941095133",
+   "W2978564980",
+   "W3006298510",
+   "W3039732669",
+   "W3094649618",
+   "W3123216939",
+   "W3124803583",
+   "W3127691782",
+   "W4382050583",
+   "W4400003476",
+   "W4411201385",
+   "W4412489567",
+   "W7162416930"
+  ],
+  "W2562968750": [
+   "W2604863531",
+   "W2765391331",
+   "W2787873728",
+   "W2810361907",
+   "W4220794897",
+   "W4300021076",
+   "W4362473467",
+   "W4413748260"
+  ],
+  "W2586827018": [
+   "W2603542455",
+   "W2762261729",
+   "W2786646764",
+   "W2888152939",
+   "W2940907552",
+   "W2985873120",
+   "W3006682189",
+   "W3110345540",
+   "W3110625162",
+   "W3118804957",
+   "W3133221138",
+   "W3189838072",
+   "W3194037614",
+   "W3196520473",
+   "W3216082007",
+   "W4210505024",
+   "W4281746823",
+   "W4282835904",
+   "W4379207727",
+   "W4386055247",
+   "W4393235269",
+   "W4409574035",
+   "W4412639315",
+   "W4413080894",
+   "W4417133685",
+   "W7116700637",
+   "W7124838973",
+   "W7166712249",
+   "W7166840673",
+   "W7172515406",
+   "W7221006175"
+  ],
+  "W2603542455": [
+   "W2940907552",
+   "W2985873120",
+   "W3084156028",
+   "W3194037614",
+   "W3216082007",
+   "W4210505024",
+   "W4282835904",
+   "W4306651821",
+   "W7153860391",
+   "W7166840673",
+   "W7172515406"
+  ],
+  "W2604863531": [
+   "W2173802306",
+   "W2622037396",
+   "W2770075313",
+   "W2787873728",
+   "W2885546058",
+   "W2887491794",
+   "W2893417236",
+   "W2898491638",
+   "W2943676748",
+   "W2964299903",
+   "W2978564980",
+   "W2984819664",
+   "W2997037034",
+   "W3007551256",
+   "W3123216939",
+   "W3124803583",
+   "W3127691782",
+   "W3146902738",
+   "W4243882989",
+   "W4280503366",
+   "W4321231196",
+   "W4362473467",
+   "W4382050583",
+   "W4383265176",
+   "W4385791193",
+   "W4387796536",
+   "W4410138337",
+   "W4411201385",
+   "W4411466459",
+   "W4412488139",
+   "W4412489567",
+   "W4414769092",
+   "W4416735204",
+   "W7128958253",
+   "W7214127220"
+  ],
+  "W2622037396": [
+   "W2203448447",
+   "W2770075313",
+   "W2787873728",
+   "W2802441406",
+   "W2887491794",
+   "W2898491638",
+   "W2922873815",
+   "W2926024095",
+   "W2978564980",
+   "W2997037034",
+   "W3035698219",
+   "W3095128604",
+   "W3123216939",
+   "W3127691782",
+   "W3203831525",
+   "W3205000659",
+   "W4226238045",
+   "W4382050583",
+   "W4387796536",
+   "W7117989620",
+   "W7140187243",
+   "W7214127220"
+  ],
+  "W2770075313": [
+   "W2793814147",
+   "W2807519251",
+   "W2887491794",
+   "W2914144873",
+   "W2922873815",
+   "W2926024095",
+   "W2972697560",
+   "W2978564980",
+   "W2993987580",
+   "W3035698219",
+   "W3095128604",
+   "W3128536200",
+   "W3205000659",
+   "W4225591757",
+   "W4226238045",
+   "W4239115278",
+   "W4382284367",
+   "W4383265176",
+   "W4385791193",
+   "W4387796536",
+   "W4391004723",
+   "W4394571820",
+   "W4404588555",
+   "W4406581573",
+   "W4410138337",
+   "W4412488139",
+   "W4412489567",
+   "W4413100967",
+   "W4414142387",
+   "W4414769092",
+   "W4415560653",
+   "W4416735204",
+   "W4416768191",
+   "W4417058111",
+   "W7163417935",
+   "W7163785407",
+   "W7167261495",
+   "W7170995926",
+   "W7212411748",
+   "W7241505169"
+  ],
+  "W2775829527": [
+   "W2785714325",
+   "W2922501572",
+   "W3026197663",
+   "W4281763979",
+   "W4388467520",
+   "W7161146059",
+   "W7172001344"
+  ],
+  "W2788247460": [
+   "W2807519251",
+   "W3204132846"
+  ],
+  "W2807519251": [
+   "W2978564980",
+   "W3205000659",
+   "W4226238045",
+   "W4407132613",
+   "W4414769092",
+   "W4415560653",
+   "W4416735204"
+  ],
+  "W2883281068": [
+   "W2887491794",
+   "W2898873620",
+   "W2969795864",
+   "W3040233034",
+   "W3173384106",
+   "W3204132846",
+   "W4211078106",
+   "W4302773705",
+   "W4313389910",
+   "W4317831476",
+   "W4320351068",
+   "W4376638309",
+   "W4383265176",
+   "W4385769631",
+   "W4385791193",
+   "W4387796536",
+   "W4387973485",
+   "W4392306143",
+   "W4400094510",
+   "W4400678447",
+   "W4402476614",
+   "W4408052351",
+   "W4410138337",
+   "W4411201385",
+   "W4411466459",
+   "W4412154496",
+   "W4412488139",
+   "W4416768215",
+   "W7160186382",
+   "W7162416930",
+   "W7164886387",
+   "W7167500710",
+   "W7167628975",
+   "W7239590057"
+  ],
+  "W2887491794": [
+   "W2883281068",
+   "W3146902738",
+   "W3173384106"
+  ],
+  "W2898877633": [
+   "W2999374782",
+   "W4389895029",
+   "W4404795760"
+  ],
+  "W2902226170": [
+   "W2972674320",
+   "W2999374782",
+   "W3113980158",
+   "W4280650966"
+  ],
+  "W2922873815": [
+   "W2926024095",
+   "W2972697560",
+   "W2978564980",
+   "W3000459779",
+   "W3001206514",
+   "W3008400398",
+   "W3022937283",
+   "W3035698219",
+   "W3095128604",
+   "W3123216939",
+   "W3123655773",
+   "W3127691782",
+   "W3131727638",
+   "W3136291060",
+   "W3148117859",
+   "W3195706930",
+   "W3204132846",
+   "W3205000659",
+   "W4210452199",
+   "W4214637195",
+   "W4225591757",
+   "W4226238045",
+   "W4288784926",
+   "W4294193036",
+   "W4317951203",
+   "W4319159779",
+   "W4382050583",
+   "W4383265176",
+   "W4383737067",
+   "W4385791193",
+   "W4386588577",
+   "W4387796536",
+   "W4387973485",
+   "W4391506210",
+   "W4392976292",
+   "W4394571820",
+   "W4394572653",
+   "W4400583260",
+   "W4401369554",
+   "W4402618331",
+   "W4406095404",
+   "W4410439057",
+   "W4411201385",
+   "W4411466459",
+   "W4412489567",
+   "W4414769092",
+   "W4415560653",
+   "W4416735204",
+   "W4416768191",
+   "W7154833633",
+   "W7163417935",
+   "W7163785407",
+   "W7214127220"
+  ],
+  "W2940907552": [
+   "W3110625162",
+   "W3118804957",
+   "W3194037614",
+   "W3216082007",
+   "W4417133685",
+   "W7172515406"
+  ],
+  "W2944439771": [
+   "W2989762764",
+   "W3146902738",
+   "W4382284367"
+  ],
+  "W2983612600": [
+   "W3092821367",
+   "W4362697988",
+   "W7204888975"
+  ],
+  "W2985873120": [
+   "W3110345540",
+   "W3118804957",
+   "W3189838072",
+   "W3205436443",
+   "W3216082007",
+   "W4281746823",
+   "W4282835904",
+   "W4283587784",
+   "W4306651821",
+   "W4386055247",
+   "W4387531715",
+   "W4392525284",
+   "W4393235269",
+   "W4401739753",
+   "W4411980861",
+   "W4412639315",
+   "W4412726443",
+   "W7116700637",
+   "W7130578266",
+   "W7135223216",
+   "W7150893807",
+   "W7151541843",
+   "W7151867124",
+   "W7163578125",
+   "W7166712249",
+   "W7166840673",
+   "W7172515406",
+   "W7221006175",
+   "W7242078279"
+  ],
+  "W3034749219": [
+   "W3139304755",
+   "W4200188259",
+   "W4414862717"
+  ],
+  "W3110625162": [
+   "W3185829942",
+   "W3189838072",
+   "W3194037614",
+   "W3216082007",
+   "W4210505024",
+   "W4213186714",
+   "W4221149640",
+   "W4250352987",
+   "W4281746823",
+   "W4282835904",
+   "W4380680848",
+   "W4380884801",
+   "W4386055247",
+   "W4390277816",
+   "W4390579329",
+   "W4391527020",
+   "W4393235269",
+   "W4396671855",
+   "W4404268465",
+   "W4411330821",
+   "W4412639315",
+   "W4414294392",
+   "W4415897063",
+   "W7150804108",
+   "W7154601493",
+   "W7162081854",
+   "W7167065940",
+   "W7167083132",
+   "W7172228737",
+   "W7203727873",
+   "W7204483697"
+  ],
+  "W3118804957": [
+   "W3147431328",
+   "W3189838072",
+   "W3216082007",
+   "W4306651821",
+   "W4386055247",
+   "W4392525284",
+   "W7172515406"
+  ],
+  "W3138783276": [
+   "W2115372934",
+   "W2586827018",
+   "W2603542455",
+   "W3110625162",
+   "W3216082007",
+   "W4281746823",
+   "W4306651821",
+   "W4393235269",
+   "W7124838973"
+  ],
+  "W3148117859": [
+   "W3154296704",
+   "W4214826515"
+  ],
+  "W3189838072": [
+   "W3182487123",
+   "W4281746823",
+   "W4306651821",
+   "W4392525284",
+   "W4400178852",
+   "W4416131366",
+   "W7116700637",
+   "W7148462246",
+   "W7166712249",
+   "W7214636364",
+   "W7221006175"
+  ],
+  "W3194037614": [
+   "W3216082007",
+   "W4210505024",
+   "W4281746823",
+   "W4282835904",
+   "W4308417040",
+   "W4319159720",
+   "W4366606047",
+   "W4375858910",
+   "W4382296550",
+   "W4386055182",
+   "W4390468008",
+   "W4392191085",
+   "W4398210941",
+   "W4399223951",
+   "W4400612769",
+   "W4405374513",
+   "W4407194316",
+   "W4408013158",
+   "W4411607412",
+   "W7124838973",
+   "W7131105411",
+   "W7131363572",
+   "W7152377773",
+   "W7204540801",
+   "W7212073978",
+   "W7225911759",
+   "W7239473278"
+  ],
+  "W3202914500": [
+   "W4210851686",
+   "W4210871206",
+   "W4214833231",
+   "W4226396978",
+   "W4291469713",
+   "W4291535758",
+   "W4303685882",
+   "W4307997928",
+   "W4319983924",
+   "W4327645706",
+   "W4377087507",
+   "W4379988040",
+   "W4382284367",
+   "W4386012905",
+   "W4386505511",
+   "W4387223870",
+   "W4389740249",
+   "W4390246850",
+   "W4391106703",
+   "W4392814890",
+   "W4394565356",
+   "W4394869552",
+   "W4395699002",
+   "W4396906110",
+   "W4396909090",
+   "W4399593434",
+   "W4399940897",
+   "W4400609280",
+   "W4401708565",
+   "W4403430303",
+   "W4403611315",
+   "W4403902632",
+   "W4404116091",
+   "W4404408665",
+   "W4406471652",
+   "W4406740295",
+   "W4407820429",
+   "W4408243053",
+   "W4409574035",
+   "W4409586378",
+   "W4409789967",
+   "W4410008087",
+   "W4411046555",
+   "W4411745032",
+   "W4412741193",
+   "W4413133028",
+   "W4414928184",
+   "W4415486623",
+   "W4416361522",
+   "W4417221916",
+   "W4417493182",
+   "W7114831537",
+   "W7131765109",
+   "W7154097591",
+   "W7160336195",
+   "W7161815299",
+   "W7162082862",
+   "W7163150990",
+   "W7163395467",
+   "W7166121014",
+   "W7168272795",
+   "W7169716976",
+   "W7170138272",
+   "W7172177781",
+   "W7198378891",
+   "W7201973394",
+   "W7202395137",
+   "W7211975858",
+   "W7212404537",
+   "W7219304559",
+   "W7220965489",
+   "W7223202831",
+   "W7223541467",
+   "W7241638979"
+  ],
+  "W3215694212": [
+   "W3216082007",
+   "W4282835904",
+   "W4386055247",
+   "W7172515406"
+  ],
+  "W3216082007": [
+   "W4210505024",
+   "W4285388569",
+   "W4306651821",
+   "W4308417040",
+   "W4309462883",
+   "W4394836991",
+   "W4409574035",
+   "W4413080894",
+   "W7131105411",
+   "W7140182040",
+   "W7165632939",
+   "W7166840673"
+  ],
+  "W4210505024": [
+   "W4281746823",
+   "W4282835904",
+   "W4296261061",
+   "W4306651821",
+   "W4379207727",
+   "W4393235269",
+   "W4400240024",
+   "W4401868453",
+   "W4412639315",
+   "W4415370838",
+   "W7166712249",
+   "W7172515406",
+   "W7204558326",
+   "W7221006175",
+   "W7221160163"
+  ],
+  "W4237303157": [
+   "W1547976187",
+   "W2893833188",
+   "W2903335460",
+   "W4392987029",
+   "W4393268367"
+  ],
+  "W4300021076": [
+   "W2945020045",
+   "W2984579687",
+   "W3005165037",
+   "W3026255602",
+   "W3158623795",
+   "W3206504356",
+   "W4408047685",
+   "W7205003638"
+  ],
+  "W4306651821": [
+   "W4319159720",
+   "W4398197321",
+   "W4415501865",
+   "W7166840673",
+   "W7172515406"
+  ],
+  "W4319159720": [],
+  "W4382284367": [
+   "W4386125542",
+   "W4392112856",
+   "W4393171859",
+   "W4401806451",
+   "W4402137626",
+   "W4404427093",
+   "W4404707114",
+   "W4407004284",
+   "W4407111656",
+   "W4407666770",
+   "W4409958019",
+   "W4410414634",
+   "W4411064704",
+   "W4411353804",
+   "W4413019891",
+   "W4415003429",
+   "W7110559522",
+   "W7126150376",
+   "W7127635123",
+   "W7131765109",
+   "W7140121901",
+   "W7151746626",
+   "W7160291636",
+   "W7163723851",
+   "W7167666773",
+   "W7167787575",
+   "W7171786422",
+   "W7198378891",
+   "W7203831688",
+   "W7203986351",
+   "W7234971081",
+   "W7236536020",
+   "W7240036249"
+  ],
+  "W4386902827": [
+   "W4393235269",
+   "W4417133685",
+   "W7166712249",
+   "W7204558326",
+   "W7221006175"
+  ],
+  "W4390119276": [
+   "W4411500920"
+  ],
+  "W4390119338": [
+   "W4392872978",
+   "W4401025492",
+   "W4401779811"
+  ],
+  "W4393235269": [
+   "W4406905868",
+   "W4417133685",
+   "W7116700637",
+   "W7161497681",
+   "W7166712249",
+   "W7172515406",
+   "W7219957625",
+   "W7221006175",
+   "W7242078279"
+  ],
+  "W4413080894": [
+   "W4417215589",
+   "W7172480467",
+   "W7241505169",
+   "W7247752864"
+  ],
+  "W7166840673": [
+   "W7223075087"
+  ]
+ },
+ "citantes": {
+  "W1122742452": [
+   "Effectiveness of the quantum-mechanical formalism in cognitive modeling",
+   2015
+  ],
+  "W1413579979": [
+   "Quantum Interactions as Niche-Structure",
+   2014
+  ],
+  "W1547976187": [
+   "Necessary and Sufficient Conditions for an Extended Noncontextuality in a Broad Class of Quantum Mechanical Systems",
+   2015
+  ],
+  "W1552350532": [
+   "Meaning–Focused and Quantum–Inspired Information Retrieval",
+   2014
+  ],
+  "W1580059540": [
+   "Entanglement of Conceptual Entities in Quantum Model Theory (QMod)",
+   2012
+  ],
+  "W1602026409": [
+   "The Quantum Challenge in Concept Theory and Natural Language Processing",
+   2013
+  ],
+  "W1602618379": [
+   "Quantum Structure in Cognition Origins, Developments, Successes, and Expectations",
+   2017
+  ],
+  "W1696579707": [
+   "Cultural Evolution as Distributed Computation",
+   2013
+  ],
+  "W1734060480": [
+   "In silico spatial simulations reveal that MCC formation and excess BubR1 are required for tight inhibition of the anaphase-promoting complex",
+   2015
+  ],
+  "W1759793593": [
+   "Quantum Model Theory (QMod): Modeling Contextual Emergent Entangled Interfering Entities",
+   2012
+  ],
+  "W1771472876": [
+   "New fundamental evidence of non-classical structure in the combination of natural concepts",
+   2016
+  ],
+  "W1818533712": [
+   "The Guppy Effect as Interference",
+   2012
+  ],
+  "W1913993879": [
+   "From ambiguity aversion to a generalized expected utility. Modeling preferences in a quantum probabilistic framework",
+   2016
+  ],
+  "W1939532014": [
+   "Systems Biology Modeling of Five Pathways for Regulation and Potent Inhibition of the Anaphase-Promoting Complex (APC/C): Pivotal Roles for MCC and BubR1",
+   2015
+  ],
+  "W1947472008": [
+   "Information-Theoretic Interpretation of Quantum Formalism",
+   2023
+  ],
+  "W1965630605": [
+   "Transient and sustained elementary flux mode networks on a catalytic string-based chemical evolution model",
+   2014
+  ],
+  "W1973639715": [
+   "Conjunction and negation of natural concepts: A quantum-theoretic modeling",
+   2015
+  ],
+  "W1981110975": [
+   "Rule-based modeling and simulations of the inner kinetochore structure",
+   2013
+  ],
+  "W1986738777": [
+   "Do Transitive Preferences Always Result in Indifferent Divisions?",
+   2015
+  ],
+  "W1993033701": [
+   "Active Transport Can Greatly Enhance Cdc20:Mad2 Formation",
+   2014
+  ],
+  "W2002130364": [
+   "Spatial Rule-Based Modeling: A Method and Its Application to the Human Mitotic Kinetochore",
+   2013
+  ],
+  "W2023205416": [
+   "Reaction networks and evolutionary game theory",
+   2012
+  ],
+  "W2024494620": [
+   "Thermodynamics of Random Reaction Networks",
+   2015
+  ],
+  "W2029148348": [
+   "Spindle assembly checkpoint is sufficient for complete Cdc20 sequestering in mitotic control",
+   2015
+  ],
+  "W2044190316": [
+   "Molecular Codes Through Complex Formation in a Model of the Human Inner Kinetochore",
+   2013
+  ],
+  "W2054136413": [
+   "Minimal autocatalytic networks",
+   2013
+  ],
+  "W2055815983": [
+   "Degradation science: Mesoscopic evolution and temporal analytics of photovoltaic energy materials",
+   2015
+  ],
+  "W2062965047": [
+   "A survey of quantum-like approaches to decision making and cognition",
+   2015
+  ],
+  "W2064586232": [
+   "A quantum model of exaptation: Incorporating potentiality into evolutionary theory",
+   2013
+  ],
+  "W2070160870": [
+   "The Quantum Nature of Identity in Human Thought: Bose-Einstein Statistics for Conceptual Indistinguishability",
+   2015
+  ],
+  "W2076311205": [
+   "Autopoiesis 40 years Later. A Review and a Reformulation",
+   2012
+  ],
+  "W2082102376": [
+   "The stubborn roots of metabolic cycles",
+   2013
+  ],
+  "W2082455496": [
+   "Fragments and Chemical Organisations",
+   2011
+  ],
+  "W2082620384": [
+   "Structural analysis of in silico mutant experiments of human inner-kinetochore structure",
+   2014
+  ],
+  "W2088987710": [
+   "La mecánica cuántica y la conceptualidad: materia, historias, semántica y espacio-tiempo",
+   2013
+  ],
+  "W2090060335": [
+   "A quantum probability explanation in Fock space for borderline contradictions",
+   2013
+  ],
+  "W2097212070": [
+   "Quantum structure of negation and conjunction in human thought",
+   2015
+  ],
+  "W2102089979": [
+   "Effects of small particle numbers on long-term behaviour in discrete biochemical systems",
+   2014
+  ],
+  "W2111417231": [
+   "Select the Appropriate Map Depending on Context in a Hilbert Space Model (SCOP)",
+   2014
+  ],
+  "W2111951435": [
+   "Evolutionary Game Analysis of Co-opetition Relationship between Regional Logistics Nodes",
+   2014
+  ],
+  "W2115372934": [
+   "Chemical Organization Theory as a modeling framework for self-organization, autopoiesis and resilience",
+   2015
+  ],
+  "W2127621900": [
+   "Creativity and constraint in artificial systems",
+   2014
+  ],
+  "W2134453970": [
+   "Quantum Structure in Cognition and the Foundations of Human Reasoning",
+   2015
+  ],
+  "W2147986396": [
+   "Concepts and Their Dynamics: A Quantum‐Theoretic Modeling of Human Thought",
+   2013
+  ],
+  "W2156902004": [
+   "“Potentialities or possibilities”: Towards quantum information science?",
+   2014
+  ],
+  "W2173802306": [
+   "Relativity Theory Refounded",
+   2017
+  ],
+  "W2186993535": [
+   "THE GTR-MODEL: A UNIVERSAL FRAMEWORK FOR QUANTUM-LIKE MEASUREMENTS",
+   2016
+  ],
+  "W2187695885": [
+   "Some Examples of Contextuality in Physics: Implications to Quantum Cognition",
+   2015
+  ],
+  "W2203448447": [
+   "Spin and Wind Directions I: Identifying Entanglement in Nature and Cognition",
+   2017
+  ],
+  "W2208552489": [
+   "Dichotomies and asymptotic equivalence in alternately advanced and delayed differential systems",
+   2017
+  ],
+  "W2209251994": [
+   "A Study and Preliminary Model of Cross-Domain Influences on Creativity",
+   2015
+  ],
+  "W2211627966": [
+   "On the Foundations of the Brussels Operational-Realistic Approach to Cognition",
+   2016
+  ],
+  "W2218197447": [
+   "Unitary Transformations in the Quantum Model for Conceptual Conjunctions and Its Application to Data Representation",
+   2015
+  ],
+  "W2225076184": [
+   "The state context property formalism: from concept theory to the semantics of music",
+   2015
+  ],
+  "W2235621574": [
+   "Mental Wormholes and the Inner Workings of Creative Thought",
+   2015
+  ],
+  "W2256117879": [
+   "On contextuality in behavioural data",
+   2016
+  ],
+  "W2263924878": [
+   "Generalizing Prototype Theory: A Formal Quantum Framework",
+   2016
+  ],
+  "W2263949698": [
+   "Quantum probability and the mathematical modelling of decision-making",
+   2016
+  ],
+  "W2293809318": [
+   "Conceptual Machinery of the Mythopoetic Mind: Attis, A Case Study",
+   2016
+  ],
+  "W2298827021": [
+   "Statistical and subjective interpretations of probability in quantum-like models of cognition and decision making",
+   2016
+  ],
+  "W2342516166": [
+   "Quantum Cognition Beyond Hilbert Space: Fundamentals and Applications",
+   2017
+  ],
+  "W2381314254": [
+   "Mind outside Brain: a radically non-dualist foundation for distributed cognition",
+   2016
+  ],
+  "W2395234069": [
+   "A Communal Exchange-based Framework for Cultural Evolution.",
+   2015
+  ],
+  "W2398356593": [
+   "Eigenlogic: A Quantum View for Multiple-Valued and Fuzzy Systems",
+   2017
+  ],
+  "W2401478259": [
+   "Complementarity in Psychophysics",
+   2016
+  ],
+  "W2403955979": [
+   "Non-Classical Probabilities from Pilot Wave Models",
+   2016
+  ],
+  "W2499729039": [
+   "Neural Network Modeling for Organizational Psychology",
+   2016
+  ],
+  "W2513813071": [
+   "Formal Quantitative Analysis of Reaction Networks Using Chemical Organisation Theory",
+   2016
+  ],
+  "W2521660219": [
+   "Emergence of cooperation in phenotypically heterogeneous populations: a replicator dynamics analysis",
+   2015
+  ],
+  "W2524079042": [
+   "Testing Quantum Models of Conjunction Fallacy on the World Wide Web",
+   2017
+  ],
+  "W2527600101": [
+   "Pattern Recognition in Non-Kolmogorovian Structures",
+   2017
+  ],
+  "W2530019639": [
+   "Honing Theory: A Complex Systems Framework for Creativity",
+   2016
+  ],
+  "W2553979336": [
+   "Advanced analysis of quantum contextuality in a psychophysical double-detection experiment",
+   2017
+  ],
+  "W2555539656": [
+   "Session-aware music recommendation via a generative model approach",
+   2016
+  ],
+  "W2556391838": [
+   "Deciding the Mind–Body Problem Experimentally",
+   2016
+  ],
+  "W2562431403": [
+   "A proposal to extend expected utility in a quantum probabilistic framework",
+   2017
+  ],
+  "W2562968750": [
+   "Context and Interference Effects in the Combinations of Natural Concepts",
+   2017
+  ],
+  "W2566152613": [
+   "The offer network protocol: Mathematical foundations and a roadmap for the development of a global brain",
+   2016
+  ],
+  "W2569178083": [
+   "Evolutionary Theory: a Hierarchical Perspective. — Edited by Niles Eldredge, Telmo Pievani, Emanuele Serrelli, and Ilya Tëmkin, 2016. vii+385 pp. Chicago: Chicago University Press. ISBN 978-0-226-42605-1 $US105 (hardcover). ISBN 978-0-226-42622-8 $US35 (paperback). ISBN 978-0-226-42619-8 $US35 (eBook).",
+   2017
+  ],
+  "W2569797036": [
+   "The Tacit ‘Quantum’ of Meeting the Aesthetic Sign; Contextualize, Entangle, Superpose, Collapse or Decohere",
+   2017
+  ],
+  "W2582810483": [
+   "Contextuality in the Integrated Information Theory",
+   2017
+  ],
+  "W2586827018": [
+   "Reaction Networks as a Language for Systemic Modeling: Fundamentals and Examples",
+   2017
+  ],
+  "W2587214910": [
+   "Quantum Cognition, Neural Oscillators, and Negative Probabilities",
+   2017
+  ],
+  "W2590324701": [
+   "The Neural Basis and Evolution of Divergent and Convergent Thought",
+   2018
+  ],
+  "W2598576732": [
+   "Autocatalytic networks in cognition and the origin of culture",
+   2017
+  ],
+  "W2603542455": [
+   "Reaction Networks as a Language for Systemic Modeling: On the Study of Structural Changes",
+   2017
+  ],
+  "W2604804688": [
+   "A Mathematical Framework for Kinetochore-Driven Activation Feedback in the Mitotic Checkpoint",
+   2017
+  ],
+  "W2604863531": [
+   "Towards a quantum World Wide Web",
+   2018
+  ],
+  "W2605314871": [
+   "A Quantum-inspired Version of the Classification Problem",
+   2017
+  ],
+  "W2608107484": [
+   "Multiple periodic solutions for delay differential equations with a general piecewise constant argument",
+   2017
+  ],
+  "W2622037396": [
+   "Spin and Wind Directions II: A Bell State Quantum Model",
+   2017
+  ],
+  "W2624172193": [
+   "Testing ambiguity and Machina preferences within a quantum-theoretic framework for decision-making",
+   2017
+  ],
+  "W2626658976": [
+   "Mathematical analysis and modeling of DNA segregation mechanisms",
+   2017
+  ],
+  "W2735522296": [
+   "Using Empirical Data to Estimate Potential Functions in Commodity Markets: Some Initial Results",
+   2017
+  ],
+  "W2739673359": [
+   "Factors influencing the adoption of the internet of things in supply chains",
+   2017
+  ],
+  "W2742124184": [
+   "Semiotic Structures and Meaningful Information in Biological Systems",
+   2017
+  ],
+  "W2751473477": [
+   "Stochastic noncooperative and cooperative evolutionary game strategies of a population of biological networks under natural selection",
+   2017
+  ],
+  "W2752929558": [
+   "Agent Having Quantum Properties: The Superposition States and the Entanglement",
+   2017
+  ],
+  "W2753321237": [
+   "Is Einsteinian no-signalling violated in Bell tests?",
+   2017
+  ],
+  "W2761073049": [
+   "Quantum generalized observables framework for psychological data: a case of preference reversals in US elections",
+   2017
+  ],
+  "W2762261729": [
+   "Social Systems: Resources and Strategies",
+   2017
+  ],
+  "W2765391331": [
+   "A Hilbert Space Geometric Representation of Shared Awareness and Joint Decision Making",
+   2017
+  ],
+  "W2765620856": [
+   "Snow queen is evil and beautiful: Experimental evidence for probabilistic contextuality in human choices.",
+   2018
+  ],
+  "W2765697504": [
+   "Quantum Minimum Distance Classifier",
+   2017
+  ],
+  "W2770075313": [
+   "On the Conceptuality Interpretation of Quantum and Relativity Theories",
+   2018
+  ],
+  "W2770082463": [
+   "Stochastic simulation of multiscale complex systems with PISKaS: A rule-based approach",
+   2017
+  ],
+  "W2772491215": [
+   "Chemical Transformation Motifs—Modelling Pathways as Integer Hyperflows",
+   2017
+  ],
+  "W2776911035": [
+   "Rational Density Functional Selection Using Game Theory",
+   2017
+  ],
+  "W2782575280": [
+   "A Grobman–Hartman Theorem for Differential Equations with Piecewise Constant Arguments of Mixed Type",
+   2018
+  ],
+  "W2785714325": [
+   "Dinero electrónico, desconocimiento y resistencias: el caso de Ambato y Machala en Ecuador",
+   2017
+  ],
+  "W2786646764": [
+   "Organisation-Oriented Coarse Graining and Refinement of Stochastic Reaction Networks",
+   2018
+  ],
+  "W2787873728": [
+   "The Heart of an Image: Quantum Superposition and Entanglement in Visual Perception",
+   2018
+  ],
+  "W2788247460": [
+   "QUANTUM COGNITION GOES BEYOND-QUANTUM: MODELING THE COLLECTIVE PARTICIPANT IN PSYCHOLOGICAL MEASUREMENTS",
+   2018
+  ],
+  "W2789307282": [
+   "Kwantowe modele poznania i decyzji",
+   2018
+  ],
+  "W2789451515": [
+   "Quantum-inspired minimum distance classification in a biomedical context",
+   2018
+  ],
+  "W2791939282": [
+   "Symptom-based context quantification for dynamic accident analysis",
+   2018
+  ],
+  "W2792204165": [
+   "Quantum models of cognition and decision",
+   2018
+  ],
+  "W2793814147": [
+   "Quantum Perspectives on Evolution",
+   2018
+  ],
+  "W2795666568": [
+   "The conjunction fallacy in profiles of victims of homicide",
+   2018
+  ],
+  "W2796254084": [
+   "Boundness and Linearisation of a Class of Differential Equations with Piecewise Constant Argument",
+   2018
+  ],
+  "W2802441406": [
+   "ON AERTS’ OVERLOOKED SOLUTION TO THE EINSTEIN-PODOLSKY-ROSEN PARADOX",
+   2018
+  ],
+  "W2803634166": [
+   "Behavior of the solutions of a partial differential equation with a piecewise constant argument",
+   2017
+  ],
+  "W2803905384": [
+   "Mathematical modeling and numerical simulation of the mitotic spindle orientation system",
+   2018
+  ],
+  "W2807445571": [
+   "Encoding discrete quantum algebras in a hierarchy of binary words",
+   2019
+  ],
+  "W2807519251": [
+   "From Quantum Axiomatics to Quantum Conceptuality",
+   2019
+  ],
+  "W2808286499": [
+   "Exponential periodic attractor of impulsive Hopfield-type neural network system with piecewise constant argument",
+   2018
+  ],
+  "W2810361907": [
+   "Learning disjunctive concepts based on fuzzy semantic cell models through principles of justifiable granularity and maximum fuzzy entropy",
+   2018
+  ],
+  "W2883281068": [
+   "Modeling Human Decision-Making: An Overview of the Brussels Quantum Approach",
+   2018
+  ],
+  "W2885546058": [
+   "Reconciling Irrational Human Behavior with AI based Decision Making: A Quantum Probabilistic Approach",
+   2018
+  ],
+  "W2887491794": [
+   "Modeling Meaning Associated with Documental Entities: Introducing the Brussels Quantum Approach",
+   2019
+  ],
+  "W2888152939": [
+   "Existence of a unique quasi-stationary distribution in stochastic reaction networks",
+   2020
+  ],
+  "W2888883456": [
+   "一种新决策模型——量子决策模型",
+   2018
+  ],
+  "W2889702513": [
+   "Chemical Game Theory",
+   2018
+  ],
+  "W2890433505": [
+   "Closing the Door on Quantum Nonlocality",
+   2018
+  ],
+  "W2891709353": [
+   "Creativity: linchpin in the quest for a viable theory of cultural evolution",
+   2018
+  ],
+  "W2891900945": [
+   "Mind Outside Brain",
+   2018
+  ],
+  "W2893417236": [
+   "Quantum-like Generalization of Complex Word Embedding: A Lightweight Approach for Textual Classification.",
+   2018
+  ],
+  "W2893833188": [
+   "Quantum Semantic Correlations in Hate and Non-Hate Speeches",
+   2018
+  ],
+  "W2895867299": [
+   "Non-Commutativity, Incompatibility, Emergent Behavior and Decision Support Systems",
+   2018
+  ],
+  "W2897423904": [
+   "Sciences of Observation",
+   2018
+  ],
+  "W2897443919": [
+   "Quantum Metalanguage and The New Cognitive Synthesis",
+   2019
+  ],
+  "W2898116326": [
+   "The Applications of Potential Functions in Finance: Some Empirical Results",
+   2018
+  ],
+  "W2898131902": [
+   "A quantum probability account of individual differences in causal reasoning",
+   2018
+  ],
+  "W2898491638": [
+   "Quantum Entanglement in Corpuses of Documents",
+   2018
+  ],
+  "W2898685491": [
+   "Social Innovation and the Evolution of Creative, Sustainable Worldviews",
+   2018
+  ],
+  "W2898873620": [
+   "Probabilities and Epistemic Operations in the Logics of Quantum Computation",
+   2018
+  ],
+  "W2898877633": [
+   "Quantum Theory Methods as a Possible Alternative for the Double-Blind Gold Standard of Evidence-Based Medicine: Outlining a New Research Program",
+   2018
+  ],
+  "W2900196585": [
+   "Reframing Convergent and Divergent Thought for the 21st Century",
+   2018
+  ],
+  "W2901420311": [
+   "Two Cognitive Transitions Underlying the Capacity for Cultural Evolution",
+   2018
+  ],
+  "W2902226170": [
+   "Special Issue: Quantum structures in computer science: Language, semantics, retrieval",
+   2018
+  ],
+  "W2902237463": [
+   "A Quantum Cognition Analysis of Human Behaviour by Hardy’s Non-locality Argument",
+   2020
+  ],
+  "W2903335460": [
+   "On Interpretational Questions for Quantum-Like Modeling of Social Lasing",
+   2018
+  ],
+  "W2907176537": [
+   "Thinking as a quantum phenomenon",
+   2018
+  ],
+  "W2907469738": [
+   "Stability ofθ-schemes for partial differential equations with piecewise constant arguments of alternately retarded and advanced type",
+   2019
+  ],
+  "W2914144873": [
+   "On Invention of Structure in the World: Interfaces and Conscious Agents",
+   2019
+  ],
+  "W2918381461": [
+   "Multi-scale stochastic organization-oriented coarse-graining exemplified on the human mitotic checkpoint",
+   2019
+  ],
+  "W2922501572": [
+   "48. La metodología blended learning en educación superior: un estudio interuniversitario sobre su consolidación en la Universidad española",
+   2018
+  ],
+  "W2922873815": [
+   "Quantum entanglement in physical and cognitive systems: A conceptual analysis and a general representation",
+   2019
+  ],
+  "W2926024095": [
+   "Violation of CHSH inequality and marginal laws in mixed sequential measurements with order effects",
+   2019
+  ],
+  "W2940907552": [
+   "On the Existence of Synergies and the Separability of Closed Reaction Networks",
+   2019
+  ],
+  "W2941095133": [
+   "The quantum-like approach to modeling classical rationality violations: an introduction",
+   2019
+  ],
+  "W2942219642": [
+   "A Multiple Definitions Model of Classification Into Fuzzy Categories",
+   2019
+  ],
+  "W2943676748": [
+   "Quantum Phase Stability in Human Cognition",
+   2019
+  ],
+  "W2944439771": [
+   "Toward a quantum theory of cognition : history, development, and perspectives",
+   2015
+  ],
+  "W2945020045": [
+   "Temporarily Unavailable: Memory Inhibition in Cognitive and Computer Science",
+   2019
+  ],
+  "W2945601503": [
+   "Structure and Hierarchy of Influenza Virus Models Revealed by Reaction Network Analysis",
+   2019
+  ],
+  "W2948311753": [
+   "Relating causal and probabilistic approaches to contextuality",
+   2019
+  ],
+  "W2948713649": [
+   "The Uses of Cultural Phylogenetics in Archaeology",
+   2019
+  ],
+  "W2952096141": [
+   "Cultural Evolution as Distributed Computation",
+   2013
+  ],
+  "W2952686495": [
+   "Eigenlogic: a Quantum View for Multiple-Valued and Fuzzy Systems",
+   2016
+  ],
+  "W2955325176": [
+   "Gradient Flow Formulations of Discrete and Continuous Evolutionary Models: A Unifying Perspective",
+   2021
+  ],
+  "W2963187775": [
+   "Cognitive States of Potentiality in Art-making",
+   2014
+  ],
+  "W2964299903": [
+   "Quantum-Inspired Complex Word Embedding",
+   2018
+  ],
+  "W2966977243": [
+   "Fundamental Decompositions and Multistationarity of Power-Law Kinetic Systems",
+   2019
+  ],
+  "W2967872274": [
+   "Generalized potential games",
+   2019
+  ],
+  "W2968787232": [
+   "Quantum Theories with Hypergestures: A New Approach to Musical Semantics",
+   2019
+  ],
+  "W2969795864": [
+   "What is optimal in optimal inference?",
+   2019
+  ],
+  "W2972674320": [
+   "Searching for Information with Meet and Join Operators",
+   2019
+  ],
+  "W2972697560": [
+   "Violation of the Bell-CHSH inequality and marginal laws in a single-entity Bell-test experiment",
+   2021
+  ],
+  "W2975278408": [
+   "COMPLEX ACTION METHODOLOGY FOR ENTERPRISE SYSTEMS (CAMES): AN EXPERIMENTAL ACTION RESEARCH INQUIRY INTO COMMUNICATIVE ACTION AND QUANTUM MECHANICS FOR ACTION RESEARCH FIELD STUDIES IN ORGANISATIONAL CONTEXT",
+   2018
+  ],
+  "W2978564980": [
+   "Quantum Structure in Cognition: Human Language as a Boson Gas of Entangled Words",
+   2019
+  ],
+  "W2984579687": [
+   "Modelling Context Awareness for a Situated Semantic Agent",
+   2019
+  ],
+  "W2984819664": [
+   "Some Preliminary Remarks on the Cenoscopic and Idioscopic aspects of Information Retrieval",
+   2019
+  ],
+  "W2985873120": [
+   "The Complexity–Stability Debate, Chemical Organization Theory, and the Identification of Non-classical Structures in Ecology",
+   2019
+  ],
+  "W2987973180": [
+   "Kolmogorovian versus Non-Kolmogorovian Probabilities in Contextual Theories",
+   2021
+  ],
+  "W2989762764": [
+   "Moral Dilemmas for Artificial Intelligence: A Position Paper on an Application of Compositional Quantum Cognition",
+   2019
+  ],
+  "W2989999075": [
+   "Investigating Non-classical Correlations Between Decision Fused Multi-modal Documents",
+   2019
+  ],
+  "W2990104612": [
+   "The form of a ‘half-baked’ creative idea: Empirical explorations into the structure of ill-defined mental representations",
+   2020
+  ],
+  "W2990696124": [
+   "Trends in mathematical modeling of host–pathogen interactions",
+   2019
+  ],
+  "W2991280788": [
+   "A Quantum-Like Approach to Word Sense Disambiguation",
+   2019
+  ],
+  "W2993987580": [
+   "Isis Current Bibliography of the History of Science and Its Cultural Influences 2022",
+   2022
+  ],
+  "W2994813299": [
+   "Chemical Organization Theory of Reaction-diffusion systems",
+   2019
+  ],
+  "W2997037034": [
+   "Quantum–Inspired Measure of Behavioral Semantics",
+   2019
+  ],
+  "W2999374782": [
+   "A new method to predict the interference effect in quantum-like Bayesian networks",
+   2020
+  ],
+  "W3000436493": [
+   "Quantum Aspects of High Dimensional Conceptual Space: a Model for Achieving Consciousness",
+   2020
+  ],
+  "W3000459779": [
+   "Thermal quantum correlations in zigzag graphene nanoribbons",
+   2020
+  ],
+  "W3001206514": [
+   "How images combine meaning: quantum entanglement in visual perception",
+   2020
+  ],
+  "W3002493446": [
+   "New Results on Linearization of Differential Equations with Piecewise Constant Argument",
+   2020
+  ],
+  "W3005165037": [
+   "Open-Source Data Collection and Data Sets for Activity Recognition in Smart Homes",
+   2020
+  ],
+  "W3006298510": [
+   "New Risk Management Frameworks: From Quantum Decision Theory to System Resilience",
+   2017
+  ],
+  "W3006682189": [
+   "Responsive Molecular Systems through Dynamic Covalent Chemistry",
+   2020
+  ],
+  "W3007551256": [
+   "Quantum Cognitive Triad: Semantic Geometry of Context Representation",
+   2020
+  ],
+  "W3008400398": [
+   "WHEN BERTLMANN WEARS NO SOCKS. COMMON CAUSES INDUCED BY MEASUREMENTS AS AN EXPLANATION FOR QUANTUM CORRELATIONS",
+   2023
+  ],
+  "W3013122905": [
+   "How to reason with inconsistent probabilistic information?",
+   2020
+  ],
+  "W3015877461": [
+   "On a probabilistic derivation of the basic particle statistics (Bose–Einstein, Fermi–Dirac, canonical, grand-canonical, intermediate) and related distributions",
+   2022
+  ],
+  "W3015938445": [
+   "Predicting human-generated bitstreams using classical and quantum models",
+   2020
+  ],
+  "W3017120257": [
+   "A hybrid classical-quantum workflow for natural language processing",
+   2020
+  ],
+  "W3017578021": [
+   "Social Laser Model for the Bandwagon Effect: Generation of Coherent Information Waves",
+   2020
+  ],
+  "W3022812413": [
+   "Three types of logical structure resulting from the trilemma of free will, determinism and locality",
+   2020
+  ],
+  "W3022937283": [
+   "Is the Moon There If Nobody Looks: Bell Inequalities and Physical Reality",
+   2020
+  ],
+  "W3026197663": [
+   "SPOC y formación del profesorado: aproximación bibliométrica y pedagógica en Scopus y Web of Science",
+   2020
+  ],
+  "W3026255602": [
+   "Framing the FRAM: A literature review on the functional resonance analysis method",
+   2020
+  ],
+  "W3031378268": [
+   "Asymptotically almost periodic solutions for certain differential equations with piecewise constant arguments",
+   2020
+  ],
+  "W3035698219": [
+   "ARE BELL-TESTS ONLY ABOUT LOCAL INCOMPATIBILITY?",
+   2023
+  ],
+  "W3036771124": [
+   "Revisiting inspection game and inspector leadership through reaction networks",
+   2020
+  ],
+  "W3039732669": [
+   "Decision-making in cognitive paradoxes with contextuality and quantum formalism",
+   2020
+  ],
+  "W3040233034": [
+   "A Unified Theory of Human Judgements and Decision-Making under Uncertainty",
+   2020
+  ],
+  "W3040773752": [
+   "A Computational Approach to Multistationarity in Poly-PL Kinetic Systems",
+   2020
+  ],
+  "W3041776900": [
+   "Modeling a Cognitive Transition at the Origin of Cultural Evolution Using Autocatalytic Networks",
+   2020
+  ],
+  "W3043017930": [
+   "Organizations in reaction-diffusion systems: Effects of diffusion and boundary conditions",
+   2020
+  ],
+  "W3045455864": [
+   "Side Reactions Do Not Completely Disrupt Linear Self-Replicating Chemical Reaction Systems",
+   2020
+  ],
+  "W3048396061": [
+   "An ecological framework for the analysis of prebiotic chemical reaction networks",
+   2020
+  ],
+  "W3084156028": [
+   "Program Evaluation of a Black Barbershop Health Outreach Campaign",
+   2020
+  ],
+  "W3088916485": [
+   "On a Partial Differential Equation with Piecewise Constant Mixed Arguments",
+   2020
+  ],
+  "W3092095326": [
+   "On the definition of a self-sustaining chemical reaction system and its role in heredity",
+   2020
+  ],
+  "W3092821367": [
+   "Mind–Body Connection and Causation: Conceptual and Experimental Advances",
+   2020
+  ],
+  "W3094649618": [
+   "Holographic Declarative Memory: Distributional Semantics as the Architecture of Memory",
+   2020
+  ],
+  "W3094903265": [
+   "A model of the transition to behavioural and cognitive modernity using reflexively autocatalytic networks",
+   2020
+  ],
+  "W3095128604": [
+   "A Non-Spatial Reality",
+   2020
+  ],
+  "W3099500727": [
+   "Meaning-focused and quantum-inspired information retrieval",
+   2014
+  ],
+  "W3110345540": [
+   "Sustainability Problematization and Modeling Opportunities",
+   2020
+  ],
+  "W3110625162": [
+   "Beyond planetary-scale feedback self-regulation: Gaia as an autopoietic system",
+   2020
+  ],
+  "W3112810987": [
+   "Uniform Approximation of Impulsive Hopfield Cellular Neural Networks by Piecewise Constant Arguments on $[\\tau , \\infty )$",
+   2020
+  ],
+  "W3113980158": [
+   "Conceptual Framework for Quantum Affective Computing and Its Use in Fusion of Multi-Robot Emotions",
+   2021
+  ],
+  "W3115241073": [
+   "Structure and Hierarchy of SARS-CoV-2 Infection Dynamics Models Revealed by Reaction Network Analysis",
+   2020
+  ],
+  "W3117225063": [
+   "Belief Based on Inconsistent Information",
+   2020
+  ],
+  "W3118804957": [
+   "Toward endosymbiosis modeling using reaction networks",
+   2021
+  ],
+  "W3123216939": [
+   "Quantum-Theoretic Modeling in Computer Science: A Complex Hilbert Space Model for Entangled Concepts in Corpuses of Documents",
+   2019
+  ],
+  "W3123655773": [
+   "Symbolic and Statistical Theories of Cognition: Towards Integrated Artificial Intelligence",
+   2021
+  ],
+  "W3124803583": [
+   "The Conjunction Fallacy in Quantum Decision Theory",
+   2022
+  ],
+  "W3127691782": [
+   "Entanglement in Cognition Violating Bell Inequalities Beyond Cirel’son’s Bound",
+   2023
+  ],
+  "W3128536200": [
+   "Heisenberg uncertainty principle and the strange physics of spaghetti",
+   2018
+  ],
+  "W3129681319": [
+   "A numerical method for solving hyperbolic partial differential equations with piecewise constant arguments and variable coefficients",
+   2021
+  ],
+  "W3131349718": [
+   "Emotion space modelling for social robots",
+   2021
+  ],
+  "W3131727638": [
+   "Quantum semantics of text perception",
+   2021
+  ],
+  "W3132666330": [
+   "Social Systems: Complex adaptive loci of cognition",
+   2016
+  ],
+  "W3132891169": [
+   "Meaning–Focused and Quantum–Inspired Information Retrieval",
+   2014
+  ],
+  "W3133221138": [
+   "Second Generation General System Theory: Perspectives in Philosophy and Approaches in Complex Systems",
+   2017
+  ],
+  "W3134579142": [
+   "Quantum probability-inspired graph neural network for document representation and classification",
+   2021
+  ],
+  "W3136291060": [
+   "Order-Stability in Complex Biological, Social, and AI-Systems from Quantum Information Theory",
+   2021
+  ],
+  "W3136514167": [
+   "Entanglement, Symmetry Breaking and Collapse: Correspondences Between Quantum and Self-Organizing Dynamics",
+   2021
+  ],
+  "W3138795770": [
+   "Absolutely Complex Balanced Kinetic Systems",
+   2022
+  ],
+  "W3139304755": [
+   "Dynamic versus Continuous Interventions: Optimizing Lockdown Policies for COVID-19",
+   2021
+  ],
+  "W3146902738": [
+   "Quantum Bose–Einstein Statistics for Indistinguishable Concepts in Human Language",
+   2021
+  ],
+  "W3147431328": [
+   "Special issue “International Symposium on Molecular Logic and Computational Synthetic Biology: MLCSB18”",
+   2021
+  ],
+  "W3148117859": [
+   "Preface of the Special Issue: International Symposium “Worlds of Entanglement” - Second Part",
+   2021
+  ],
+  "W3154296704": [
+   "Distributed quantum computation for near-term quantum environments",
+   2021
+  ],
+  "W3157579223": [
+   "The essence of life revisited: how theories can shed light on it",
+   2021
+  ],
+  "W3158623795": [
+   "Toward Adaptability of E-Evaluation: Transformation from Tree-Based to Graph-Based Structure",
+   2021
+  ],
+  "W3162478620": [
+   "Remotely Almost Periodic Solutions of Ordinary Differential Equations",
+   2021
+  ],
+  "W3162700728": [
+   "Quantum Cognitively Motivated Context-Aware Multimodal Representation Learning for Human Language Analysis",
+   2021
+  ],
+  "W3162928228": [
+   "Transcending the Rational Symbol System: How Information and Communication Technology Integrates Science, Art, Philosophy, and Spirituality into a Global Brain",
+   2021
+  ],
+  "W3168982779": [
+   "The Brain and the New Foundations of Mathematics",
+   2021
+  ],
+  "W3173384106": [
+   "A New Challenge for Machine Ethics Regarding Decision-Making in Manufacturing Systems",
+   2021
+  ],
+  "W3182487123": [
+   "Collective Consciousness Supported by the Web: Healthy or Toxic?",
+   2021
+  ],
+  "W3185829942": [
+   "Earth’s Complexity Is Non-Computable: The Limits of Scaling Laws, Nonlinearity and Chaos",
+   2021
+  ],
+  "W3189838072": [
+   "Reaction Network Modeling of Complex Ecological Interactions: Endosymbiosis and Multilevel Regulation",
+   2021
+  ],
+  "W3194037614": [
+   "Goal Directedness, Chemical Organizations, and Cybernetic Mechanisms",
+   2021
+  ],
+  "W3194925155": [
+   "Research on the Decision Mechanism of University‐Enterprise Collaborative Innovation Based on Quantum Cognition",
+   2021
+  ],
+  "W3195706930": [
+   "Contextuality-by-Default Description of Bell Tests: Contextuality as the Rule and Not as an Exception",
+   2021
+  ],
+  "W3196520473": [
+   "An algorithm for building and integrating dynamic systems based on reaction networks",
+   2021
+  ],
+  "W3201450619": [
+   "Approximation of mild solutions of delay differential equations on Banach spaces",
+   2021
+  ],
+  "W3203831525": [
+   "Theoretical framework underlying contextual system of measurements in cognitive domain",
+   2021
+  ],
+  "W3204032746": [
+   "A numerical scheme for solving nonlinear parabolic partial differential equations with piecewise constant arguments",
+   2022
+  ],
+  "W3204132846": [
+   "Contextuality in Neurobehavioural and Collective Intelligence Systems",
+   2021
+  ],
+  "W3205000659": [
+   "Are Words the Quanta of Human Language? Extending the Domain of Quantum Cognition",
+   2021
+  ],
+  "W3205436443": [
+   "Linking Network Structure and Dynamics to Describe the Set of Persistent Species in Reaction Diffusion Systems",
+   2021
+  ],
+  "W3206504356": [
+   "Ay-Inversion in Tagalog: Information Structure and Morphosyntax of an Austronesian Language",
+   2021
+  ],
+  "W3210348850": [
+   "Sensitivity to Context in Human Interactions",
+   2021
+  ],
+  "W3215023930": [
+   "Conjectural schema using Quantum mechanics-AI to express and interpret emotional intellect in a social robot",
+   2021
+  ],
+  "W3216082007": [
+   "Goals as Emergent Autopoietic Processes",
+   2021
+  ],
+  "W4200188259": [
+   "Operations (management) warp speed: Rapid deployment of hospital‐focused predictive/prescriptive analytics for the COVID‐19 pandemic",
+   2023
+  ],
+  "W4200314524": [
+   "Modelling contextuality amidst causal influences by means of a computationally tractable combinatorial approach",
+   2021
+  ],
+  "W4205451681": [
+   "Quantum Cognition",
+   2021
+  ],
+  "W4207042048": [
+   "Global Mittag-Leffler stability for fractional-order quaternion-valued neural networks with piecewise constant arguments and impulses",
+   2022
+  ],
+  "W4210363192": [
+   "One-parameter Galerkin Finite Element Methods for Neutral Reaction-diffusion Equations with Piecewise Continuous Arguments",
+   2022
+  ],
+  "W4210452199": [
+   "The Classical-Quantum Dichotomy from the Perspective of the Process Algebra",
+   2022
+  ],
+  "W4210505024": [
+   "Towards an Analytic Framework for System Resilience Based on Reaction Networks",
+   2022
+  ],
+  "W4210851686": [
+   "Diseño e implementación del entorno educativo STEM en estudiantes de tercer año básico: abordaje enactivo y ecológico de la experiencia de aprendizaje.",
+   2021
+  ],
+  "W4210871206": [
+   "Pedagogy of uncertainty: Laying down a path in walking with STEAM",
+   2022
+  ],
+  "W4210976547": [
+   "Correction: Thermodynamics of Random Reaction Networks",
+   2015
+  ],
+  "W4211078106": [
+   "Quantum Probability and Randomness",
+   2019
+  ],
+  "W4211177562": [
+   "Introduction",
+   2017
+  ],
+  "W4213186714": [
+   "Taking the Gaia hypothesis at face value",
+   2022
+  ],
+  "W4213422253": [
+   "Modeling Discontinuous Cultural Evolution: The Impact of Cross-Domain Transfer",
+   2022
+  ],
+  "W4214637195": [
+   "Psychological origin of quantum logic: An orthomodular lattice derived from natural-born intelligence without Hilbert space",
+   2022
+  ],
+  "W4214826515": [
+   "Resource optimization for the quantum Internet",
+   2022
+  ],
+  "W4214833231": [
+   "Insights from bauhaus innovation for education and workplaces in a post-pandemic world",
+   2022
+  ],
+  "W4220794897": [
+   "A Quantum Language-Inspired Tree Structural Text Representation for Semantic Analysis",
+   2022
+  ],
+  "W4221102768": [
+   "Bayesian Rationality Revisited: Integrating Order Effects",
+   2022
+  ],
+  "W4221149640": [
+   "Gaia as Solaris: An Alternative Default Evolutionary Trajectory",
+   2022
+  ],
+  "W4224133005": [
+   "A Dynamic Autocatalytic Network Model of Therapeutic Change",
+   2022
+  ],
+  "W4224305793": [
+   "Concept Formation and Quantum-like Probability from Nonlocality in Cognition",
+   2022
+  ],
+  "W4225591757": [
+   "On the Irreversible Journey of Matter, Life and Human Culture",
+   2022
+  ],
+  "W4226238045": [
+   "A Planck Radiation and Quantization Scheme for Human Cognition and Language",
+   2022
+  ],
+  "W4226396978": [
+   "Early Childhood Education - Innovative Pedagogical Approaches in the Post-modern Era",
+   2022
+  ],
+  "W4229059541": [
+   "Performance Analysis of a Solar-Powered Multi-Purpose Supply Container",
+   2022
+  ],
+  "W4231336917": [
+   "Neural Network Modeling for Organizational Psychology",
+   2019
+  ],
+  "W4232907226": [
+   "The Cambridge Handbook of the Neuroscience of Creativity",
+   2018
+  ],
+  "W4235040010": [
+   "Stability Analysis of Partial Differential Equations with Piecewise Constant Arguments",
+   2018
+  ],
+  "W4236166796": [
+   "Stability Analysis of Linear θ-Method For Coupled Differential Equation with One Delay",
+   2019
+  ],
+  "W4239115278": [
+   "Entropy: First as Chaos then as Order",
+   2019
+  ],
+  "W4243882989": [
+   "Proceedings of The Third Workshop on Representation Learning for NLP",
+   2018
+  ],
+  "W4250003787": [
+   "Stochastic Noncooperative and Cooperative Evolutionary Game Strategies of a Population of Biological Networks Under Natural Selection",
+   2018
+  ],
+  "W4250352987": [
+   "2nd Reply to Bruce Clarke's Comment on gc-2020-27",
+   2021
+  ],
+  "W4250784356": [
+   "Quantum Interaction: 10th International Conference, QI 2016, San Francisco, CA, USA, July 20-22, 2016, Revised Selected Papers",
+   2017
+  ],
+  "W4280503366": [
+   "A Review on Quantum Computing Trends & Future Perspectives",
+   2018
+  ],
+  "W4280650966": [
+   "Natural Code of Subjective Experience",
+   2022
+  ],
+  "W4281746823": [
+   "The role of self-maintaining resilient reaction networks in the origin and evolution of life",
+   2022
+  ],
+  "W4281763979": [
+   "La educación continua como agente para la mejora profesional y competitividad en México",
+   2022
+  ],
+  "W4282835904": [
+   "The meaning and origin of goal-directedness: a dynamical systems perspective",
+   2022
+  ],
+  "W4283587784": [
+   "Scaling up our understanding of tipping points",
+   2022
+  ],
+  "W4284994165": [
+   "Quantum-probabilistic SVD: complex-valued factorization of matrix data",
+   2022
+  ],
+  "W4285203183": [
+   "Quantum Computing and Cognitive Simulation",
+   2022
+  ],
+  "W4285388569": [
+   "Endless forms most beautiful 2.0: teleonomy and the bioengineering of chimaeric and synthetic organisms",
+   2022
+  ],
+  "W4288784926": [
+   "Classical Optical Modelling of Social Sciences in a Bohr–Kantian Framework",
+   2022
+  ],
+  "W4291469713": [
+   "Numerical cognition with Touchcounts or Rakin? An enactive and ecological approach to finger gnosis",
+   2022
+  ],
+  "W4291535758": [
+   "ECLECTICISMO BASADO EN EVIDENCIAS EN LA ENSEÑANZA DE INGLÉS COMO LENGUA EXTRANJERA",
+   2022
+  ],
+  "W4292712324": [
+   "Constraining Meanings With Contextuality",
+   2022
+  ],
+  "W4293404498": [
+   "Complex Balanced Equilibria of Weakly Reversible Poly-Pl Systems: Existence, Stability, and Robustness",
+   2022
+  ],
+  "W4293528169": [
+   "Human Perception as a Phenomenon of Quantization",
+   2022
+  ],
+  "W4294193036": [
+   "Connecting the free energy principle with quantum cognition",
+   2022
+  ],
+  "W4296261061": [
+   "Towards innovation resilience through urban networks of co-invention: A case study of cities in China",
+   2022
+  ],
+  "W4296300207": [
+   "On the Nature of Psychophysical Correlations",
+   2014
+  ],
+  "W4297382889": [
+   "Beyond two modes of thought: A quantum model of how three cognitive variables yield conceptual change",
+   2022
+  ],
+  "W4300021076": [
+   "Modeling and Using Context: 10th International and Interdisciplinary Conference, CONTEXT 2017, Paris, France, June 20-23, 2017, Proceedings",
+   2017
+  ],
+  "W4302773705": [
+   "A quantum cognition based group decision making model considering interference effects in consensus reaching process",
+   2022
+  ],
+  "W4303685882": [
+   "Plan and Then Act: The Moderated Moderation Effects of Profession Identity and Action Control for Students at Arts Universities during the Career Development Process",
+   2022
+  ],
+  "W4306651821": [
+   "Modelling Worldviews as Stable Metabolisms",
+   2022
+  ],
+  "W4307878328": [
+   "On existence conditions for periodic solutions to a differential equation with constant argument",
+   2022
+  ],
+  "W4307997928": [
+   "STEAM Implementation in Preschool and Primary School Education: Experiences from Six Countries",
+   2023
+  ],
+  "W4308417040": [
+   "Configurations of Proto-Cell Aggregates with Anisotropy: Gravity Promotes Complexity in Theoretical Biology",
+   2022
+  ],
+  "W4309462883": [
+   "Quantum Mutual Information, Fragile Systems and Emergence",
+   2022
+  ],
+  "W4312206445": [
+   "Mathematical foundations for a compositional account of the Bayesian brain",
+   2022
+  ],
+  "W4312213888": [
+   "How to get from ‘AI Tools’ to ‘AI Selves’",
+   2022
+  ],
+  "W4313389910": [
+   "Human Cognition Surpasses the Nonlocality Tsirelson Bound: Is Mind Outside of Spacetime?",
+   2022
+  ],
+  "W4313427982": [
+   "Associative Verbal Network of Concepts РАДІСТЬ (JOY) and СТРАХ (FEAR): Experimental and Corpus Approaches",
+   2022
+  ],
+  "W4317538704": [
+   "Chemical diffusion master equation: Formulations of reaction–diffusion processes on the molecular level",
+   2023
+  ],
+  "W4317831476": [
+   "Modeling, Replicating, and Predicting Human Behavior: A Survey",
+   2023
+  ],
+  "W4317951203": [
+   "Collective Intelligence and Neurodynamics: Functional Homologies",
+   2023
+  ],
+  "W4319159720": [
+   "Complexity and Evolution",
+   2023
+  ],
+  "W4319159779": [
+   "Contextuality or Nonlocality: What Would John Bell Choose Today?",
+   2023
+  ],
+  "W4319983924": [
+   "From stereotype to reality: A pilot study on the use of science, technology, engineering, and mathematics and STEAM in design education in Taiwan",
+   2023
+  ],
+  "W4320351068": [
+   "Modeling Human Behavior Part II -- Cognitive approaches and Uncertainty",
+   2022
+  ],
+  "W4321231196": [
+   "Quantum-like Data Modeling in Applied Sciences: Review",
+   2023
+  ],
+  "W4327645706": [
+   "Using mixed reality (XR) immersive learning to enhance environmental education",
+   2023
+  ],
+  "W4327682165": [
+   "Bell correlations outside physics",
+   2023
+  ],
+  "W4360593850": [
+   "Unpredictable solutions of quasilinear differential equations with generalized piecewise constant arguments of mixed type",
+   2022
+  ],
+  "W4361796217": [
+   "PERIODIC SOLUTIONS OF DIFFERENTIAL EQUATION WITH PIECEWISE CONSTANT ARGUMENT",
+   2021
+  ],
+  "W4362473467": [
+   "A quantum-like text representation based on syntax tree for fuzzy semantic analysis",
+   2023
+  ],
+  "W4362661478": [
+   "Persistent Subspaces of Reaction-Based Dynamical Systems",
+   2023
+  ],
+  "W4362697988": [
+   "Action in Complexity: Entanglement and Emergent Order in Entrepreneurship",
+   2023
+  ],
+  "W4366495019": [
+   "Cognitive Modeling Paradigms",
+   2023
+  ],
+  "W4366506491": [
+   "Quantum Models of Cognition",
+   2023
+  ],
+  "W4366606047": [
+   "The Psychophysical World of the Motile Diatom Bacillaria paradoxa",
+   2023
+  ],
+  "W4375858910": [
+   "Darwin’s agential materials: evolutionary implications of multiscale competency in developmental biology",
+   2023
+  ],
+  "W4376607219": [
+   "Non-commutative Bayesian expectation and its connection to quantum theory",
+   2023
+  ],
+  "W4376638309": [
+   "Thinking, holograms, and the quantum brain",
+   2023
+  ],
+  "W4377087507": [
+   "From STEM to STEAM? Exploring the connections between Arts and Sciences",
+   2023
+  ],
+  "W4379207727": [
+   "Modeling autopoiesis and cognition with reaction networks",
+   2023
+  ],
+  "W4379988040": [
+   "The Bauhaus School: An Historical Account of Transdisciplinary Practice",
+   2023
+  ],
+  "W4380680848": [
+   "Resurrecting Gaia: harnessing the Free Energy Principle to preserve life as we know it",
+   2023
+  ],
+  "W4380882408": [
+   "Asymptotical Stability of Neutral Reaction-Diffusion Equations with PCAS and Their Finite Element Methods",
+   2023
+  ],
+  "W4380884801": [
+   "Cartography of the multiple formal systems of molecular autopoiesis: from the biology of cognition and enaction to anticipation and active inference",
+   2023
+  ],
+  "W4381887282": [
+   "Quantum cognition and interpretation of the fantastic in Virginia Hamilton’s Sweet Whispers, Brother Rush",
+   2023
+  ],
+  "W4382045353": [
+   "Can Quantum Non-identity Exist in Social Phenomena?",
+   2023
+  ],
+  "W4382045512": [
+   "Quantum Cognition: Quo Vadis?",
+   2023
+  ],
+  "W4382050583": [
+   "Entanglement in Cognition violating Bell Inequalities Beyond Cirel'son's Bound",
+   2021
+  ],
+  "W4382284367": [
+   "Entangled cognition in immersive learning experience",
+   2023
+  ],
+  "W4382296550": [
+   "Synthetic Biology and Control Theory: Designing Synthetic Biomolecular Controllers by Exploiting Dynamic Covalent Modification Cycle with Positive Autoregulation Properties",
+   2023
+  ],
+  "W4382362536": [
+   "Steps Toward Quantum Computational Creativity",
+   2023
+  ],
+  "W4383265176": [
+   "Entanglement as a Method to Reduce Uncertainty",
+   2023
+  ],
+  "W4383737067": [
+   "Feeling of hand deformation as a monkey's hand: an experiment on a visual body with discomfort and its algebraic analysis",
+   2023
+  ],
+  "W4384564607": [
+   "Reasoning with belief functions over Belnap–Dunn logic",
+   2023
+  ],
+  "W4385433537": [
+   "Parçalı Sürekli Zaman Gecikmesi İçeren Nötr Tip Bir Parabolik Kısmi Diferansiyel Denklemin Çözümleri Üzerine",
+   2023
+  ],
+  "W4385769631": [
+   "Contextuality in Collective Intelligence: Not There Yet",
+   2023
+  ],
+  "W4385791193": [
+   "Development of a thermodynamics of human cognition and human culture",
+   2023
+  ],
+  "W4386012905": [
+   "Ethical enactivism for smart and inclusive STEAM learning design",
+   2023
+  ],
+  "W4386055182": [
+   "Teleonomic Anticipatory Configurations in Biological Evolution: The Downward Dynamical Nature of Goal-Directedness",
+   2023
+  ],
+  "W4386055247": [
+   "Relational Agency: A New Ontology for Coevolving Systems",
+   2023
+  ],
+  "W4386125542": [
+   "The roots and blossoms of 4E cognition in Chile: Introduction to the Special Issue on 4E cognition in Chile",
+   2023
+  ],
+  "W4386505511": [
+   "Realidad Virtual y Educación: Retos y Propuestas Desde Actores Educativos del Bachillerato Público en Ecuador",
+   2023
+  ],
+  "W4386588577": [
+   "Alignment in Physics, Biology and Psychology",
+   2023
+  ],
+  "W4387223870": [
+   "Research Progress of STEM Education Based on Visual Bibliometric Analysis",
+   2023
+  ],
+  "W4387531715": [
+   "Computing all persistent subspaces of a reaction-diffusion system",
+   2023
+  ],
+  "W4387533487": [
+   "Associative Games with Virtual Agents: unexpectedness increases willingness to continue dialog",
+   2023
+  ],
+  "W4387796536": [
+   "The physics and metaphysics of the conceptuality interpretation of quantum mechanics",
+   2023
+  ],
+  "W4387973485": [
+   "Adaptive Dynamics Simulation of Interference Phenomenon for Physical and Biological Systems",
+   2023
+  ],
+  "W4388044693": [
+   "S-invariant Termwise Addition of Reactions Via Reaction Vector Multiples (STAR-RVM) Transformation",
+   2023
+  ],
+  "W4388467520": [
+   "Competencias digitales en docentes de educación pública: Una necesidad en tiempos de COVID-19",
+   2023
+  ],
+  "W4389145772": [
+   "Conquering Mount Improbable",
+   2023
+  ],
+  "W4389482472": [
+   "New Results on a Partial Differential Equation with General Piecewise Constant Argument",
+   2023
+  ],
+  "W4389740249": [
+   "Neuroscience Meets Transdisciplinary Challenges: Introducing the 3E Perspective to Cognition for Applied Human Neuroscience",
+   2023
+  ],
+  "W4389895029": [
+   "Existence of Quantum Pharmacology in Sartans: Evidence in Isolated Rabbit Iliac Arteries",
+   2023
+  ],
+  "W4390119430": [
+   "Compositional Vector Semantics in Spiking Neural Networks",
+   2023
+  ],
+  "W4390246850": [
+   "The Metamorphosis of the Scientist. A Phenomenological Approach for a Transformative Science Education?",
+   2023
+  ],
+  "W4390277816": [
+   "Principles of cognitive biology and the concept of biocivilisations",
+   2023
+  ],
+  "W4390468008": [
+   "Toward the Relational Formulation of Biological Thermodynamics",
+   2023
+  ],
+  "W4390579329": [
+   "The Multiscale Principle in Nature (Principium luxuriæ): Linking Multiscale Thermodynamics to Living and Non-Living Complex Systems",
+   2024
+  ],
+  "W4391004723": [
+   "The Nature of Time in Relativistic Operational Reality",
+   2024
+  ],
+  "W4391106703": [
+   "In their own voices: a nationwide study of students’ attitudes towards the implementation of smart learning environments in UAE schools",
+   2024
+  ],
+  "W4391506210": [
+   "Quantum Nonlocality: How Does Nature Do It?",
+   2024
+  ],
+  "W4391527020": [
+   "The strategic role of lithium in the green energy transition: Towards an OPEC-style framework for green energy-mineral exporting countries (GEMEC)",
+   2024
+  ],
+  "W4392112856": [
+   "Artificial Intelligence and Human Mediation",
+   2024
+  ],
+  "W4392191085": [
+   "Evolutionary Growth of Meanings in the Relational Universe of Intercommunicating Agents",
+   2024
+  ],
+  "W4392195094": [
+   "Polyhedral geometry and combinatorics of an autocatalytic ecosystem",
+   2024
+  ],
+  "W4392306143": [
+   "Quantum Mechanics Approach for Risk Aversion, Prudence, and Temperance",
+   2024
+  ],
+  "W4392525284": [
+   "Patogénesis a través de los sistemas: un modelo conceptual de redes de reacción del proceso de infección de Salmonella enterica",
+   2023
+  ],
+  "W4392814890": [
+   "Connecting enaction and indigenous epistemologies in technology-enhanced learning",
+   2024
+  ],
+  "W4392872978": [
+   "A new approach towards quantum foundation and some consequences",
+   2024
+  ],
+  "W4392976292": [
+   "My Discussions of Quantum Foundations with John Stewart Bell",
+   2024
+  ],
+  "W4392987029": [
+   "Quantum-Mechanical Modelling of Asymmetric Opinion Polarisation in Social Networks",
+   2024
+  ],
+  "W4393171859": [
+   "Study of College Physics Teaching Model Based on Immersive Learning",
+   2023
+  ],
+  "W4393235269": [
+   "Chemical Organization Theory as a General Modeling Framework for Self-Sustaining Systems",
+   2024
+  ],
+  "W4393268367": [
+   "Multilayer networks as embodied consciousness interactions. A formal model approach",
+   2024
+  ],
+  "W4394565356": [
+   "Sustaining Regional Equality and Interdisciplinary integration of Arts and Sciences through Creativity Research in STEAM Education Systems",
+   2024
+  ],
+  "W4394571820": [
+   "Quantum Entanglement Partly Demystified",
+   2024
+  ],
+  "W4394572653": [
+   "Lindbladian Dynamics Generates Inter-system Connectedness in Psychological Phenomena",
+   2024
+  ],
+  "W4394819071": [
+   "From conceptual spaces to quantum concepts: formalising and learning structured conceptual models",
+   2024
+  ],
+  "W4394836991": [
+   "Higher‐Order Behaviours in Bio‐Inspired Materials",
+   2024
+  ],
+  "W4394869552": [
+   "Design Principles at the Core: Shaping Volcanic Risk Education for Resilient Communities",
+   2024
+  ],
+  "W4395699002": [
+   "Exploring the effect of VR-enhanced teaching aids in STEAM education: An embodied cognition perspective",
+   2024
+  ],
+  "W4396671855": [
+   "Exciting Planetary Exploration, Planetary Science but also Earth Sciences",
+   2024
+  ],
+  "W4396906110": [
+   "Fostering Peer Evaluation and Cognitive, Affective, and Psychomotor (CAP) Domains in School Level Science Education: A Critical Reflection on the STEAM Approach",
+   2024
+  ],
+  "W4396909090": [
+   "Postdigital Science Education",
+   2024
+  ],
+  "W4398197321": [
+   "Self-generating autocatalytic networks: structural results, algorithms and their relevance to early biochemistry",
+   2024
+  ],
+  "W4398210941": [
+   "Philosophically Specified Types of Methods Important for Theoretical Natural Science*",
+   2024
+  ],
+  "W4399223951": [
+   "Self-Improvising Memory: A Perspective on Memories as Agential, Dynamically Reinterpreting Cognitive Glue",
+   2024
+  ],
+  "W4399593434": [
+   "Engineering education challenges and strengths: reflecting on key-stakeholder's perspectives",
+   2024
+  ],
+  "W4399834895": [
+   "How Does Culture Evolve?",
+   2024
+  ],
+  "W4399940897": [
+   "Beyond the Acronym: Entwining STEAM Education, Self-Regulation, and Mindfulness",
+   2024
+  ],
+  "W4400003476": [
+   "Analyzing the Non-compositionality of Conceptual Combinations",
+   2024
+  ],
+  "W4400094510": [
+   "Bio-Medical Research on Response to Spaceflight for Emerging Civilian and Commercial Sectors in Cislunar Space, Mars and Beyond",
+   2024
+  ],
+  "W4400178852": [
+   "Polynomial Time Coverability Analysis in Discrete State Chemical Reaction Network Subclasses",
+   2024
+  ],
+  "W4400240024": [
+   "Complexity Theory; Unraveling the Fabric of Intricacy",
+   2024
+  ],
+  "W4400583260": [
+   "A Dual Hilbert-space Formalism for Consciousness; Memory Experiments",
+   2024
+  ],
+  "W4400609280": [
+   "Applied human neuroscience: Fostering and designing inclusive environments with the 3E‐Cognition perspective",
+   2024
+  ],
+  "W4400612769": [
+   "Stress sharing as cognitive glue for collective intelligences: A computational model of stress as a coordinator for morphogenesis",
+   2024
+  ],
+  "W4400678447": [
+   "The disjunction effect does not violate the Law of Total Probability",
+   2024
+  ],
+  "W4401025492": [
+   "A new approach toward the quantum foundation and some consequences",
+   2024
+  ],
+  "W4401369554": [
+   "Quantum logic automata generalizing the edge of chaos in complex systems",
+   2024
+  ],
+  "W4401708565": [
+   "Active inference goes to school: the importance of active learning in the age of large language models",
+   2024
+  ],
+  "W4401739753": [
+   "Stability of ecological systems: A theoretical review",
+   2024
+  ],
+  "W4401779811": [
+   "On probabilities in quantum mechanics",
+   2024
+  ],
+  "W4401806451": [
+   "Virtual and Augmented Reality in Science, Technology, Engineering, and Mathematics (STEM) Education: An Umbrella Review",
+   2024
+  ],
+  "W4401868453": [
+   "An Ensemble Approach to the Origin of Life",
+   2024
+  ],
+  "W4402137626": [
+   "Cultivating Cultural Heritage and Fostering Belonging in Communities through Digital and Non-Digital Technologies in Generative STEAM Education",
+   2024
+  ],
+  "W4402476614": [
+   "The Impact of Superposition Principle on Human Cognition: A Scoping Review",
+   2024
+  ],
+  "W4402618331": [
+   "Quantum Logic Automata Generate Class Iv-Like Patterns and 1/F Noise",
+   2024
+  ],
+  "W4402641832": [
+   "Bridging the gap between subjective probability and probability judgments: The quantum sequential sampler.",
+   2025
+  ],
+  "W4402961589": [
+   "C^1,1-smooth center manifolds for the differential equations with piecewise constant arguments of a generalized type",
+   2024
+  ],
+  "W4403222695": [
+   "Quantum cognition in management research: A novel methodological framework with an application to causal ambiguity",
+   2024
+  ],
+  "W4403389985": [
+   "Cell Cycle Complexity: Exploring the Structure of Persistent Subsystems in 414 Models",
+   2024
+  ],
+  "W4403430303": [
+   "Analyzing Project Outcomes and Students’ Responses of Renewable Energy STEAM Kit",
+   2024
+  ],
+  "W4403611315": [
+   "Transdisciplinary Learning in Practice: MESH",
+   2024
+  ],
+  "W4403648747": [
+   "Intuitive Innovation: Unconventional Modeling and Systems Neurology",
+   2024
+  ],
+  "W4403902632": [
+   "Incorporating Environmental Elements in Learning STEM: A Systematic Literature Review",
+   2024
+  ],
+  "W4404116091": [
+   "Exploring the Educational Efficacy and Potential of 24-Hour Hackathon Programming Marathon – HackEmotion",
+   2024
+  ],
+  "W4404268465": [
+   "Robert Rosen’s Relational Biology Theory and His Emphasis on Non-Algorithmic Approaches to Living Systems",
+   2024
+  ],
+  "W4404276511": [
+   "Almost Periodic Solutions of Differential Equations with Generalized Piecewise Constant Delay",
+   2024
+  ],
+  "W4404408665": [
+   "Leading From the Middle: Arts Administrators' Beliefs About The Impact of Arts Education on High-Needs Students",
+   2024
+  ],
+  "W4404427093": [
+   "ECOLE-AI: Advancing EFL Learning with Cognitive Theory and Entangled Cognition in the AI Era",
+   2024
+  ],
+  "W4404588555": [
+   "A quantum mechanical analysis of time and motion in relativity theory",
+   2024
+  ],
+  "W4404707114": [
+   "Entangled Cognition: Exploring the Links Between Mind, Body, and Environment in the Era of AIeD",
+   2023
+  ],
+  "W4404795760": [
+   "Will Quantum Medicine be a Novel Model in the Future?",
+   2024
+  ],
+  "W4404826334": [
+   "Quantum robotics: a review of emerging trends",
+   2024
+  ],
+  "W4405374513": [
+   "Discussions of machine versus living intelligence need more clarity",
+   2024
+  ],
+  "W4406095404": [
+   "Reformulating Complex Encounters: Quantic Logics of Transversal Solidarities",
+   2024
+  ],
+  "W4406205538": [
+   "Dynamics of spindle assembly and position checkpoints: Integrating molecular mechanisms with computational models",
+   2025
+  ],
+  "W4406471652": [
+   "Examining the effect of STEAM Maker Instruction (SMI) on socioemotional skills aptitude in multicultural and ethnically diverse undergraduate settings",
+   2025
+  ],
+  "W4406581573": [
+   "Time Dilation in Motivational Congruence Theory’s Paradigm",
+   2025
+  ],
+  "W4406740295": [
+   "Curricular Integration of Mathematics and Dance to Improve Geometric Reasoning in Secondary School Students",
+   2025
+  ],
+  "W4406905868": [
+   "Why Uncertainty Is Essential for Consciousness: Local Prospect Theory vs. Predictive Processing",
+   2025
+  ],
+  "W4407004284": [
+   "Integrating Tradition and Modernity: Educational Management Strategies",
+   2025
+  ],
+  "W4407034319": [
+   "Language Learning Through Mobile Social Media Platforms",
+   2025
+  ],
+  "W4407111656": [
+   "Neurodiversity: post-cognitivist foundations of the 3E approach for educational inclusion of autistic students with technology",
+   2025
+  ],
+  "W4407125400": [
+   "Risk aversion can promote cooperation",
+   2025
+  ],
+  "W4407132613": [
+   "A Quantum Paradigm in Conscious Experience and Cognitive Process",
+   2025
+  ],
+  "W4407194316": [
+   "On the Naturalized Explanations of the Teleology of Ecosystem Development from the Framework of Thermodynamics",
+   2025
+  ],
+  "W4407666770": [
+   "International Virtual Communities of Practice (I-VCoP) with Immersive Learning Ecosystem for Enhancing Critical Communication Skills in Multicultural Society",
+   2025
+  ],
+  "W4407820429": [
+   "“Making Meaningful Learning”: Utilizing Reels Instagram to Contextualize Chemistry in Terms of Cultivation of Daphnia Sp. Using STEAM Approach",
+   2025
+  ],
+  "W4407820979": [
+   "Quantum ComputingDriven Social Data Processing Methods",
+   2025
+  ],
+  "W4408013158": [
+   "Technological Approach to Mind Everywhere: A Framework for Conceptualizing Goal-Directedness in Biology and Other Domains",
+   2025
+  ],
+  "W4408047685": [
+   "Towards a Context Awareness System Using IoT, AI, and Big Data Technologies",
+   2025
+  ],
+  "W4408052351": [
+   "Quantum-Inspired Latent Variable Modeling in Multivariate Analysis",
+   2025
+  ],
+  "W4408243053": [
+   "Designing and engaging students in library tours using mixed reality: a study on library anxiety, knowledge acquisition, and student engagement",
+   2025
+  ],
+  "W4409125968": [
+   "Quantum-like Qualia hypothesis: from quantum cognition to quantum perception",
+   2025
+  ],
+  "W4409574035": [
+   "A multi-faceted framework for researching the integration of emerging technologies into education",
+   2025
+  ],
+  "W4409586378": [
+   "STEAM and Disaster Mitigation in Curriculum Merdeka for Junior High School Phase D",
+   2025
+  ],
+  "W4409789967": [
+   "Practicality and Effectiveness of STEM-R Electronic Modules in Improving Students' Mastery of Material on Environmental Conservation",
+   2023
+  ],
+  "W4409815561": [
+   "Classical Competency Development Strategy: Closing the Sociocultural Managerial Competency GAP of ASN at the Semarang POM Center",
+   2025
+  ],
+  "W4409958019": [
+   "Virtual Reality Laboratory for Engineering and Material Science Immersive Learning",
+   2025
+  ],
+  "W4410008087": [
+   "The evolution of STEM education and the transition to STEAM/STREAM",
+   2025
+  ],
+  "W4410138337": [
+   "Identifying Quantum Mechanical Statistics in Italian Corpora",
+   2025
+  ],
+  "W4410414634": [
+   "Embodied Cognition: Redefining Human Experience Through AI and Extended Reality",
+   2025
+  ],
+  "W4410439057": [
+   "Does Quantum Mechanics Breed Larger, More Intricate Quantum Theories? The Case for Experience-Centric Quantum Theory and the Interactome of Quantum Theories",
+   2025
+  ],
+  "W4410785635": [
+   "Moving LLM evaluation forward: lessons from human judgment research",
+   2025
+  ],
+  "W4410826742": [
+   "Nature, Nurture, and Nous: The Role of Reflection and Reason in the Nature-Nurture Debate",
+   2025
+  ],
+  "W4411046555": [
+   "Educational Experience and Expertise: Exploring Terminological Dimensions in Shaping Childhood",
+   2025
+  ],
+  "W4411064704": [
+   "Breaking barriers in education: leveraging 3E approach and technology to foster inclusion for SEN students",
+   2025
+  ],
+  "W4411201385": [
+   "Turing video-based cognitive tests to handle entangled concepts",
+   2025
+  ],
+  "W4411330821": [
+   "A complexity approach to explaining the origins of life",
+   2025
+  ],
+  "W4411353804": [
+   "Beyond the Physical: Exploring the Ontological Implications of Future Classrooms in Digital and AI-Mediated Spaces",
+   2025
+  ],
+  "W4411466459": [
+   "Bell’s Inequalities and Entanglement in Corpora of Italian Language",
+   2025
+  ],
+  "W4411500920": [
+   "Irrationality in humans and creativity in AI",
+   2025
+  ],
+  "W4411607412": [
+   "Codepoietic Generation of Meaningful Information in the Evolving Biosphere",
+   2025
+  ],
+  "W4411710861": [
+   "Quantum logics in cognition: A proposal",
+   2025
+  ],
+  "W4411715705": [
+   "Existence of Solutions of a Boundary Value Problem for a Diffusion Equation with Piecewise Constant Arguments",
+   2025
+  ],
+  "W4411745032": [
+   "Students’ Engagement in STEAM PjBL-Design Thinking for Environmental Literacy",
+   2025
+  ],
+  "W4411980861": [
+   "Inference of ecological networks and possibilistic dynamics based on Boolean networks from observations and prior knowledge",
+   2025
+  ],
+  "W4412004422": [
+   "An overview of the quantum cognition research program",
+   2025
+  ],
+  "W4412154496": [
+   "Sharp and Unsharp Quantum Incompatibilities. A Comparison and Some Foundational Questions",
+   2025
+  ],
+  "W4412488139": [
+   "The origin of quantum mechanical statistics: some insights from research on human language",
+   2025
+  ],
+  "W4412489567": [
+   "The separability problem in quantum mechanics: insights from research on axiomatics and human language",
+   2025
+  ],
+  "W4412639315": [
+   "Theoretical Issues on Systems Science",
+   2025
+  ],
+  "W4412726443": [
+   "Stability and reactivity of food webs with trophic interactions",
+   2025
+  ],
+  "W4412741193": [
+   "Sustainable computing in STEAM generative education: integrating biology, art, science of design and engineering with nature",
+   2025
+  ],
+  "W4413019891": [
+   "“If You Can’t Dance Your Program, You Can’t Write It”: Challenges and Implications for AI in Education",
+   2026
+  ],
+  "W4413080894": [
+   "Toward aitiopoietic cognition: bridging the evolutionary divide between biological and machine-learned causal systems",
+   2025
+  ],
+  "W4413100967": [
+   "Motivation and Time: Motivational Congruence Theory’s Stance",
+   2025
+  ],
+  "W4413133028": [
+   "IoT Devices and Their Impact on Learning: A Systematic Review of Technological and Educational Affordances",
+   2025
+  ],
+  "W4413748260": [
+   "CONCEPTS REVISITED: THEORETICAL FOUNDATIONS AND MODERN PERSPECTIVES IN PHILOSOPHY AND LINGUISTICS",
+   2025
+  ],
+  "W4414142387": [
+   "The Sigma-max System Induced from Randomness & Fuzziness and Its Application in Time Series Prediction",
+   2025
+  ],
+  "W4414294392": [
+   "IMPORTANCE OF USING SOME CRITICAL MINERALS IN GREEN ENERGY TRANSITIONS IN CHINA- A REVIEW",
+   2025
+  ],
+  "W4414579661": [
+   "Homoclinic and Heteroclinic Trajectories of Differential Equations with Piecewise Constant Arguments of Generalized Type",
+   2025
+  ],
+  "W4414769092": [
+   "Quantum Measurement, Entanglement and the Warping Mechanism of Human Perception",
+   2026
+  ],
+  "W4414862717": [
+   "Assessing the impact of misinformation during the spread of infectious diseases",
+   2025
+  ],
+  "W4414928184": [
+   "PEDAGOGICAL FOUNDATIONS OF STEAM APPROACH IN CAREER CHOICE (IN THE CONTEXT OF PRIMARY EDUCATION)",
+   2025
+  ],
+  "W4415003429": [
+   "Immersive Tools in Education: Do We Need Total Immersiveness?",
+   2025
+  ],
+  "W4415087755": [
+   "Existence and uniqueness of Remotely Almost Periodic solutions of differential equations and applications",
+   2025
+  ],
+  "W4415370838": [
+   "Understanding the resilience of intercity innovation networks",
+   2025
+  ],
+  "W4415486623": [
+   "ЗАРУБІЖНИЙ ДОСВІД ВПРОВАДЖЕННЯ STEАM ОСВІТИ",
+   2025
+  ],
+  "W4415501865": [
+   "Stability of Worldviews and Their Organizing Structures Over Time: A Retrospective Analysis",
+   2025
+  ],
+  "W4415560653": [
+   "The Cognitive Triple-slit Experiment",
+   2025
+  ],
+  "W4415897063": [
+   "Transhumanist Religious Experience: Beyond Secular Faith?",
+   2026
+  ],
+  "W4415909842": [
+   "Representational interference and the limits of abstract representation",
+   2025
+  ],
+  "W4416131366": [
+   "Polynomial Time Reachable Sequence Computation in Discrete State Reaction Networks",
+   2025
+  ],
+  "W4416361522": [
+   "LECTURE ABSENTEEISM IN ALGERIAN HIGHER EDUCATION: A CONCEPTUAL FRAMEWORK FOR MULTI-LEVEL ANALYSIS IN THE POST-PANDEMIC ERA (2020–2024)",
+   2025
+  ],
+  "W4416735204": [
+   "From quantum cognition to conceptuality interpretation II: unravelling the quantum mysteries",
+   2025
+  ],
+  "W4416768191": [
+   "From quantum cognition to conceptuality interpretation I: tracing the Brussels group’s intellectual journey",
+   2025
+  ],
+  "W4416768215": [
+   "Transitivity, contextuality and decision making",
+   2025
+  ],
+  "W4417058111": [
+   "Hartman Effect, Time-Delays, and the Non-spatial Nature of Quantum Particles",
+   2025
+  ],
+  "W4417133685": [
+   "Emergent Complexity in Nuclear Reaction Networks: A Study of Stellar Nucleosynthesis through Chemical Organization Theory",
+   2025
+  ],
+  "W4417215589": [
+   "The Rule-Relocation Problem: From Referee Whistles to Thermostat Setpoints in Bio-Inspired AI",
+   2025
+  ],
+  "W4417221916": [
+   "Cognitive Load of Students in Chemistry Learning: A Survey of High School Students in Indonesia",
+   2025
+  ],
+  "W4417493182": [
+   "The Analysis of the Moodle Platform E-learning Course Activity at the Faculty of Science and Technology at the University of Silesia",
+   2025
+  ],
+  "W57848938": [
+   "Discontinuous almost periodic type functions, almost automorphy of solutions of differential equations with discontinuous delay and applications",
+   2014
+  ],
+  "W643874393": [
+   "Evolutionary and Interpretive Archaeologies: A Dialogue",
+   2016
+  ],
+  "W7110559522": [
+   "Movement-based performing arts as an approach to embodied learning in secondary teacher education",
+   2025
+  ],
+  "W7114831537": [
+   "Implementing STEAM Activities with Biology Teachers in the Context of Ecology",
+   2025
+  ],
+  "W7116700637": [
+   "The Similarity Between Epidemiologic Strains, Minimal Self-Replicable Siphons, and Autocatalytic Cores in (Chemical) Reaction Networks: Towards a Unifying Framework",
+   2025
+  ],
+  "W7117585548": [
+   "Logical Consistency as a Dynamical Invariant: A Quantum Model of Self-Reference and Paradox",
+   2025
+  ],
+  "W7117989620": [
+   "A Quantum Semantic Framework for Natural Language Processing",
+   2026
+  ],
+  "W7118896272": [
+   "Exponential ergodicity of first order endotactic stochastic reaction systems",
+   2026
+  ],
+  "W7122810009": [
+   "Toward tunable advantages of quantum-like teams: the physics of interdependent teams to “squeeze” uncertainty",
+   2026
+  ],
+  "W7124838973": [
+   "Autonomous Change",
+   2026
+  ],
+  "W7126150376": [
+   "Adaptation and task progress in minimalistic immersive virtual reality",
+   2026
+  ],
+  "W7127635123": [
+   "Immersive Learning Environment Design of Outdoor Education Space Using Artificial Intelligence Augmented Reality Technology",
+   2026
+  ],
+  "W7128958253": [
+   "A quantum game designed for property partitioning with implementation on superconducting quantum processors",
+   2026
+  ],
+  "W7130578266": [
+   "ChemKG-QA: Construction of a Knowledge Graph for Chemical Science Popularization and its Application in an Intelligent Question Answering System",
+   2025
+  ],
+  "W7131105411": [
+   "Machines all the way up and cognition all the way down: Updating the machine metaphor in biology",
+   2026
+  ],
+  "W7131363572": [
+   "Mind Everywhere: A Framework for Conceptualizing Goal-Directedness in Biology and Other Domains—Part One",
+   2026
+  ],
+  "W7131765109": [
+   "Digital Entanglement: A Micro Phenomenological Study of Learning with Digital Devices in a New Zealand Secondary School",
+   2025
+  ],
+  "W7132345453": [
+   "Intuitionistic Fuzzy Interpretation of Quantum Logic Axioms",
+   2024
+  ],
+  "W7133541723": [
+   "Quantum logic in laughter: standup and sketch comedy",
+   2026
+  ],
+  "W7134951423": [
+   "The End of Generative AI Experiments Designing Production‑Grade Data Architectures for LLM Systems",
+   2024
+  ],
+  "W7135019230": [
+   "Quantum-inspired entanglement between collaborating brains during human memory encoding",
+   2026
+  ],
+  "W7135223216": [
+   "Why Emergence and Self-Organization Are Conceptually Simple, Common and Natural",
+   2026
+  ],
+  "W7136061843": [
+   "Chemical Organization Theory: A Structural Framework for Analyzing Reaction Networks",
+   2026
+  ],
+  "W7138928759": [
+   "Convergence and stability of θ -scheme for hyperbolic partial differential equation with piecewise continuous arguments",
+   2026
+  ],
+  "W7139078717": [
+   "A quantum-cognitive approach to dynamic meaning construction",
+   2026
+  ],
+  "W7140121901": [
+   "Investigating Entangled Cognition in XR-Based Chiropractic Education",
+   2026
+  ],
+  "W7140182040": [
+   "Active Inference Agency Formalization, Metrics, and Convergence Assessments",
+   2026
+  ],
+  "W7140187243": [
+   "The production of meaning in the processing of natural language",
+   2026
+  ],
+  "W7148462246": [
+   "Computable sufficient conditions for comparing stochastic reaction networks with mass-action or monotone kinetics",
+   2026
+  ],
+  "W7148561379": [
+   "Biochemical Reaction Networks",
+   2025
+  ],
+  "W7148565582": [
+   "Are colors quanta of light for human vision? A quantum cognition study of visual perception",
+   2026
+  ],
+  "W7150804108": [
+   "Closure of Constraints in the Earth System: Biogeochemical Cycles and Planetary-Scale Biological Organisation",
+   2026
+  ],
+  "W7150893807": [
+   "Modélisation qualitative à événements discrets des dynamiques d'écosystèmes",
+   2022
+  ],
+  "W7151541843": [
+   "Dynamics and stability of spatially structured ecosystems",
+   2022
+  ],
+  "W7151551879": [
+   "Reasoning with belief functions over Belnap-Dunn logic",
+   2022
+  ],
+  "W7151746626": [
+   "Research on the Narrative Potential of AI-Enhanced Immersive Experiences in Exhibition Spaces",
+   2026
+  ],
+  "W7151867124": [
+   "Ecosystem Causal Analysis Using Petri Net Unfoldings",
+   2023
+  ],
+  "W7152377773": [
+   "Human-AI Cofacilitation, Psychological Safety, and the Engineering of Trust in Networked Learning: Sociotechnical Architectures in Hybrid Classrooms",
+   2026
+  ],
+  "W7153860391": [
+   "Mathematics Teaching Practices with Prospective Teachers: Exploring My Identity as an Early Mathematics Teacher Educator",
+   2026
+  ],
+  "W7153981684": [
+   "Initial-boundary value problem for an inhomogeneous heat equation with piecewise constant delay",
+   2026
+  ],
+  "W7153991274": [
+   "Quantum-like Cognition in Process Theories: An Analysis",
+   2026
+  ],
+  "W7154097591": [
+   "Revitalizing Islamic Education Through STEAM to Achieve the SDGS: A Pathway to Higher-Order Thinking and Academic Excellence",
+   2026
+  ],
+  "W7154601493": [
+   "The Living Mantle: Are Earth’s Deepest Structures (LLSVP) Self-Maintaining Systems?",
+   2026
+  ],
+  "W7154833633": [
+   "The vexatious black box of psychiatry may be smaller because of this issue",
+   2026
+  ],
+  "W7154980877": [
+   "First-order endotactic reaction networks",
+   2026
+  ],
+  "W7158543190": [
+   "A Quantum Probabilistic Framework for Context-Dependent Memory",
+   2026
+  ],
+  "W7160186382": [
+   "Risk Measure Contextuality by Quantum Weak Value in Quantum Decision Theory",
+   2026
+  ],
+  "W7160291636": [
+   "Construction of Immersion Teaching Content Generation Mechanism for Party History Education Integrated into Civics Courses of Colleges and Universities",
+   2026
+  ],
+  "W7160336195": [
+   "Predicting mathematics well-being in secondary school students: An integrated model of self-determination and social support in Indonesia",
+   2026
+  ],
+  "W7161146059": [
+   "Opportunities and challenges for strengthening early childhood education through collaboration: Lessons from the southernmost city of the world",
+   2026
+  ],
+  "W7161497681": [
+   "Boundary-Maintaining Self-Organizing Systems under Finite Capacity: Maintenance Load, Phase-C Collapse, and Invariant Selection",
+   2026
+  ],
+  "W7161815299": [
+   "Human-Centered XR Integration for STEM Education in New Zealand: A Systematic Review and Implementation Framework",
+   2026
+  ],
+  "W7162081854": [
+   "Systemic synthetic modelling: on a Gaian reformulation",
+   2026
+  ],
+  "W7162082862": [
+   "Designing Resilient STEM Trajectories: An Ecological Framework for Sustained Participation",
+   2026
+  ],
+  "W7162416930": [
+   "Pretty Good Measurement for Radiomics: A Quantum-Inspired Multi-Class Classifier for Lung Cancer Subtyping and Prostate Cancer Risk Stratification",
+   2026
+  ],
+  "W7163150990": [
+   "Razvoj kompetenc prihodnosti v pedagoških študijskih programih",
+   2026
+  ],
+  "W7163395467": [
+   "Vključevanje trajnostnih vidikov v izobraževanje bodočih učiteljev računalništva",
+   2026
+  ],
+  "W7163417935": [
+   "Identifying Quantum Structure in AI Language: Evidence for Evolutionary Convergence of Human and Artificial Cognition",
+   2026
+  ],
+  "W7163578125": [
+   "Reaction-network modeling of restoration pathways in semi-arid agroecosystems",
+   2026
+  ],
+  "W7163723851": [
+   "Co-Constructing the Self:A Conceptual Framework for Consumer–Robot Identity Mirroring",
+   2026
+  ],
+  "W7163785407": [
+   "A Conceptuality-Interpretation Perspective on Reality. Quantum Mechanics, Relativity, and Meaning",
+   2026
+  ],
+  "W7164579726": [
+   "A Quantum Leap for Classification: Toward a New Framework for Library Science Beyond Dewey",
+   2026
+  ],
+  "W7164734469": [
+   "Existence conditions for periodic solutions for differential equations with piecewise constant arguments of mixed type",
+   2026
+  ],
+  "W7164886387": [
+   "Process and Space",
+   2026
+  ],
+  "W7165632939": [
+   "A Matter of Time: Towards a General Theory of Agency",
+   2026
+  ],
+  "W7166061496": [
+   "Initial-Boundary Value Problem for an Inhomogeneous Heat Equation with Piecewise Constant Delay",
+   2026
+  ],
+  "W7166121014": [
+   "Integrated IBL Methods in L-STEAM and SEL to Support Deep Learning: Stimulating Children’s Executive Functions",
+   2026
+  ],
+  "W7166712249": [
+   "Chemical organizations as a conceptual tool: from synthetic biology to interdisciplinary systems and back",
+   2026
+  ],
+  "W7166840673": [
+   "Modeling and Simulating Complex Conflict Management Using Reaction Networks",
+   2026
+  ],
+  "W7167065940": [
+   "Conclusion: The Planetary Cycle of Life—Bioecological Interconnectedness Through Distributed Intelligence",
+   2026
+  ],
+  "W7167083132": [
+   "The Impact of Cognition-Based Biology on Synthetic Biology",
+   2026
+  ],
+  "W7167261495": [
+   "Understanding Without Consciousness: Quantum Structures and the Autonomy of Meaning",
+   2026
+  ],
+  "W7167366134": [
+   "Assembly theory collapses to dictionary compression and is rendered redundant by common statistical algorithms",
+   2026
+  ],
+  "W7167500710": [
+   "A novel quantum decision method with prospect theory based on trust transmission network: a case study about the assessment of firms’ innovation",
+   2026
+  ],
+  "W7167628975": [
+   "Dynamics of Perceived Risk in Risk-Sharing by Exogenous Information: A Non-Hermitian Hamiltonian Quantum Approach",
+   2026
+  ],
+  "W7167666773": [
+   "AI-Enabled Contextual Narrative Interaction for Cultural Heritage Education：The Synthesis of AI-assisted Interactive Narratives and 3D modeling Framework for Cultural Heritage Education （CH-SAIN） informed by Immersive/Embodied learning and Digital Heritage Theories",
+   2026
+  ],
+  "W7167787575": [
+   "Inclusive design for expansive theory: what we learn as researchers and teachers when we develop educational resources for diverse students in mathematics",
+   2026
+  ],
+  "W7167904591": [
+   "Quantifying quantum-like structure in rough set lattices: Numerical indices for complex and intelligent systems",
+   2026
+  ],
+  "W7168272795": [
+   "From STEM to STEAM Education: Exploring the Importance, Need, and Rationale for Integrating Arts into Science, Technology, Engineering, and Mathematics (STEM) Learning",
+   2026
+  ],
+  "W7169716976": [
+   "Formation of Environmental Competence of Students in the Context of the Implementation of STEAM Practices and Universal Design for Learning",
+   2026
+  ],
+  "W7170138272": [
+   "Effects of Project-Based Learning, STEM Education, and Culture-Based Learning on K-12 Mathematics Achievement: A Meta-Analysis",
+   2026
+  ],
+  "W7170995926": [
+   "The Non-Spatiality of Entanglement: An Ontological Reframing of Bell-type Nonlocality",
+   null
+  ],
+  "W7171786422": [
+   "Impacts of Human-Computer Interaction (HCI) Technology in Virtual Reality (VR) Immersive Learning on K-12 Mathematics Education",
+   2026
+  ],
+  "W7172001344": [
+   "Educación continua y vinculación bidireccional con el sector público-productivo: hacia la construcción de un ecosistema integrado para el aprendizaje a lo largo de toda la vida",
+   2026
+  ],
+  "W7172177781": [
+   "Integrating sustainability aspects into computer science education",
+   2026
+  ],
+  "W7172228737": [
+   "An elementary form of agency at planetary-scale",
+   2026
+  ],
+  "W7172480467": [
+   "The Evolutionary Origin of Values: implications for AI alignment, sentience and existential risk",
+   2026
+  ],
+  "W7172515406": [
+   "Synergy and Complementarity: The Generative Basis of Chemical Organizations",
+   2026
+  ],
+  "W7197003544": [
+   "Approximation of abstract nonautonomous delay dynamic equation on Banach space and hybrid domains",
+   2026
+  ],
+  "W7198378891": [
+   "Systemaattinen kirjallisuuskatsaus enaktivistisen kognition hyödyntämisestä opetuskäyttöön liittyvässä laajennetussa todellisuudessa (XR)",
+   2025
+  ],
+  "W7201973394": [
+   "A systematic literature review of ecological conceptualizations in mathematics teacher education research and methodological implications",
+   2026
+  ],
+  "W7202395137": [
+   "Interactive GUIs and 3D Visualization in Computational Mathematics Education: A Systematic Literature Review",
+   2026
+  ],
+  "W7203727873": [
+   "Beyond the machine metaphor: Cognition-Based Biology, agency, and the limits of artificial intelligence",
+   2026
+  ],
+  "W7203831688": [
+   "A Picture Fuzzy Group Decision-Making Framework to Investigate Students’ Perception of Immersive Flipped Classrooms",
+   2026
+  ],
+  "W7203986351": [
+   "A comparative study of the effects of quantum-entangled collaboration versus conventional cooperative learning on EFL learners’ collective engagement and emotional synchrony",
+   2026
+  ],
+  "W7204483697": [
+   "Genealogies of organizational closure: from logical paradox to mind in life",
+   2026
+  ],
+  "W7204540801": [
+   "On Persistent Species and Organizations in Reaction–Diffusion–Advection Systems with Boundary Fluxes",
+   2026
+  ],
+  "W7204558326": [
+   "A Structural Theory of Admissible Transitions in Biological Reaction Networks",
+   2026
+  ],
+  "W7204888975": [
+   "Quantum-Inspired Uncertainty Modeling for Point Cloud-Based Large-Scale Place Recognition",
+   2026
+  ],
+  "W7205003638": [
+   "Adapting NDBIs for Autistic Children Who Use Echolalia: A Cascading Coaching Approach to Supporting Communication and Language Development",
+   2026
+  ],
+  "W7211975858": [
+   "Science Teachers' Perceptions on Integrating Sustainability Education into STEM-Based Deep Learning",
+   2026
+  ],
+  "W7212073978": [
+   "Ingressing Minds: Causal, Non-Physical Patterns In-Form Natural, Synthetic, and Hybrid Embodiments",
+   2026
+  ],
+  "W7212404537": [
+   "Educación basada en el entorno y actitudes hacia STEAM en escuelas rurales: un estudio cuasi-experimental",
+   2026
+  ],
+  "W7212411748": [
+   "The Existence of the Dual: Transcendental Necessity and the Tsirelson Bound as a Joint Argument for the Ontological Standing of the Dual Domain in _Transformative Semalgebraic Ontology_",
+   null
+  ],
+  "W7214088057": [
+   "Towards a Materialist Ontology of Consciousness: An Autopoietic Alternative to Wendt's Quantum Consciousness Theory",
+   2026
+  ],
+  "W7214127220": [
+   "Reply to comments arXiv:2512.07881 and arXiv:2601.06104 on quantum structure in human and AI-generated language",
+   2026
+  ],
+  "W7214636364": [
+   "Assessing tipping-point risk in carbon dioxide removal with a network-based framework",
+   2026
+  ],
+  "W7219304559": [
+   "STEAM-BASED LEARNING TO ENHANCE TECHNOLOGY AND INNOVATION SKILLS OF ELEMENTARY SCHOOL STUDENTS",
+   2024
+  ],
+  "W7219957625": [
+   "Graph Theory in Computational Biology: Modeling and Analysis",
+   2017
+  ],
+  "W7220965489": [
+   "Educación STEAM y desarrollo de competencias para el siglo XXI",
+   2026
+  ],
+  "W7221006175": [
+   "Education in Synthetic Biology",
+   2026
+  ],
+  "W7221160163": [
+   "Framework for proto-immunity in open chemical reaction networks",
+   2026
+  ],
+  "W7222427527": [
+   "1+1 ̸ = 2: Appearance and utterance to determine the virtual agent’s intellectual impression",
+   2026
+  ],
+  "W7223075087": [
+   "Time Emergence in Economics: Conceptual Transpositions from Quantum Systems",
+   2026
+  ],
+  "W7223202831": [
+   "Desarrollo de competencias metacognitivas en estudiantes de secundaria desde la mediación didáctica de la metodología STEAM",
+   2026
+  ],
+  "W7223541467": [
+   "Analysis of Science Literacy of Physics Education Students at UIN Walisongo Semarang Using the PISA Model Test Instrument",
+   2025
+  ],
+  "W7225911759": [
+   "The Biophysics of Developmental Bioelectricity: How Philosophical Ideas Can Most Effectively Interface with Empirical Work in Morphogenesis",
+   2026
+  ],
+  "W7234971081": [
+   "Immersive Shipwrecks: for future memory",
+   2026
+  ],
+  "W7236536020": [
+   "Immersive Oceans : leveraging virtual and augmented reality to advance ocean literacy",
+   2026
+  ],
+  "W7239473278": [
+   "Tracing Back the Roots of the Concept of Teleology",
+   2023
+  ],
+  "W7239590057": [
+   "Ontological Vagueness as Relational Mereological Interrogation: Grounded Supports and Quantum Mechanics over Sets",
+   2026
+  ],
+  "W7240036249": [
+   "Construction and Mechanism Analysis of an Immersive Technology Environment Experience Learning Model Based on Reinforcement Learning",
+   2026
+  ],
+  "W7240815460": [
+   "Parçalı sabit argümanlı adi ve kısmi diferansiyel denklemlerin analizi",
+   2022
+  ],
+  "W7241505169": [
+   "Immergence and the Nature of Novelty",
+   null
+  ],
+  "W7241638979": [
+   "Okul öncesi eğitimde öğrenme-öğretme süreçleri: Türkiye Yüzyılı Maarif Modeli’ne STEAM perspektifinden bir bakış",
+   2026
+  ],
+  "W7241641722": [
+   "Unbounded Solution for Ordinary Differential Equations with Algebraic Dichotomy",
+   2026
+  ],
+  "W7241705683": [
+   "Parçalı sürekli argümentli kısmi türevli denklemler",
+   2017
+  ],
+  "W7242078279": [
+   "Claim-first structural screening of terrestrial restoration pathways under data scarcity",
+   2026
+  ],
+  "W7247752864": [
+   "Closure Is Interpretation: Autopoiesis, Epigenetic Memory and the Structural Coupling of Organism and Environment",
+   2026
+  ],
+  "W7250537348": [
+   "Superposition and Complementarity: New Avenues for Understanding Cognition",
+   2026
+  ],
+  "W777486201": [
+   "Generalized Quantum Theory, Contextual Emergence and Non-Hierarchic Alternatives",
+   2016
+  ]
+ }
+}
