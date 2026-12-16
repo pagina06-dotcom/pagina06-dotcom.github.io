@@ -11,6 +11,7 @@ import unittest
 from unittest import mock
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts"))
+os.environ["GEMINI_API_KEY"] = ""  # las pruebas nunca llaman a Gemini, aunque haya una clave en .env
 import actualizar as act  # noqa: E402
 
 

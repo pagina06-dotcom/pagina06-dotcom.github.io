@@ -41,6 +41,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 import informe_semanal as semanal
+import textos_ia
 
 ORCID = "0000-0003-3014-8340"
 OPENALEX_AUTHOR = "A5026723884"
@@ -49,12 +50,28 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENIDO = os.path.join(RAIZ, "contenido")
 DATOS = os.path.join(RAIZ, "datos")
 
+
+def cargar_env():
+    """Claves para probar en el computador: lee .env (que no se sube). En GitHub vienen de los secretos."""
+    try:
+        with open(os.path.join(RAIZ, ".env"), encoding="utf-8-sig") as f:
+            for linea in f:
+                k, igual, v = linea.strip().partition("=")
+                if igual and not k.startswith("#") and v.strip():
+                    os.environ.setdefault(k.strip(), v.strip().strip("\"'"))
+    except FileNotFoundError:
+        pass
+
+
+cargar_env()
 # Correo de contacto opcional para el "polite pool" de OpenAlex y Crossref (variable de entorno).
 CONTACTO = os.environ.get("CONTACTO_API", "").strip()
 UA = "tveloz-sitio/1.0 (sitio académico; GitHub Actions)" + (f" mailto:{CONTACTO}" if CONTACTO else "")
 # Clave de OpenAlex (secreto de GitHub). Sin clave, OpenAlex da un presupuesto diario pequeño
 # compartido por todos los que salen por la misma IP, y en GitHub Actions las IP son compartidas.
 OPENALEX_KEY = os.environ.get("OPENALEX_API_KEY", "").strip()
+# Clave de Gemini (secreto de GitHub) para los textos redactados con IA. Sin clave se mantienen los publicados.
+GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 HOY = dt.date.today().isoformat()
 
 # Memoria de las búsquedas lentas (datos/busquedas.json): zbMATH tarda unos 7 s por DOI y arXiv pide
@@ -69,10 +86,11 @@ MEMORIA_USO = {}  # fuente -> {"consultadas", "de_memoria"}
 
 
 NOMBRES = {"orcid": "ORCID", "openalex": "OpenAlex", "crossref": "Crossref", "datacite": "DataCite",
-           "s2": "Semantic Scholar", "dblp": "DBLP", "zbmath": "zbMATH Open", "arxiv": "arXiv"}
+           "s2": "Semantic Scholar", "dblp": "DBLP", "zbmath": "zbMATH Open", "arxiv": "arXiv", "gemini": "Gemini"}
 SERVIDORES = {"pub.orcid.org": "ORCID", "api.openalex.org": "OpenAlex", "api.crossref.org": "Crossref",
               "api.datacite.org": "DataCite", "api.semanticscholar.org": "Semantic Scholar",
-              "api.zbmath.org": "zbMATH Open", "export.arxiv.org": "arXiv"}
+              "api.zbmath.org": "zbMATH Open", "export.arxiv.org": "arXiv",
+              "generativelanguage.googleapis.com": "Gemini"}
 SELLOS = ("crossref", "datacite", "s2", "zbmath", "arxiv", "dblp")
 
 
@@ -1033,6 +1051,43 @@ def retener_publicacion(motivos):
 
 
 # ---------------------------------------------------------------- paquete para la página
+def escribir_textos(perfil, obras, estado):
+    """Textos con IA (textos_ia.py): reescribe los que cambiaron de datos y devuelve cuáles, para el informe semanal.
+    Si algo falla se mantienen los publicados: nunca detiene la actualización."""
+    log("Textos con IA…")
+    t0, ruta, cambian = time.time(), os.path.join(DATOS, "textos.json"), []
+    config = leer_json(os.path.join(CONTENIDO, "ia.json"), {})
+    previos = leer_json(ruta)
+    if not GEMINI_KEY:
+        resumen = "sin clave de Gemini: se mantienen los publicados"
+    else:
+        try:
+            nuevos, cambian, resumen = textos_ia.actualizar(
+                HOY, perfil, obras, leer_json(os.path.join(CONTENIDO, "perfiles.json")),
+                leer_json(os.path.join(CONTENIDO, "perfil.json")), config, previos, GEMINI_KEY, log)
+            if nuevos["textos"] != (previos or {}).get("textos"):
+                escribir_json(ruta, nuevos)
+            estado["gemini"] = {"estado": "ok", "fecha": HOY, "resultado": len(nuevos["textos"])}
+        except Exception as e:  # noqa: BLE001
+            resumen = f"se mantienen los publicados ({type(e).__name__}: {e})"
+            estado["gemini"] = {"estado": "error", "fecha": HOY, "resultado": "sin respuesta"}
+        if textos_ia.consultas[0]:
+            CONSULTAS["generativelanguage.googleapis.com"] = textos_ia.consultas
+    etapa("Textos con IA", t0, resumen)
+    log(f"  {resumen}")
+    return cambian
+
+
+def solo_textos():
+    """--solo-textos: reescribe los textos con los datos ya publicados, sin consultar las demás fuentes."""
+    ruta = os.path.join(DATOS, "fuentes.json")
+    fuentes = leer_json(ruta)
+    escribir_textos(leer_json(os.path.join(DATOS, "perfil.json")),
+                    leer_json(os.path.join(DATOS, "publicaciones.json"))["obras"], fuentes["estado"])
+    escribir_json(ruta, fuentes)
+    armar_paquete()
+
+
 def armar_paquete():
     contenido = {}
     for f in sorted(os.listdir(CONTENIDO)):
@@ -1044,6 +1099,9 @@ def armar_paquete():
     informe = leer_json(os.path.join(DATOS, "informe.json"))
     if informe:
         datos["informe"] = informe
+    textos = leer_json(os.path.join(DATOS, "textos.json"))
+    if textos:  # la página solo necesita el texto y su fecha; el respaldo de cada frase queda en datos/textos.json
+        datos["textos"] = {k: {"t": v["t"], "fecha": v["fecha"], "a_mano": bool(v.get("a_mano"))} for k, v in textos["textos"].items()}
     paquete = {"contenido": contenido, "datos": datos}
     with open(os.path.join(DATOS, "sitio.js"), "w", encoding="utf-8") as f:
         f.write("// Generado por scripts/actualizar.py. No editar a mano.\n")
@@ -1065,6 +1123,7 @@ def main():
     ap.add_argument("--rapido", action="store_true", help="omite la búsqueda de arXiv por título")
     ap.add_argument("--sin-red", action="store_true", help="solo vuelve a armar datos/sitio.js")
     ap.add_argument("--solo-s2", action="store_true", help="solo reintenta Semantic Scholar sobre los datos publicados")
+    ap.add_argument("--solo-textos", action="store_true", help="solo reescribe los textos con IA que lo necesiten")
     ap.add_argument("--aceptar-cambios", action="store_true", help="publica aunque haya cambios bruscos")
     ap.add_argument("--aviso", metavar="RUTA", help="archivo donde dejar el detalle si la actualización se retiene")
     ap.add_argument("--informe", metavar="RUTA", help="archivo donde dejar el informe semanal de cambios (Markdown)")
@@ -1075,6 +1134,9 @@ def main():
         return
     if a.solo_s2:
         solo_s2()
+        return
+    if a.solo_textos:
+        solo_textos()
         return
 
     t_inicio = time.time()
@@ -1170,6 +1232,9 @@ def main():
                 "Si el cambio es real, repetir con --aceptar-cambios.")
             sys.exit(SALIDA_RETENIDO)
 
+    textos_nuevos = escribir_textos(perfil, obras, estado)
+    if semana:
+        semana["textos"] = textos_nuevos
     escribir_json(os.path.join(DATOS, "publicaciones.json"), {"generado": HOY, "obras": obras})
     escribir_json(os.path.join(DATOS, "perfil.json"), perfil)
     escribir_json(os.path.join(DATOS, "fuentes.json"), {"generado": HOY, "estado": estado})

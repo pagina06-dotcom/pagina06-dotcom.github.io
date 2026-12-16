@@ -27,7 +27,7 @@ const T = {
   menu: ['☰ Menu', '☰ Menú'], close: ['✕ Close', '✕ Cerrar'], dark: ['■ Dark', '■ Oscuro'], light: ['□ Light', '□ Claro'],
   langRem: ['Language · remembered on this device', 'Idioma · se recuerda en este dispositivo'], theme: ['Theme', 'Tema'],
   tLight: ['Light', 'Claro'], tDark: ['Dark', 'Oscuro'], tSys: ['System', 'Sistema'],
-  form: ['Form', 'Formulario'], manual: ['Entered by hand', 'Cargado a mano'], weekly: ['every week', 'cada semana'], mainP: ['Main profile', 'Perfil principal'],
+  form: ['Form', 'Formulario'], manual: ['Entered by hand', 'Cargado a mano'], aiTx: ['AI-generated text from ORCID and OpenAlex data', 'Texto generado con IA a partir de datos de ORCID y OpenAlex'], aiTxD: ['AI-generated text from ORCID and OpenAlex data and positions entered by hand', 'Texto generado con IA a partir de datos de ORCID y OpenAlex y de cargos cargados a mano'], aiK: ['AI', 'IA'], weekly: ['every week', 'cada semana'], mainP: ['Main profile', 'Perfil principal'],
   researcher: ['Researcher', 'Investigador'], viewP: ['View profile →', 'Ver perfil →'], reserved: ['Reserved space', 'Espacio reservado'],
   'st.works': ['publications', 'publicaciones'], 'st.cites': ['citations', 'citas'], 'st.h': ['h-index', 'índice h'], 'st.i10': ['i10-index', 'índice i10'],
   about: ['About', 'Acerca de'], latest: ['Latest publications', 'Últimas publicaciones'], seeAll: ['See all {n} publications →', 'Ver las {n} publicaciones →'],
@@ -157,7 +157,7 @@ const T = {
   chWeek: ['Update of {d}', 'Actualización del {d}'], chSince: ['Compared with {d}', 'Comparado con el {d}'], chZero: ['No changes: the sources returned the same data.', 'Sin cambios: las fuentes entregaron lo mismo.'],
   chPrev: ['Previous weeks', 'Semanas anteriores'], chRebuilt: ['Rebuilt afterwards from the published data', 'Reconstruido después a partir de los datos publicados'],
   chNew: ['New publications', 'Publicaciones nuevas'], chGone: ['Publications no longer listed', 'Publicaciones que ya no están'], chMod: ['Publications with corrected data', 'Publicaciones con datos corregidos'],
-  chCit: ['Publications whose citations changed', 'Publicaciones que cambiaron sus citas'], chPath: ['Journey', 'Trayectoria'],
+  chCit: ['Publications whose citations changed', 'Publicaciones que cambiaron sus citas'], chPath: ['Journey', 'Trayectoria'], chTxt: ['AI-written texts', 'Textos redactados con IA'],
   chCitN: ['New citation', 'Nueva cita'], chCitL: ['No longer counted', 'Ya no cuenta'], chNoCit: ['There is no record of who cited each work for this comparison, so citations have no detail.', 'No se guardó quién citaba cada obra para esta comparación, así que las citas van sin detalle.'],
   chMore: ['… and {n} more', '… y {n} más'],
   /* actualización retenida por un cambio brusco (decisión 0009) */
@@ -199,6 +199,13 @@ const prov = (auto, label, date, extra) => `<span class="prov"><b>${auto ? '■'
 const LOCAL = location.protocol === 'file:' || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
 const SOLO_AUTO = LOCAL && store.get('soloAuto') === '1';
 const M = html => SOLO_AUTO ? '' : html;  // bloque cargado a mano: desaparece en «Solo automático»
+/* ---------- textos redactados con IA (ADR 0008) ----------
+   Si hay uno generado se muestra, con su etiqueta; si no existe, o está en «fijados» de contenido/ia.json, va el cargado a mano. */
+const TX = id => ((C.ia || {}).fijados || []).includes(id) ? null : (DD.textos || {})[id] || null;
+const txt = (id, man) => L(TX(id) ? TX(id).t : man);
+const MT = (id, html) => TX(id) ? html : M(html);
+const aiLbl = id => t(TX(id).a_mano ? 'aiTxD' : 'aiTx');
+const provT = (id, f) => TX(id) ? prov(true, aiLbl(id), TX(id).fecha) : prov(false, t('manual'), f);
 const PAG_MANUAL = ['talks', 'projects', 'writing', 'work'];  // páginas hechas solo de contenido a mano
 
 /* ---------- datos ---------- */
@@ -320,34 +327,35 @@ function home(line) {
   const latest = VIS.slice(0, 4);
   const others = PK.filter(k => k !== 'research');
   const upnext = [...MAN.ev].sort((a, b) => (anio(b.y) || 0) - (anio(a.y) || 0)).slice(0, 3);
-  return `${M(`<div class="wrap">
+  return `${MT('rol', `<div class="wrap">
   <section class="hero">
     <div class="hero-txt">
       <div class="eyebrow" style="color:var(--p-research)">${av('research', 22)}${t('mainP')} · ${t('researcher')}</div>
       <h1>${esc(P.titulo)}</h1>
-      ${ed('p', 'role', esc(L(P.rol)))}
-      <div class="affs">${P.afiliaciones.map(a => `<div><b>${esc(a.o)}</b><span>${esc(L(a.r))}</span></div>`).join('')}</div>
-      <div class="hero-acts"><a class="btn solid" href="mailto:${esc(P.email)}">${t('contact')}</a>
+      ${ed('p', 'role', esc(txt('rol', P.rol)))}
+      ${TX('rol') ? provT('rol') : ''}
+      ${M(`<div class="affs">${P.afiliaciones.map(a => `<div><b>${esc(a.o)}</b><span>${esc(L(a.r))}</span></div>`).join('')}</div>`)}
+      ${M(`<div class="hero-acts"><a class="btn solid" href="mailto:${esc(P.email)}">${t('contact')}</a>
         <span class="ids"><a href="https://orcid.org/0000-0003-3014-8340" target="_blank" rel="noopener">ORCID ↗</a><a href="https://scholar.google.com/citations?user=q7HbZQ4AAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a><a href="https://www.scopus.com/authid/detail.uri?authorId=36873504800" target="_blank" rel="noopener">Scopus ↗</a></span></div>
-      ${prov(false, t('manual'), P.actualizado)}
+      ${prov(false, t('manual'), P.actualizado)}`)}
     </div>
-    <div class="carousel" aria-roledescription="carousel" aria-label="Fotos">
+    ${M(`<div class="carousel" aria-roledescription="carousel" aria-label="Fotos">
       <div class="imgw"><img id="carImg" src="${esc(photos[ci].src)}" alt="${esc(L(photos[ci].d))}" width="380" height="460">${ADMIN ? `<button class="photobadge" type="button" data-static>${t('photos', { n: photos.length })}</button>` : ''}</div>
       <div class="car-foot"><div class="car-cap" aria-live="polite"><b id="carD">${esc(L(photos[ci].d))}</b><span id="carL">${esc(L(photos[ci].lugar))}</span></div>
         <div class="car-ctl"><button class="sq" type="button" data-car="-1" aria-label="‹">‹</button><span class="mono" id="carN">${ci + 1}/${photos.length}</span><button class="sq" type="button" data-car="1" aria-label="›">›</button></div></div>
       ${prov(false, t('manual'), P.actualizado, t('stopsRM').toLowerCase())}
-    </div>
+    </div>`)}
   </section>
-  <div class="pcards">${others.map(k => profileCard(k)).join('')}</div>
+  <div class="pcards">${others.filter(k => !SOLO_AUTO || TX('area.' + k)).map(k => profileCard(k)).join('')}</div>
   </div>`)}
   <section class="stats"><div class="wrap stats-in">
     ${[['works', st.works], ['cites', st.cites], ['h', st.h], ['i10', st.i10]].map(([k, v]) => `<div class="stat"><b>${v ?? '—'}</b><span>${t('st.' + k)}</span></div>`).join('')}
     ${prov(true, 'OpenAlex', DD.perfil.generado, t('weekly'))}
   </div></section>
   <div class="wrap">
-  <div class="grid-about sec${SOLO_AUTO ? ' solo' : ''}">
-    ${M(`<section class="about"><div class="sec-h"><h2 class="h2">${t('about')}</h2>${prov(false, t('manual'), P.actualizado)}</div>
-      ${ADMIN ? aboutEditor() : `<p>${esc(L(P.bio))}</p>`}</section>`)}
+  <div class="grid-about sec${SOLO_AUTO && !TX('bio') ? ' solo' : ''}">
+    ${MT('bio', `<section class="about"><div class="sec-h"><h2 class="h2">${t('about')}</h2>${provT('bio', P.actualizado)}</div>
+      ${ADMIN ? aboutEditor() : `<p>${esc(txt('bio', P.bio))}</p>`}</section>`)}
     <section class="latest"><div class="sec-h"><h2 class="h2">${t('latest')}</h2>${prov(true, 'OpenAlex')}</div>
       ${latest.map(w => `<a href="${w.doi ? 'https://doi.org/' + esc(w.doi) : '#publications'}" ${w.doi ? 'target="_blank" rel="noopener"' : ''}><div class="t">${esc(w.t)}</div><div class="m">${w.y || ''}${w.v ? ' · ' + esc(venue(w)) : ''}</div></a>`).join('')}
       <a class="more" href="#publications">${t('seeAll', { n: VIS.length })}</a></section>
@@ -360,11 +368,11 @@ function home(line) {
   </div>`;
 }
 function aboutEditor() {
-  const txt = L(C.perfil.bio);
+  const bio = txt('bio', C.perfil.bio);
   return `<div class="editor"><div class="bar2"><b>${t('about')}</b><span class="lseg"><span class="${lang === 'es' ? 'on' : ''}">ES</span><span class="${lang === 'en' ? 'on' : ''}">EN</span></span>
-    <span class="prov">□ ${t('form')} · ${t('editedNow')} · ${txt.length} / 900 ${t('chars')}</span>
+    <span class="prov">${TX('bio') ? `■ ${aiLbl('bio')}` : `□ ${t('form')} · ${t('editedNow')}`} · ${bio.length} / 900 ${t('chars')}</span>
     <span class="acts"><button class="btn lite sm" type="button" data-static>${t('cancel')}</button><button class="btn solid sm" type="button" data-static>${t('save')}</button></span></div>
-    <textarea aria-label="${t('about')}">${esc(txt)}</textarea></div>`;
+    <textarea aria-label="${t('about')}">${esc(bio)}</textarea></div>`;
 }
 function profileCard(k, small) {
   const p = PROF[k], free = k === 'free' && !(p.subs || []).length;
@@ -383,7 +391,7 @@ function linePanel(id) {
   const rel = ITEMS.filter(it => it.typ !== 'wr' && inSub(it, 'research.' + id));
   const kindLabel = it => it.typ === 'pr' ? `${esc(L(it.k))} · ${t(it.st === 'on' ? 'on' : 'done')}` : esc(L(it.kind));
   return `<div class="lpanel">
-    <div><h3 class="h3" style="font-size:24px">${esc(L(l.t))}</h3><p class="muted" style="font-size:14.5px;margin-top:4px">${esc(L(l.d))}</p>
+    <div><h3 class="h3" style="font-size:24px">${esc(L(l.t))}</h3><p class="muted" style="font-size:14.5px;margin-top:4px">${esc(txt('linea.' + id, l.d))}</p>${provT('linea.' + id, C.perfiles.actualizado)}
       <div class="sub-eb">${t('mostCited')}</div>
       ${top.map(w => `<div class="mini"><div><div class="t">${esc(w.t)}</div><div class="m">${w.y || ''} · ✓ ${vcount(w)} ${t('sources')}</div></div><div class="c">${w.c ?? '—'}</div></div>`).join('')}
       <a class="more" style="font-size:13.5px" href="#publications/line-${id}">${t('seeLine', { n: ws.length })}</a></div>
@@ -423,8 +431,8 @@ function profilePage(k, sub) {
   const subs = p.subs || [];
   const crumb = `<nav class="crumb"><a href="#home">${t('home')}</a> / ${t('profiles')} / <span>${esc(L(p.t))}</span></nav>`;
   const head = `<div class="phead">${av(k, innerWidth < 760 ? 72 : 120)}<div style="min-width:0"><div class="eyebrow" style="color:${k === 'free' ? 'var(--muted)' : pc(k)}"><span style="color:var(--muted)">${t('profile')}</span> · ${esc(L(p.r))}</div>
-    <h1>${esc(L(p.t))}</h1>${ed('p', 'lead', esc(k === 'free' && !subs.length ? t('freeSub') : L(p.sub)))}<div style="margin-top:8px">${prov(false, t('manual'), C.perfiles.actualizado)}</div></div></div>`;
-  const others = `<section class="sec"><div class="sec-h"><h2 class="h2">${t('others')}</h2></div><div class="pcards">${PK.filter(x => x !== k).map(x => profileCard(x, true)).join('')}</div></section>`;
+    <h1>${esc(L(p.t))}</h1>${ed('p', 'lead', esc(k === 'free' && !subs.length ? t('freeSub') : txt('area.' + k, p.sub)))}<div style="margin-top:8px">${provT('area.' + k, C.perfiles.actualizado)}</div></div></div>`;
+  const others = `<section class="sec"><div class="sec-h"><h2 class="h2">${t('others')}</h2></div><div class="pcards">${PK.filter(x => x !== k && (!SOLO_AUTO || x !== 'free')).map(x => profileCard(x, true)).join('')}</div></section>`;
   if (k === 'free' && !subs.length) {
     if (ADMIN) return `<div class="wrap page">${freeConfig()}</div>`;
     return `<div class="wrap page">${crumb}${head}<div class="slots">${[1, 2, 3].map(i => `<div><small>0${i}</small><b>${t('subTBD')}</b></div>`).join('')}</div><p class="note">${t('freeNote')}</p>${others}</div>`;
@@ -439,9 +447,9 @@ function profilePage(k, sub) {
     if (k === 'cooperation') {
       const af = DD.perfil.afiliaciones, ctry = new Set(af.map(a => a.pais).filter(Boolean));
       MAN.lu.forEach(x => { if (tiene(x.c)) ctry.add(String(x.c).split(', ').pop()); });
-      band = `<div class="band"><div><b>${ctry.size}</b><span>${t('countries')}</span></div><div><b>${af.length}</b><span>${t('insts')}</span></div>${prov(true, 'OpenAlex + ' + t('manual'))}</div>`;
+      band = `<div class="band"><div><b>${ctry.size}</b><span>${t('countries')}</span></div><div><b>${af.length}</b><span>${t('insts')}</span></div>${prov(true, 'OpenAlex' + M(' + ' + t('manual')))}</div>`;
     }
-    body = `${grid}${band}<div class="cards" style="margin-top:${band ? 0 : 28}px">${items.map(itemCard).join('')}</div>`;
+    body = `${M(grid)}${band}<div class="cards" style="margin-top:${band ? 0 : 28}px">${items.map(itemCard).join('')}</div>`;
   } else {
     const s = subs.find(x => x.id === sub); if (!s) return profilePage(k);
     const its = ITEMS.filter(it => inSub(it, k + '.' + sub));
@@ -453,7 +461,7 @@ function profilePage(k, sub) {
         + (ADMIN ? `<div class="addpanel"><b>${t('addContent')}</b> <span class="muted">${t('addTo', { s: esc(L(s.t)) })}</span><div class="opts">${['oProj', 'oTalk', 'oWr', 'oWork'].map(x => `<button type="button" data-static>+ ${t(x)}</button>`).join('')}</div><button class="btn lite sm" type="button" data-static style="margin-top:10px">${t('pickExisting')}</button></div>` : '');
     }
   }
-  return `<div class="wrap page">${crumb}${head}${tabs}${body}${ADMIN ? `<p class="note">${t('oneSub')}</p>` : ''}${others}</div>`;
+  return `<div class="wrap page">${crumb}${head}${M(tabs)}${body}${ADMIN ? `<p class="note">${t('oneSub')}</p>` : ''}${others}</div>`;
 }
 function freeConfig() {
   const ic = ['squares', 'rings', 'diamond', 'research', 'cooperation', 'inter'];
@@ -805,7 +813,7 @@ function pContent() {
   <section style="margin-top:28px"><div class="sec-h" style="margin-bottom:12px"><h2 class="h2" style="font-size:22px">${t('carPh')} <small class="mono muted" style="font-size:13px">${P.fotos.length}</small></h2><button class="btn sm" type="button" data-static>${t('add')}</button></div>
     <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px">${P.fotos.map((f, i) => `<figure style="margin:0;background:var(--surface);border:1px solid var(--line)"><img src="${esc(f.src)}" alt="" style="height:140px;width:100%;object-fit:cover"><figcaption style="padding:8px;font-size:12.5px"><span class="mono muted">⋮⋮ 0${i + 1}</span><br>${esc(L(f.d))}</figcaption></figure>`).join('')}</div></section>
   <section style="margin-top:32px"><div class="sec-h" style="margin-bottom:8px"><h2 class="h2" style="font-size:22px">${t('siteTxt')}</h2></div>
-    ${[['role', P.rol], ['bio', P.bio]].map(([k, v]) => `<div style="display:grid;grid-template-columns:120px 1fr auto;gap:12px;border-bottom:1px solid var(--line);padding:12px 0;align-items:start"><b>${t(k)}</b><span class="muted" style="font-size:14px">${esc(L(v).slice(0, 160))}${L(v).length > 160 ? '…' : ''}</span><span class="prov">${t('both')} ✓</span></div>`).join('')}</section>
+    ${[['role', 'rol', P.rol], ['bio', 'bio', P.bio]].map(([k, id, v]) => `<div style="display:grid;grid-template-columns:120px 1fr auto;gap:12px;border-bottom:1px solid var(--line);padding:12px 0;align-items:start"><b>${t(k)}</b><span class="muted" style="font-size:14px">${esc(txt(id, v).slice(0, 160))}${txt(id, v).length > 160 ? '…' : ''}</span><span class="prov">${TX(id) ? '■ ' + t('aiK') : '□ ' + t('both') + ' ✓'}</span></div>`).join('')}</section>
   ${list(t('projectsT'), C.proyectos.proyectos, x => `<b>${esc(x.t)}</b> <span class="muted">· ${esc(x.o)}</span>`)}
   ${list(t('talksT'), C.eventos.eventos, x => `<b>${esc(x.title)}</b> <span class="muted">· ${esc(x.when)}</span>`)}
   ${list(t('writingT'), C.escritos.escritos, x => `<b>${esc(x.t)}</b> <span class="muted">· ${esc(x.y)}</span>`)}
@@ -829,6 +837,7 @@ function cambiosSemana(x) {
       + o.nuevas.map(c => `<div class="m">+ ${t('chCitN')}: ${esc(c.t || '—')}${anio(c)}</div>`).join('') + mas(o.n_nuevas, o.nuevas)
       + o.perdidas.map(c => `<div class="m">− ${t('chCitL')}: ${esc(c.t || '—')}${anio(c)}. ${esc(L(c.porque))}</div>`).join('') + mas(o.n_perdidas, o.perdidas)))
     + sinC + sec('chPath', 0, x.trayectoria.map(p => esc(L(p))))
+    + sec('chTxt', 1, (x.textos || []).map(o => `<b>${esc(L(o.n))}</b>${por(o.porque)}<div class="m">«${esc(L(o.t))}»</div>`))
     + sec('bSeals', 0, Object.entries(x.sellos).map(([k, [a, b]]) => `${esc(VS[k] || k)}: ${de(a, b)}`));
   return `<p class="muted" style="font-size:14px">${t('chSince', { d: fd(x.desde) })}${x.reconstruido ? ` · ${t('chRebuilt')}` : ''}</p>${html || `<p>${t('chZero')}</p>`}`;
 }
@@ -910,7 +919,7 @@ function route() {
     devBar();
     return;
   }
-  if (SOLO_AUTO && (PAG_MANUAL.includes(a) || a.startsWith('area-'))) { location.replace('#home'); return; }
+  if (SOLO_AUTO && (PAG_MANUAL.includes(a) || (a.startsWith('area-') && !TX(a.split('/')[0].replace('-', '.'))))) { location.replace('#home'); return; }
   if (a === 'home') html = home(b && b.startsWith('line-') ? b.slice(5) : null);
   else if (a.startsWith('area-')) { const k = a.slice(5); if (k === 'research') { location.replace('#home' + (b ? '/line-' + b : '')); return; } page = ''; html = profilePage(k, b); }
   else if (a === 'publications') html = pubsPage(b && b.startsWith('line-') ? b.slice(5) : (b === undefined ? undefined : ''));

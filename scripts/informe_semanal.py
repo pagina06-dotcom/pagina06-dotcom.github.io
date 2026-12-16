@@ -336,7 +336,7 @@ def construir(fecha, previas, obras, perfil_prev, perfil, corr, lineas, autor_id
 
 
 def hay_cambios(x):
-    return any(x[k] for k in ("cifras", "nuevas", "eliminadas", "modificadas", "citas", "trayectoria", "sellos"))
+    return any(x.get(k) for k in ("cifras", "nuevas", "eliminadas", "modificadas", "citas", "trayectoria", "sellos", "textos"))
 
 
 def agregar(historial, x):
@@ -389,6 +389,8 @@ def a_markdown(x, encabezado=True):
             filas.append(f"  - … y {o['n_perdidas'] - len(o['perdidas'])} citas perdidas más")
     seccion(f"Publicaciones que cambiaron sus citas ({len(x['citas'])})", filas)
     seccion("Trayectoria", [f"- {limpio(p[1])}" for p in x["trayectoria"]])
+    seccion("Textos redactados con IA", [f"- {o['n'][1]}. {o['porque'][1]} Ahora dice: «{limpio(o['t'][1])}»"
+                                         for o in x.get("textos") or []])
     seccion("Sellos de verificación", [f"- {SELLO[k]}: {a} → {b}" for k, (a, b) in x["sellos"].items()])
     s = "\n".join(ls).strip() + "\n"
     if len(s) > 55000:  # GitHub acepta hasta 65 536 caracteres

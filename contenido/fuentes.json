@@ -106,6 +106,19 @@
       "id": "dblp"
     },
     {
+      "n": "Gemini",
+      "st": "ok",
+      "what": [
+        "Writes the biography and the texts of the areas and research lines, in English and Spanish.",
+        "Redacta la biografía y los textos de las áreas y líneas de investigación, en español e inglés."
+      ],
+      "how": [
+        "Google's AI. It only receives data from ORCID and OpenAlex and, for the biography, the positions entered by hand; each sentence is checked against that data before publishing, and a text is rewritten only when its data change.",
+        "IA de Google. Solo recibe datos de ORCID y OpenAlex y, para la biografía, los cargos cargados a mano; cada frase se comprueba con esos datos antes de publicarse, y un texto se reescribe solo cuando cambian sus datos."
+      ],
+      "id": "gemini"
+    },
+    {
       "n": "Medium · YouTube",
       "st": "plan",
       "what": [
@@ -141,8 +154,8 @@
       ],
       "st": "plan",
       "what": [
-        "Anything not available in any source (photos, bio, area texts).",
-        "Lo que no está en ninguna fuente (fotos, biografía, textos de áreas)."
+        "Anything not available in any source, such as photos or positions.",
+        "Lo que no está en ninguna fuente, como las fotos o los cargos."
       ],
       "how": [
         "A simple Google Form. Used only as an exception.",
