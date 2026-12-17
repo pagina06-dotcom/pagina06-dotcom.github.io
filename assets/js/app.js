@@ -646,6 +646,7 @@ function initMap() {
   map.fitBounds(ps.map(p => p.ll), { padding: [40, 40] });
   markers = ps.map(p => ({ p, m: window.L.marker(p.ll, { keyboard: false }) }));
   setYear(year);
+  fijarAltura();
   if (!reduced && !playing) play();
 }
 function setYear(y) {
@@ -667,15 +668,30 @@ function setYear(y) {
   });
   yearPanel();
 }
-function yearPanel() {
+function yearHtml(year) {
   const ps = places(), ws = VIS.filter(w => w.y === year);
   const act = ps.filter(p => p.a <= year && year <= p.b);
   const top = [...ws].sort((a, b) => (b.c || 0) - (a.c || 0))[0];
   const grp = (k, title) => { const xs = act.filter(p => p.k === k); return xs.length ? `<div class="sub-eb">${title}</div>${xs.map(p => `<div class="yi"><i style="background:var(${KCOL[p.k]})"></i><div><div class="t">${esc(p.n)}${p.a === year ? `<span class="new">${t('new')}</span>` : ''}</div><div class="m">${[esc(p.c), p.b === year && year < NOW ? t('lastYear') : ''].filter(Boolean).join(' · ')}</div></div></div>`).join('')}` : ''; };
-  $('#ypanel').innerHTML = `<div class="yh"><b>${year}</b><div class="n"><b>${ws.length}</b>${t('pubsYear')}</div></div>
+  return `<div class="yh"><b>${year}</b><div class="n"><b>${ws.length}</b>${t('pubsYear')}</div></div>
     ${grp('aff', t('affs')) || `<p class="muted" style="font-size:14px;margin-top:14px">${t('noAff')}</p>`}${grp('ev', t('evs'))}${grp('aw', t('aws'))}${grp('edu', t('edus'))}
     ${top ? `<div class="sub-eb" style="border-top:1px solid var(--line);padding-top:14px">${t('topYear')}</div><div class="yi"><i style="background:var(--p-research)"></i><div><div class="t">${esc(top.t)}</div><div class="m">${esc(venue(top) || '')} · ${top.c ?? '—'} ${t('cites')} · ■ OpenAlex</div></div></div>` : ''}`;
 }
+function yearPanel() { $('#ypanel').innerHTML = yearHtml(year); }
+/* El panel reserva la altura del año con más contenido: así la página no sube y baja mientras se reproduce el mapa. */
+function fijarAltura() {
+  const el = $('#ypanel'); if (!el) return;
+  const [y0, y1] = yRange(), copia = el.cloneNode(false);
+  copia.removeAttribute('id'); copia.removeAttribute('aria-live');
+  copia.style.cssText = `position:absolute;visibility:hidden;left:0;top:0;width:${el.offsetWidth}px`;
+  document.body.append(copia);
+  let alto = 0;
+  for (let y = y0; y <= y1; y++) { copia.innerHTML = yearHtml(y); alto = Math.max(alto, Math.ceil(copia.getBoundingClientRect().height)); }
+  copia.remove();
+  el.style.minHeight = alto + 'px';
+}
+addEventListener('resize', fijarAltura);
+if (document.fonts) document.fonts.addEventListener('loadingdone', fijarAltura);  // la tipografía cambia las alturas
 function play() {
   playing = !playing; clearInterval(playTimer);
   const b = $('[data-play]'); if (b) b.textContent = playing ? t('pause') : t('play');
