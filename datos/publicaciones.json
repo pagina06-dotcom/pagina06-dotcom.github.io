@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15",
+ "generado": "2026-12-17",
  "obras": [
   {
    "id": "10.3390/e28070754",
@@ -689,7 +689,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "revista",
     "id": null,
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-17",
     "comprobar": "https://api.crossref.org/journals?rows=20&query=Constructivist%20Foundations",
     "cr": null
    }
@@ -718,7 +718,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "revista",
     "id": null,
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-17",
     "comprobar": "https://api.crossref.org/journals?rows=20&query=Constructivist%20Foundations",
     "cr": null
    }
@@ -747,7 +747,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "revista",
     "id": "ISSN 1782-348X",
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-17",
     "comprobar": "https://api.crossref.org/journals/1782-348X",
     "cr": null
    }
@@ -776,7 +776,7 @@
     "estado": "fuente_con_doi",
     "tipo": "revista",
     "id": null,
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-17",
     "comprobar": "https://api.crossref.org/journals?rows=20&query=REVISTA%20DE%20MODELAMIENTO%20MATEM%C3%81TICO%20DE%20SISTEMAS%20BIOL%C3%93GICOS",
     "cr": {
      "t": "Revista de modelamiento matemático de sistemas biológicos",
@@ -1735,14 +1735,14 @@
      "cites": 20
     },
     "arxiv": {
-     "id": "1911.08006"
+     "id": "1911.08006v1"
     }
    },
    "sin_doi": {
     "estado": "crossref_tiene",
     "doi": "10.1007/s10699-019-09639-y",
     "en": "Foundations of Science",
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-17",
     "comprobar": "https://doi.org/10.1007/s10699-019-09639-y",
     "cr": {
      "t": "The Complexity–Stability Debate, Chemical Organization Theory, and the Identification of Non-classical Structures in Ecology",
@@ -2582,7 +2582,7 @@
    },
    "sin_doi": {
     "estado": "sin_resultado",
-    "fecha": "2026-12-15"
+    "fecha": "2026-12-17"
    }
   },
   {
@@ -2611,7 +2611,7 @@
    },
    "sin_doi": {
     "estado": "sin_resultado",
-    "fecha": "2026-12-15"
+    "fecha": "2026-12-17"
    }
   },
   {
@@ -3142,7 +3142,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "libro",
     "id": "ISBN 978-956-9409-01-1",
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-17",
     "comprobar": "https://api.crossref.org/works?rows=1&select=container-title,publisher&filter=isbn:978-956-9409-01-1",
     "cr": null
    }

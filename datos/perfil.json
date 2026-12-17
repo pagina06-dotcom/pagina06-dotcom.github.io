@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15",
+ "generado": "2026-12-17",
  "stats": {
   "works": 95,
   "cites": 1128,
@@ -151,11 +151,11 @@
   {
    "id": "I4210131560",
    "n": "UM6P Institute for Advanced Studies",
-   "ciudad": "Marrakesh",
+   "ciudad": "Ben Guerir",
    "pais": "Morocco",
    "ll": [
-    31.634159088134766,
-    -7.999939918518066
+    32.24088,
+    -7.95397
    ],
    "ror": "https://ror.org/03xc55g68",
    "anios": [
@@ -183,7 +183,7 @@
   },
   {
    "id": "I132053463",
-   "n": "Université Libre de Bruxelles",
+   "n": "Université libre de Bruxelles",
    "ciudad": "Brussels",
    "pais": "Belgium",
    "ll": [

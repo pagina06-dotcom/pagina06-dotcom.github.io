@@ -1,53 +1,53 @@
 {
- "generado": "2026-12-15",
+ "generado": "2026-12-17",
  "estado": {
   "orcid": {
    "estado": "ok",
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-17",
    "resultado": 115
   },
   "openalex": {
    "estado": "ok",
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-17",
    "resultado": 90,
    "cites": 1128,
    "h": 21
   },
   "crossref": {
    "estado": "ok",
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-17",
    "resultado": 71
   },
   "datacite": {
    "estado": "ok",
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-17",
    "resultado": 8
   },
   "s2": {
    "estado": "ok",
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-17",
    "resultado": 81,
-   "sin_revisar": 6
+   "sin_revisar": 2
   },
   "dblp": {
    "estado": "ok",
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-17",
    "resultado": 47,
-   "sin_revisar": 6
+   "sin_revisar": 2
   },
   "zbmath": {
    "estado": "ok",
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-17",
    "resultado": 21
   },
   "arxiv": {
    "estado": "ok",
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-17",
    "resultado": 34
   },
   "recuperacion": {
    "estado": "ok",
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-17",
    "resultado": 0,
    "citas": 0,
    "duplicadas": 4,
@@ -59,7 +59,7 @@
   },
   "gemini": {
    "estado": "ok",
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-17",
    "resultado": 8
   }
  }

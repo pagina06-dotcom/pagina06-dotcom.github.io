@@ -1,6 +1,6 @@
 {
  "_nota": "Qué obras citan a cada una según OpenAlex (id de la obra -> ids que la citan; id que cita -> título y año). La usa el informe semanal para explicar los cambios de citas; la página no la lee.",
- "generado": "2026-12-15",
+ "generado": "2026-12-17",
  "obras": {
   "W1422654747": [
    "W2978564980",

@@ -1,13 +1,13 @@
 {
- "generado": "2026-12-15",
- "inicio": "2026-12-15T16:46:17+00:00",
- "duracion_s": 151,
+ "generado": "2026-12-17",
+ "inicio": "2026-12-17T01:27:34+00:00",
+ "duracion_s": 356,
  "donde": "GitHub Actions",
  "modo": "completo",
  "etapas": [
   {
    "n": "ORCID: obras, formación y cargos",
-   "s": 1.5,
+   "s": 1.2,
    "r": "115 obras"
   },
   {
@@ -22,32 +22,32 @@
   },
   {
    "n": "Recuperación de citas (obras solo en ORCID)",
-   "s": 9.6,
+   "s": 7.2,
    "r": "0 recuperadas (0 citas), 4 duplicadas unidas"
   },
   {
    "n": "Sellos: Crossref y DataCite",
-   "s": 25.7,
+   "s": 23.0,
    "r": "71 sellos de Crossref · 8 sellos de DataCite"
   },
   {
    "n": "Sellos: Semantic Scholar y DBLP",
-   "s": 98.9,
+   "s": 81.8,
    "r": "81 sellos de Semantic Scholar · 47 sellos de DBLP"
   },
   {
    "n": "Sellos: zbMATH Open",
-   "s": 0.0,
+   "s": 35.5,
    "r": "21 sellos de zbMATH Open"
   },
   {
    "n": "Sellos: arXiv",
-   "s": 0.0,
+   "s": 56.9,
    "r": "34 sellos de arXiv"
   },
   {
    "n": "Obras sin DOI: revisión en Crossref",
-   "s": 9.6,
+   "s": 21.5,
    "r": "8 revisadas"
   },
   {
@@ -57,25 +57,45 @@
   },
   {
    "n": "Informe semanal: quién cita cada obra y motivos de los cambios",
-   "s": 3.3,
+   "s": 4.2,
    "r": "687 obras que citan"
+  },
+  {
+   "n": "Textos con IA",
+   "s": 122.4,
+   "r": "8 escritos, 0 sin cambios"
   }
  ],
  "consultas": [
   {
-   "fuente": "Semantic Scholar",
-   "n": 17,
-   "s": 37.7
+   "fuente": "Gemini",
+   "n": 4,
+   "s": 122.4
   },
   {
    "fuente": "Crossref",
    "n": 92,
-   "s": 29.6
+   "s": 38.7
+  },
+  {
+   "fuente": "zbMATH Open",
+   "n": 8,
+   "s": 33.9
+  },
+  {
+   "fuente": "arXiv",
+   "n": 8,
+   "s": 32.1
+  },
+  {
+   "fuente": "Semantic Scholar",
+   "n": 17,
+   "s": 28.6
   },
   {
    "fuente": "OpenAlex",
    "n": 23,
-   "s": 12.3
+   "s": 10.7
   },
   {
    "fuente": "DataCite",
@@ -85,21 +105,21 @@
   {
    "fuente": "ORCID",
    "n": 7,
-   "s": 1.5
+   "s": 1.2
   }
  ],
  "memoria": {
   "zbmath": {
-   "consultadas": 0,
-   "de_memoria": 79
+   "consultadas": 8,
+   "de_memoria": 71
   },
   "arxiv": {
-   "consultadas": 0,
-   "de_memoria": 63
+   "consultadas": 8,
+   "de_memoria": 56
   }
  },
  "cambios": {
-  "desde": "2026-12-14",
+  "desde": "2026-12-15",
   "cifras": {},
   "obras_nuevas": [],
   "obras_quitadas": [],
@@ -110,6 +130,7 @@
  "manual": {
   "escritos": "2026-10-19",
   "eventos": "2026-10-19",
+  "ia": "2026-12-16",
   "lugares": "2026-10-19",
   "oportunidades": "2026-10-19",
   "perfil": "2026-10-19",
