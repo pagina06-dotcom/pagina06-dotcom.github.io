@@ -11,6 +11,10 @@ on:
         description: "Publicar aunque haya cambios bruscos (solo después de revisarlos)"
         type: boolean
         default: false
+      reescribir_textos:
+        description: "Reescribir los textos con IA, aunque sus datos no hayan cambiado"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -30,11 +34,13 @@ jobs:
         id: recolectar
         env:
           ACEPTAR: ${{ inputs.aceptar_cambios && '--aceptar-cambios' || '' }}
+          TEXTOS: ${{ inputs.reescribir_textos && '--reescribir-textos' || '' }}
           CONTACTO_API: ${{ vars.CONTACTO_API }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           codigo=0
-          python scripts/actualizar.py $ACEPTAR --aviso "$RUNNER_TEMP/aviso.md" --informe "$RUNNER_TEMP/informe.md" || codigo=$?
+          python scripts/actualizar.py $ACEPTAR $TEXTOS --aviso "$RUNNER_TEMP/aviso.md" --informe "$RUNNER_TEMP/informe.md" || codigo=$?
           if [ "$codigo" = 3 ]; then
             echo "retenido=si" >> "$GITHUB_OUTPUT"
           elif [ "$codigo" != 0 ]; then

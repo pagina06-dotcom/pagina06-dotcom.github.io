@@ -1,0 +1,386 @@
+{
+ "_nota": "Textos redactados con IA a partir de los datos (scripts/textos_ia.py). t: [inglés, español]. respaldo: en qué datos se apoya cada frase. No se edita a mano: para fijar uno, ver contenido/ia.json.",
+ "generado": "2026-12-15",
+ "textos": {
+  "rol": {
+   "t": [
+    "Researcher in Chemical Organization Theory, quantum cognition, modeling wicked problems, and foundations of inter/transdisciplinarity.",
+    "Investigador en Teoría de Organizaciones Químicas, cognición cuántica, modelamiento de problemas complejos y fundamentos de la inter/transdisciplina."
+   ],
+   "fecha": "2026-12-15",
+   "modelo": [
+    "gemini-3.6-flash",
+    "gemini-3.8-flash"
+   ],
+   "huella": {
+    "en": "61a365af48205c21",
+    "es": "c37ee6a31455ea8f"
+   },
+   "respaldo": {
+    "en": [
+     {
+      "f": "Researcher in Chemical Organization Theory, quantum cognition, modeling wicked problems, and foundations of inter/transdisciplinarity.",
+      "datos": [
+       "Research line: Chemical Organization Theory. Most frequent topics in OpenAlex: Complex Systems and Dynamics; Gene Regulatory Network Analysis; Cellular Automata and Applications; Origins and Evolution of Life; DNA and Biological Computing",
+       "Research line: Quantum Cognition. Most frequent topics in OpenAlex: Quantum Mechanics and Applications; Cognitive Science and Education Research; Categorization, perception, and language; Cognitive Computing and Networks; Quantum Computing Algorithms and Architecture",
+       "Research line: Modeling wicked problems. Most frequent topics in OpenAlex: Complex Systems and Dynamics; Entrepreneurship Studies and Influences; Migration, Ethnicity, and Economy; Supply Chain Resilience and Risk Management; Supply Chain and Inventory Management",
+       "Research line: Foundations of inter/transdisciplinarity. Most frequent topics in OpenAlex: Philosophy of Biology and Scientific Explanation; Complex Systems and Dynamics; Advanced Software Engineering Methodologies; Artificial Intelligence in Education; Blockchain Technology in Education and Learning"
+      ]
+     }
+    ],
+    "es": [
+     {
+      "f": "Investigador en Teoría de Organizaciones Químicas, cognición cuántica, modelamiento de problemas complejos y fundamentos de la inter/transdisciplina.",
+      "datos": [
+       "Línea de investigación: Teoría de Organizaciones Químicas. Temas más frecuentes en OpenAlex: Complex Systems and Dynamics; Gene Regulatory Network Analysis; Cellular Automata and Applications; Origins and Evolution of Life; DNA and Biological Computing",
+       "Línea de investigación: Cognición cuántica. Temas más frecuentes en OpenAlex: Quantum Mechanics and Applications; Cognitive Science and Education Research; Categorization, perception, and language; Cognitive Computing and Networks; Quantum Computing Algorithms and Architecture",
+       "Línea de investigación: Modelamiento de problemas complejos. Temas más frecuentes en OpenAlex: Complex Systems and Dynamics; Entrepreneurship Studies and Influences; Migration, Ethnicity, and Economy; Supply Chain Resilience and Risk Management; Supply Chain and Inventory Management",
+       "Línea de investigación: Fundamentos de la inter/transdisciplina. Temas más frecuentes en OpenAlex: Philosophy of Biology and Scientific Explanation; Complex Systems and Dynamics; Advanced Software Engineering Methodologies; Artificial Intelligence in Education; Blockchain Technology in Education and Learning"
+      ]
+     }
+    ]
+   },
+   "a_mano": false
+  },
+  "bio": {
+   "t": [
+    "Tomás Veloz is a Professor of Mathematics at UTEM, Director of the SYMP group at VUB · CLEA, Founder & Director of DICTA, and a Visiting researcher at UM6P. His research lines include Chemical Organization Theory, quantum cognition, modeling wicked problems, and foundations of inter/transdisciplinarity. In quantum cognition, his work includes a conceptual analysis of quantum entanglement in physical and cognitive systems. In modeling wicked problems, he has worked on modeling and simulating complex conflict management using reaction networks. He holds a PhD in Interdisciplinary Studies from The University of British Columbia Okanagan (Kelowna, Canada), as well as a Master in Computer Science, a B.Sc. in Mathematics, and a B.Sc. in Physics from Universidad de Chile (Santiago, Chile).",
+    "Tomás Veloz es profesor de Matemáticas en la Universidad Tecnológica Metropolitana, director del grupo SYMP en VUB · CLEA, fundador y director de DICTA e investigador visitante en UM6P. Sus líneas de investigación abarcan la Teoría de Organizaciones Químicas, cognición cuántica, modelamiento de problemas complejos y fundamentos de la inter/transdisciplina. En ellas aborda temas como las redes de reacción, la estructura no clásica en la combinación de conceptos y la resiliencia de sistemas. Es doctor en estudios interdisciplinarios por The University of British Columbia Okanagan. Además, es magíster en ciencias de la computación, licenciado en matemáticas y licenciado en física por la Universidad de Chile."
+   ],
+   "fecha": "2026-12-15",
+   "modelo": [
+    "gemini-3.6-flash"
+   ],
+   "huella": {
+    "en": "b0123ba7d55f10ae",
+    "es": "0693db288374367d"
+   },
+   "respaldo": {
+    "en": [
+     {
+      "f": "Tomás Veloz is a Professor of Mathematics at UTEM, Director of the SYMP group at VUB · CLEA, Founder & Director of DICTA, and a Visiting researcher at UM6P.",
+      "datos": [
+       "Current position: Professor, Mathematics, UTEM",
+       "Current position: Director, SYMP group, VUB · CLEA",
+       "Current position: Founder & Director, DICTA",
+       "Current position: Visiting researcher, UM6P"
+      ]
+     },
+     {
+      "f": "His research lines include Chemical Organization Theory, quantum cognition, modeling wicked problems, and foundations of inter/transdisciplinarity.",
+      "datos": [
+       "Research line: Chemical Organization Theory. Most frequent topics in OpenAlex: Complex Systems and Dynamics; Gene Regulatory Network Analysis; Cellular Automata and Applications; Origins and Evolution of Life; DNA and Biological Computing",
+       "Research line: Quantum Cognition. Most frequent topics in OpenAlex: Quantum Mechanics and Applications; Cognitive Science and Education Research; Categorization, perception, and language; Cognitive Computing and Networks; Quantum Computing Algorithms and Architecture",
+       "Research line: Modeling wicked problems. Most frequent topics in OpenAlex: Complex Systems and Dynamics; Entrepreneurship Studies and Influences; Migration, Ethnicity, and Economy; Supply Chain Resilience and Risk Management; Supply Chain and Inventory Management",
+       "Research line: Foundations of inter/transdisciplinarity. Most frequent topics in OpenAlex: Philosophy of Biology and Scientific Explanation; Complex Systems and Dynamics; Advanced Software Engineering Methodologies; Artificial Intelligence in Education; Blockchain Technology in Education and Learning"
+      ]
+     },
+     {
+      "f": "In quantum cognition, his work includes a conceptual analysis of quantum entanglement in physical and cognitive systems.",
+      "datos": [
+       "Research line: Quantum Cognition. Most frequent topics in OpenAlex: Quantum Mechanics and Applications; Cognitive Science and Education Research; Categorization, perception, and language; Cognitive Computing and Networks; Quantum Computing Algorithms and Architecture",
+       "Publication in the line “Quantum Cognition”: “Quantum entanglement in physical and cognitive systems: A conceptual analysis and a general representation” (2019)"
+      ]
+     },
+     {
+      "f": "In modeling wicked problems, he has worked on modeling and simulating complex conflict management using reaction networks.",
+      "datos": [
+       "Research line: Modeling wicked problems. Most frequent topics in OpenAlex: Complex Systems and Dynamics; Entrepreneurship Studies and Influences; Migration, Ethnicity, and Economy; Supply Chain Resilience and Risk Management; Supply Chain and Inventory Management",
+       "Publication in the line “Modeling wicked problems”: “Modeling and Simulating Complex Conflict Management Using Reaction Networks” (2026)"
+      ]
+     },
+     {
+      "f": "He holds a PhD in Interdisciplinary Studies from The University of British Columbia Okanagan (Kelowna, Canada), as well as a Master in Computer Science, a B.Sc. in Mathematics, and a B.Sc. in Physics from Universidad de Chile (Santiago, Chile).",
+      "datos": [
+       "Degree: PhD in Interdisciplinary Studies, The University of British Columbia Okanagan (Kelowna, Canada)",
+       "Degree: Master in Computer Science, Universidad de Chile (Santiago, Chile)",
+       "Degree: B.Sc. in Mathematics, Universidad de Chile (Santiago, Chile)",
+       "Degree: B.Sc. in Physics, Universidad de Chile (Santiago, Chile)"
+      ]
+     }
+    ],
+    "es": [
+     {
+      "f": "Tomás Veloz es profesor de Matemáticas en la Universidad Tecnológica Metropolitana, director del grupo SYMP en VUB · CLEA, fundador y director de DICTA e investigador visitante en UM6P.",
+      "datos": [
+       "Vínculo actual en ORCID: Universidad Tecnológica Metropolitana (Santiago, Chile). Departamento: Matemáticas. ORCID no dice el cargo",
+       "Cargo actual: Profesor, Matemáticas, UTEM",
+       "Cargo actual: Director, grupo SYMP, VUB · CLEA",
+       "Cargo actual: Fundador y director, DICTA",
+       "Cargo actual: Investigador visitante, UM6P"
+      ]
+     },
+     {
+      "f": "Sus líneas de investigación abarcan la Teoría de Organizaciones Químicas, cognición cuántica, modelamiento de problemas complejos y fundamentos de la inter/transdisciplina.",
+      "datos": [
+       "Línea de investigación: Teoría de Organizaciones Químicas. Temas más frecuentes en OpenAlex: Complex Systems and Dynamics; Gene Regulatory Network Analysis; Cellular Automata and Applications; Origins and Evolution of Life; DNA and Biological Computing",
+       "Línea de investigación: Cognición cuántica. Temas más frecuentes en OpenAlex: Quantum Mechanics and Applications; Cognitive Science and Education Research; Categorization, perception, and language; Cognitive Computing and Networks; Quantum Computing Algorithms and Architecture",
+       "Línea de investigación: Modelamiento de problemas complejos. Temas más frecuentes en OpenAlex: Complex Systems and Dynamics; Entrepreneurship Studies and Influences; Migration, Ethnicity, and Economy; Supply Chain Resilience and Risk Management; Supply Chain and Inventory Management",
+       "Línea de investigación: Fundamentos de la inter/transdisciplina. Temas más frecuentes en OpenAlex: Philosophy of Biology and Scientific Explanation; Complex Systems and Dynamics; Advanced Software Engineering Methodologies; Artificial Intelligence in Education; Blockchain Technology in Education and Learning"
+      ]
+     },
+     {
+      "f": "En ellas aborda temas como las redes de reacción, la estructura no clásica en la combinación de conceptos y la resiliencia de sistemas.",
+      "datos": [
+       "Publicación de la línea «Teoría de Organizaciones Químicas»: «Reaction networks and evolutionary game theory» (2012)",
+       "Publicación de la línea «Cognición cuántica»: «New fundamental evidence of non-classical structure in the combination of natural concepts» (2016)",
+       "Publicación de la línea «Modelamiento de problemas complejos»: «Towards an Analytic Framework for System Resilience Based on Reaction Networks» (2022)"
+      ]
+     },
+     {
+      "f": "Es doctor en estudios interdisciplinarios por The University of British Columbia Okanagan.",
+      "datos": [
+       "Título: PhD in Interdisciplinary Studies, The University of British Columbia Okanagan (Kelowna, Canadá)"
+      ]
+     },
+     {
+      "f": "Además, es magíster en ciencias de la computación, licenciado en matemáticas y licenciado en física por la Universidad de Chile.",
+      "datos": [
+       "Título: Master in Computer Science, Universidad de Chile (Santiago, Chile)",
+       "Título: B.Sc. in Mathematics, Universidad de Chile (Santiago, Chile)",
+       "Título: B.Sc. in Physics, Universidad de Chile (Santiago, Chile)"
+      ]
+     }
+    ]
+   },
+   "a_mano": true
+  },
+  "area.cooperation": {
+   "t": [
+    "Publications signed with affiliations in Belgium, Morocco, Chile, Canada, and Germany, including Vrije Universiteit Brussel and Universidad de Chile.",
+    "Ha publicado con afiliación a instituciones de Bélgica, Marruecos, Chile, Canadá y Alemania, como la Vrije Universiteit Brussel y la Universidad Tecnológica Metropolitana."
+   ],
+   "fecha": "2026-12-15",
+   "modelo": [
+    "gemini-3.6-flash",
+    "gemini-3.8-flash"
+   ],
+   "huella": {
+    "en": "d2cdb9c0b48b1029",
+    "es": "679a43aaa7f0c768"
+   },
+   "respaldo": {
+    "en": [
+     {
+      "f": "Publications signed with affiliations in Belgium, Morocco, Chile, Canada, and Germany, including Vrije Universiteit Brussel and Universidad de Chile.",
+      "datos": [
+       "Countries of those institutions: Belgium, Morocco, Chile, Canada, Germany",
+       "Has signed publications with this affiliation: Vrije Universiteit Brussel · CLEA (Brussels, Belgium), 2013–2026",
+       "Has signed publications with this affiliation: Universidad de Chile (Santiago, Chile), 2010–2013"
+      ]
+     }
+    ],
+    "es": [
+     {
+      "f": "Ha publicado con afiliación a instituciones de Bélgica, Marruecos, Chile, Canadá y Alemania, como la Vrije Universiteit Brussel y la Universidad Tecnológica Metropolitana.",
+      "datos": [
+       "Países de esas instituciones: Bélgica, Marruecos, Chile, Canadá, Alemania",
+       "Ha firmado publicaciones con esta afiliación: Vrije Universiteit Brussel · CLEA (Bruselas, Bélgica), 2013–2026",
+       "Ha firmado publicaciones con esta afiliación: Universidad Tecnológica Metropolitana (Santiago, Chile), 2023–2026"
+      ]
+     }
+    ]
+   },
+   "a_mano": false
+  },
+  "area.inter": {
+   "t": [
+    "Work combining Interdisciplinary Studies, Computer Science, Mathematics, and Physics with Chemical Organization Theory and quantum cognition.",
+    "Integra matemáticas, física y ciencias de la computación con estudios interdisciplinarios, cognición cuántica y Teoría de Organizaciones Químicas."
+   ],
+   "fecha": "2026-12-15",
+   "modelo": [
+    "gemini-3.6-flash",
+    "gemini-3.8-flash"
+   ],
+   "huella": {
+    "en": "9dad60026aec1bd7",
+    "es": "db47ff23c37dea1d"
+   },
+   "respaldo": {
+    "en": [
+     {
+      "f": "Work combining Interdisciplinary Studies, Computer Science, Mathematics, and Physics with Chemical Organization Theory and quantum cognition.",
+      "datos": [
+       "Degree: PhD in Interdisciplinary Studies, The University of British Columbia Okanagan (Kelowna, Canada)",
+       "Degree: Master in Computer Science, Universidad de Chile (Santiago, Chile)",
+       "Degree: B.Sc. in Mathematics, Universidad de Chile (Santiago, Chile)",
+       "Degree: B.Sc. in Physics, Universidad de Chile (Santiago, Chile)",
+       "Research line: Chemical Organization Theory. Most frequent topics in OpenAlex: Complex Systems and Dynamics; Gene Regulatory Network Analysis; Cellular Automata and Applications; Origins and Evolution of Life; DNA and Biological Computing",
+       "Research line: Quantum Cognition. Most frequent topics in OpenAlex: Quantum Mechanics and Applications; Cognitive Science and Education Research; Categorization, perception, and language; Cognitive Computing and Networks; Quantum Computing Algorithms and Architecture"
+      ]
+     }
+    ],
+    "es": [
+     {
+      "f": "Integra matemáticas, física y ciencias de la computación con estudios interdisciplinarios, cognición cuántica y Teoría de Organizaciones Químicas.",
+      "datos": [
+       "Título: PhD in Interdisciplinary Studies, The University of British Columbia Okanagan (Kelowna, Canadá)",
+       "Título: Master in Computer Science, Universidad de Chile (Santiago, Chile)",
+       "Título: B.Sc. in Mathematics, Universidad de Chile (Santiago, Chile)",
+       "Título: B.Sc. in Physics, Universidad de Chile (Santiago, Chile)",
+       "Línea de investigación: Teoría de Organizaciones Químicas. Temas más frecuentes en OpenAlex: Complex Systems and Dynamics; Gene Regulatory Network Analysis; Cellular Automata and Applications; Origins and Evolution of Life; DNA and Biological Computing",
+       "Línea de investigación: Cognición cuántica. Temas más frecuentes en OpenAlex: Quantum Mechanics and Applications; Cognitive Science and Education Research; Categorization, perception, and language; Cognitive Computing and Networks; Quantum Computing Algorithms and Architecture"
+      ]
+     }
+    ]
+   },
+   "a_mano": false
+  },
+  "linea.cot": {
+   "t": [
+    "Investigation of reaction networks, cycles, and the qualitative evolution of chemical systems, using Chemical Organization Theory as a modeling framework for self-sustaining systems.",
+    "Aborda la Teoría de Organizaciones Químicas como marco de modelamiento general para sistemas auto-sostenidos, analizando redes de reacción y evolución cualitativa."
+   ],
+   "fecha": "2026-12-15",
+   "modelo": [
+    "gemini-3.6-flash",
+    "gemini-3.8-flash"
+   ],
+   "huella": {
+    "en": "a74917c0228a384d",
+    "es": "aac58df9d6e6d07f"
+   },
+   "respaldo": {
+    "en": [
+     {
+      "f": "Investigation of reaction networks, cycles, and the qualitative evolution of chemical systems, using Chemical Organization Theory as a modeling framework for self-sustaining systems.",
+      "datos": [
+       "Research line: Chemical Organization Theory. Most frequent topics in OpenAlex: Complex Systems and Dynamics; Gene Regulatory Network Analysis; Cellular Automata and Applications; Origins and Evolution of Life; DNA and Biological Computing",
+       "Publication in the line “Chemical Organization Theory”: “Cycles and the Qualitative Evolution of Chemical Systems” (2012)",
+       "Publication in the line “Chemical Organization Theory”: “Reaction networks and evolutionary game theory” (2012)",
+       "Publication in the line “Chemical Organization Theory”: “Chemical Organization Theory as a General Modeling Framework for Self-Sustaining Systems” (2024)"
+      ]
+     }
+    ],
+    "es": [
+     {
+      "f": "Aborda la Teoría de Organizaciones Químicas como marco de modelamiento general para sistemas auto-sostenidos, analizando redes de reacción y evolución cualitativa.",
+      "datos": [
+       "Línea de investigación: Teoría de Organizaciones Químicas. Temas más frecuentes en OpenAlex: Complex Systems and Dynamics; Gene Regulatory Network Analysis; Cellular Automata and Applications; Origins and Evolution of Life; DNA and Biological Computing",
+       "Publicación de la línea «Teoría de Organizaciones Químicas»: «Cycles and the Qualitative Evolution of Chemical Systems» (2012)",
+       "Publicación de la línea «Teoría de Organizaciones Químicas»: «Reaction networks and evolutionary game theory» (2012)",
+       "Publicación de la línea «Teoría de Organizaciones Químicas»: «Chemical Organization Theory as a General Modeling Framework for Self-Sustaining Systems» (2024)"
+      ]
+     }
+    ]
+   },
+   "a_mano": false
+  },
+  "linea.qc": {
+   "t": [
+    "Study of quantum cognition, examining quantum entanglement in physical and cognitive systems and non-classical structure in the combination of natural concepts.",
+    "Estudia la cognición cuántica mediante el análisis conceptual del entrelazamiento cuántico en sistemas físicos y cognitivos, además de la combinación de conceptos naturales."
+   ],
+   "fecha": "2026-12-15",
+   "modelo": [
+    "gemini-3.6-flash",
+    "gemini-3.8-flash"
+   ],
+   "huella": {
+    "en": "dd458f3bd471fd51",
+    "es": "a83bf7a2c3e66d39"
+   },
+   "respaldo": {
+    "en": [
+     {
+      "f": "Study of quantum cognition, examining quantum entanglement in physical and cognitive systems and non-classical structure in the combination of natural concepts.",
+      "datos": [
+       "Research line: Quantum Cognition. Most frequent topics in OpenAlex: Quantum Mechanics and Applications; Cognitive Science and Education Research; Categorization, perception, and language; Cognitive Computing and Networks; Quantum Computing Algorithms and Architecture",
+       "Publication in the line “Quantum Cognition”: “Quantum entanglement in physical and cognitive systems: A conceptual analysis and a general representation” (2019)",
+       "Publication in the line “Quantum Cognition”: “New fundamental evidence of non-classical structure in the combination of natural concepts” (2016)"
+      ]
+     }
+    ],
+    "es": [
+     {
+      "f": "Estudia la cognición cuántica mediante el análisis conceptual del entrelazamiento cuántico en sistemas físicos y cognitivos, además de la combinación de conceptos naturales.",
+      "datos": [
+       "Línea de investigación: Cognición cuántica. Temas más frecuentes en OpenAlex: Quantum Mechanics and Applications; Cognitive Science and Education Research; Categorization, perception, and language; Cognitive Computing and Networks; Quantum Computing Algorithms and Architecture",
+       "Publicación de la línea «Cognición cuántica»: «Quantum entanglement in physical and cognitive systems: A conceptual analysis and a general representation» (2019)",
+       "Publicación de la línea «Cognición cuántica»: «New fundamental evidence of non-classical structure in the combination of natural concepts» (2016)"
+      ]
+     }
+    ]
+   },
+   "a_mano": false
+  },
+  "linea.wicked": {
+   "t": [
+    "Research in modeling wicked problems, focusing on system resilience based on reaction networks, complex conflict management, and supply chain resilience.",
+    "Desarrolla el modelamiento de problemas complejos mediante marcos analíticos basados en redes de reacción para evaluar la resiliencia de sistemas."
+   ],
+   "fecha": "2026-12-15",
+   "modelo": [
+    "gemini-3.6-flash",
+    "gemini-3.8-flash"
+   ],
+   "huella": {
+    "en": "63832d6b5394a68d",
+    "es": "4ddfb486b0916755"
+   },
+   "respaldo": {
+    "en": [
+     {
+      "f": "Research in modeling wicked problems, focusing on system resilience based on reaction networks, complex conflict management, and supply chain resilience.",
+      "datos": [
+       "Research line: Modeling wicked problems. Most frequent topics in OpenAlex: Complex Systems and Dynamics; Entrepreneurship Studies and Influences; Migration, Ethnicity, and Economy; Supply Chain Resilience and Risk Management; Supply Chain and Inventory Management",
+       "Publication in the line “Modeling wicked problems”: “Towards an Analytic Framework for System Resilience Based on Reaction Networks” (2022)",
+       "Publication in the line “Modeling wicked problems”: “Modeling and Simulating Complex Conflict Management Using Reaction Networks” (2026)",
+       "Publication in the line “Modeling wicked problems”: “Synchronisation in supply chain resilience: closing resilience gaps and seizing opportunities” (2026)"
+      ]
+     }
+    ],
+    "es": [
+     {
+      "f": "Desarrolla el modelamiento de problemas complejos mediante marcos analíticos basados en redes de reacción para evaluar la resiliencia de sistemas.",
+      "datos": [
+       "Línea de investigación: Modelamiento de problemas complejos. Temas más frecuentes en OpenAlex: Complex Systems and Dynamics; Entrepreneurship Studies and Influences; Migration, Ethnicity, and Economy; Supply Chain Resilience and Risk Management; Supply Chain and Inventory Management",
+       "Publicación de la línea «Modelamiento de problemas complejos»: «Towards an Analytic Framework for System Resilience Based on Reaction Networks» (2022)"
+      ]
+     }
+    ]
+   },
+   "a_mano": false
+  },
+  "linea.found": {
+   "t": [
+    "Exploration of foundations of inter/transdisciplinarity, addressing cognitive modeling, complexity and evolution, and chemical organizations as a conceptual tool.",
+    "Explora los fundamentos de la inter/transdisciplina, abordando sistemas de acreditación distribuida para la educación continua y herramientas conceptuales interdisciplinarias."
+   ],
+   "fecha": "2026-12-15",
+   "modelo": [
+    "gemini-3.6-flash",
+    "gemini-3.8-flash"
+   ],
+   "huella": {
+    "en": "3d5503546ad46e9d",
+    "es": "34d740e9dc75be8a"
+   },
+   "respaldo": {
+    "en": [
+     {
+      "f": "Exploration of foundations of inter/transdisciplinarity, addressing cognitive modeling, complexity and evolution, and chemical organizations as a conceptual tool.",
+      "datos": [
+       "Research line: Foundations of inter/transdisciplinarity. Most frequent topics in OpenAlex: Philosophy of Biology and Scientific Explanation; Complex Systems and Dynamics; Advanced Software Engineering Methodologies; Artificial Intelligence in Education; Blockchain Technology in Education and Learning",
+       "Publication in the line “Foundations of inter/transdisciplinarity”: “Trends and Challenges in Cognitive Modeling: An Interdisciplinary Approach Towards Thinking, Memory, and Decision-Making Simulations” (2023)",
+       "Publication in the line “Foundations of inter/transdisciplinarity”: “Complexity and Evolution” (2023)",
+       "Publication in the line “Foundations of inter/transdisciplinarity”: “Chemical organizations as a conceptual tool: from synthetic biology to interdisciplinary systems and back” (2026)"
+      ]
+     }
+    ],
+    "es": [
+     {
+      "f": "Explora los fundamentos de la inter/transdisciplina, abordando sistemas de acreditación distribuida para la educación continua y herramientas conceptuales interdisciplinarias.",
+      "datos": [
+       "Línea de investigación: Fundamentos de la inter/transdisciplina. Temas más frecuentes en OpenAlex: Philosophy of Biology and Scientific Explanation; Complex Systems and Dynamics; Advanced Software Engineering Methodologies; Artificial Intelligence in Education; Blockchain Technology in Education and Learning",
+       "Publicación de la línea «Fundamentos de la inter/transdisciplina»: «Acreditación en Red: un sistema de acreditación distribuida para la educación continua» (2017)",
+       "Publicación de la línea «Fundamentos de la inter/transdisciplina»: «Chemical organizations as a conceptual tool: from synthetic biology to interdisciplinary systems and back» (2026)"
+      ]
+     }
+    ]
+   },
+   "a_mano": false
+  }
+ }
+}

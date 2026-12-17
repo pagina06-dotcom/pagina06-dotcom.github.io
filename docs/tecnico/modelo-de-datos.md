@@ -45,6 +45,7 @@ flowchart LR
     PF --> SJ
     F --> SJ
     R <--> BM[datos/busquedas.json<br/>memoria de búsquedas]
+    R --> TX[datos/textos.json<br/>textos con IA y su respaldo]
     R --> IN[datos/informe.json<br/>cómo fue la ejecución]
     IN --> SJ
     C --> SJ
@@ -203,6 +204,19 @@ Qué cambió en el contenido en cada actualización y por qué ([0012](decisione
 
 `obras` (id de OpenAlex de la obra → ids que la citan) y `citantes` (id → `[título, año]`). Solo sirve para explicar los cambios de citas de la semana siguiente; la página no lo lee.
 
+### 3.9 `textos.json`: textos redactados con IA
+
+`textos` va por identificador (`rol`, `bio`, `area.<perfil>`, `linea.<línea>`). `sitio.js` lleva solo `t`, `fecha` y `a_mano`. Ver la [decisión 0013](decisiones/0013-textos-con-ia.md).
+
+| Campo | Qué es |
+|---|---|
+| `t` | `[inglés, español]` |
+| `fecha` | Cuándo se redactó |
+| `modelo` | Modelos de Gemini que lo escribieron |
+| `huella` | Resumen de los datos usados, por idioma. Si cambia, el texto se vuelve a escribir |
+| `a_mano` | `true` si se apoya en cargos cargados a mano; cambia la etiqueta |
+| `respaldo` | Por idioma, cada frase (`f`) con los datos en que se apoya (`datos`) |
+
 ## 4. Contenido editable (`contenido/`)
 
 | Archivo | Qué guarda | Campos principales | Origen hoy | Origen previsto |
@@ -217,6 +231,7 @@ Qué cambió en el contenido en cada actualización y por qué ([0012](decisione
 | `oportunidades.json` | Sección «Trabaja conmigo» | `t`, `d`, `s` | A mano | Textos con IA |
 | `lineas.json` | Reglas para sugerir la línea de cada obra, líneas confirmadas y obras ocultas | `reglas[[línea, regex, flags]]`, `confirmadas{id: línea}`, `ocultas[id]` | A mano | Decisiones de la persona |
 | `correcciones.json` | Lo que se corrige de las fuentes (ver 5) | ver 5 | A mano | Decisiones de la persona |
+| `ia.json` | Configuración de los textos con IA | `modelos{redactar, verificar}` (en orden de preferencia), `fijados[ids]` (no se generan), `usar_datos_declarados` | A mano |
 | `fuentes.json` | Texto de la página de Fuentes: qué aporta cada fuente y cómo se consulta | `fuentes[{n, st, what, how, id}]`, `pasos`, `reglas_sellos` | A mano | Fijo |
 
 ## 5. Correcciones: corregir sin inventar
