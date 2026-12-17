@@ -76,7 +76,7 @@ class Filtro(unittest.TestCase):
 class Actualizar(unittest.TestCase):
     """Gemini se reemplaza por una función: «a» redacta y «b» verifica."""
 
-    def correr(self, frase, previos=None, veredicto=True, config=CONFIG):
+    def correr(self, frase, previos=None, veredicto=True, config=CONFIG, todos=False):
         self.pedidos = []
 
         def falso(modelos, texto, esquema, clave, log, temperatura=0.3):
@@ -88,7 +88,7 @@ class Actualizar(unittest.TestCase):
 
         with mock.patch.object(ia, "pedir_gemini", falso), \
                 mock.patch.object(ia, "TEXTOS", {"linea.cot": ia.TEXTOS["linea.cot"]}):
-            return ia.actualizar("2026-12-15", PERFIL, OBRAS, PERFILES, {}, config, previos, "clave", lambda *a: None)
+            return ia.actualizar("2026-12-15", PERFIL, OBRAS, PERFILES, {}, config, previos, "clave", lambda *a: None, todos)
 
     def test_publica_con_respaldo_y_no_repite_si_los_datos_son_los_mismos(self):
         d, cambian, _ = self.correr("Estudio de sistemas químicos.")
@@ -97,6 +97,12 @@ class Actualizar(unittest.TestCase):
         self.assertEqual(len(cambian), 1)
         d2, cambian, _ = self.correr("Otra cosa.", d)
         self.assertEqual((d2["textos"], cambian, self.pedidos), (d["textos"], [], []))
+
+    def test_se_puede_pedir_que_reescriba_todo(self):
+        d, _, _ = self.correr("Estudio de sistemas químicos.")
+        d2, cambian, _ = self.correr("Otra descripción.", d, todos=True)
+        self.assertEqual(d2["textos"]["linea.cot"]["t"], ["Otra descripción."] * 2)
+        self.assertIn("Se pidió", cambian[0]["porque"][1])
 
     def test_si_no_pasa_los_filtros_queda_el_anterior(self):
         previo = {"textos": {"linea.cot": {"t": ["old", "anterior"], "huella": {"en": "x", "es": "x"}}}}

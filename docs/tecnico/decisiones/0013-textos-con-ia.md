@@ -16,7 +16,7 @@ La frase bajo el nombre, la biografía y los textos de áreas y líneas se carga
 3. **Filtro sin IA.** Se rechaza la frase si cita un dato inexistente, si trae un año, cifra, nombre propio o cargo que no está en los datos que cita, o si contiene elogios.
 4. **Segundo filtro, con otro modelo.** Responde si la frase se desprende de esos datos.
 5. **Una frase rechazada se devuelve con el motivo**, hasta tres intentos. Si el texto no se logra, queda el anterior; si nunca hubo uno, el cargado a mano.
-6. **Se reescribe solo si cambian sus datos.** Cada texto guarda una huella de ellos. Los textos no mencionan cantidades de obras ni de citas, que cambian cada semana.
+6. **Se reescribe solo si cambian sus datos.** Cada texto guarda una huella de ellos. Los textos no mencionan cantidades de obras ni de citas, que cambian cada semana. También se puede pedir que los reescriba todos, desde Actions o con `--reescribir-textos`.
 7. **Los dos idiomas se redactan desde los datos**, no traduciendo uno del otro, y se publican juntos.
 8. **Etiqueta visible** en cada texto: «Texto generado con IA a partir de datos de ORCID y OpenAlex» y la fecha. Los textos reescritos aparecen en el informe semanal ([0012](0012-informe-semanal-de-cambios.md)).
 

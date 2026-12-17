@@ -1051,7 +1051,7 @@ def retener_publicacion(motivos):
 
 
 # ---------------------------------------------------------------- paquete para la página
-def escribir_textos(perfil, obras, estado):
+def escribir_textos(perfil, obras, estado, todos=False):
     """Textos con IA (textos_ia.py): reescribe los que cambiaron de datos y devuelve cuáles, para el informe semanal.
     Si algo falla se mantienen los publicados: nunca detiene la actualización."""
     log("Textos con IA…")
@@ -1064,7 +1064,7 @@ def escribir_textos(perfil, obras, estado):
         try:
             nuevos, cambian, resumen = textos_ia.actualizar(
                 HOY, perfil, obras, leer_json(os.path.join(CONTENIDO, "perfiles.json")),
-                leer_json(os.path.join(CONTENIDO, "perfil.json")), config, previos, GEMINI_KEY, log)
+                leer_json(os.path.join(CONTENIDO, "perfil.json")), config, previos, GEMINI_KEY, log, todos)
             if nuevos["textos"] != (previos or {}).get("textos"):
                 escribir_json(ruta, nuevos)
             estado["gemini"] = {"estado": "ok", "fecha": HOY, "resultado": len(nuevos["textos"])}
@@ -1078,12 +1078,12 @@ def escribir_textos(perfil, obras, estado):
     return cambian
 
 
-def solo_textos():
+def solo_textos(todos=False):
     """--solo-textos: reescribe los textos con los datos ya publicados, sin consultar las demás fuentes."""
     ruta = os.path.join(DATOS, "fuentes.json")
     fuentes = leer_json(ruta)
     escribir_textos(leer_json(os.path.join(DATOS, "perfil.json")),
-                    leer_json(os.path.join(DATOS, "publicaciones.json"))["obras"], fuentes["estado"])
+                    leer_json(os.path.join(DATOS, "publicaciones.json"))["obras"], fuentes["estado"], todos)
     escribir_json(ruta, fuentes)
     armar_paquete()
 
@@ -1124,6 +1124,7 @@ def main():
     ap.add_argument("--sin-red", action="store_true", help="solo vuelve a armar datos/sitio.js")
     ap.add_argument("--solo-s2", action="store_true", help="solo reintenta Semantic Scholar sobre los datos publicados")
     ap.add_argument("--solo-textos", action="store_true", help="solo reescribe los textos con IA que lo necesiten")
+    ap.add_argument("--reescribir-textos", action="store_true", help="reescribe todos los textos con IA, aunque sus datos no cambiaran")
     ap.add_argument("--aceptar-cambios", action="store_true", help="publica aunque haya cambios bruscos")
     ap.add_argument("--aviso", metavar="RUTA", help="archivo donde dejar el detalle si la actualización se retiene")
     ap.add_argument("--informe", metavar="RUTA", help="archivo donde dejar el informe semanal de cambios (Markdown)")
@@ -1136,7 +1137,7 @@ def main():
         solo_s2()
         return
     if a.solo_textos:
-        solo_textos()
+        solo_textos(a.reescribir_textos)
         return
 
     t_inicio = time.time()
@@ -1232,7 +1233,7 @@ def main():
                 "Si el cambio es real, repetir con --aceptar-cambios.")
             sys.exit(SALIDA_RETENIDO)
 
-    textos_nuevos = escribir_textos(perfil, obras, estado)
+    textos_nuevos = escribir_textos(perfil, obras, estado, a.reescribir_textos)
     if semana:
         semana["textos"] = textos_nuevos
     escribir_json(os.path.join(DATOS, "publicaciones.json"), {"generado": HOY, "obras": obras})

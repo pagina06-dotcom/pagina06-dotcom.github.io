@@ -315,8 +315,9 @@ def redactar(tids, ds, idioma, config, clave, log):
 
 
 # ---------------------------------------------------------------- entrada
-def actualizar(fecha, perfil, obras, perfiles, contenido_perfil, config, previos, clave, log):
-    """(datos/textos.json nuevo, los que cambiaron para el informe semanal, resumen). Nunca deja un texto peor que el anterior."""
+def actualizar(fecha, perfil, obras, perfiles, contenido_perfil, config, previos, clave, log, todos=False):
+    """(datos/textos.json nuevo, los que cambiaron para el informe semanal, resumen). Nunca deja un texto peor que el anterior.
+    todos: los reescribe aunque sus datos no hayan cambiado."""
     prev = (previos or {}).get("textos", {})
     lineas = perfiles["perfiles"]["research"]["subs"]
     decl = contenido_perfil.get("afiliaciones", []) if config.get("usar_datos_declarados") else []
@@ -325,7 +326,8 @@ def actualizar(fecha, perfil, obras, perfiles, contenido_perfil, config, previos
     tids = [t for t in TEXTOS if t not in fijados and datos_de(t, ds["es"])]
     textos = {t: dict(prev[t]) for t in tids if t in prev}
     cambian, fallan = [], []
-    pend = [t for t in tids if any((prev.get(t, {}).get("huella") or {}).get(l) != huella(t, ds[l]) for l in IDIOMAS)]
+    movidos = [t for t in tids if any((prev.get(t, {}).get("huella") or {}).get(l) != huella(t, ds[l]) for l in IDIOMAS)]
+    pend = tids if todos else movidos
     if pend:
         # Los dos idiomas se escriben desde los datos, no traduciendo uno del otro, y se publican juntos.
         nuevos = {l: redactar(pend, ds[l], l, config["modelos"], clave, log) for l in IDIOMAS}
@@ -338,13 +340,20 @@ def actualizar(fecha, perfil, obras, perfiles, contenido_perfil, config, previos
                              "respaldo": {l: [{"f": f["f"], "datos": [dict(ds[l])[c] for c in f["datos"]]}
                                               for f in nuevos[l][t]["frases"]] for l in IDIOMAS}}
                 cambian.append(t)
+                log(f"  + {t} ({', '.join(textos[t]['modelo'])}): {textos[t]['t'][1]}")
             else:
                 fallan.append(t)
     resumen = f"{len(cambian)} escritos, {len(tids) - len(pend)} sin cambios" + (
         f", {len(fallan)} no pasaron los filtros ({', '.join(fallan)})" if fallan else "")
-    cambian = [{"n": TITULOS[t], "t": textos[t]["t"],
-                "porque": ["The data it is based on changed." if t in prev else "It is now written with AI from the collected data.",
-                           "Cambiaron los datos en que se apoya." if t in prev else "Ahora se redacta con IA a partir de los datos recolectados."]}
+
+    def porque(t):
+        if t not in prev:
+            return ["It is now written with AI from the collected data.", "Ahora se redacta con IA a partir de los datos recolectados."]
+        if t in movidos:
+            return ["The data it is based on changed.", "Cambiaron los datos en que se apoya."]
+        return ["A rewrite was requested; its data did not change.", "Se pidió reescribirlo; sus datos no cambiaron."]
+
+    cambian = [{"n": TITULOS[t], "t": textos[t]["t"], "porque": porque(t)}
                for t in cambian]
     return {"_nota": "Textos redactados con IA a partir de los datos (scripts/textos_ia.py). t: [inglés, español]. "
                      "respaldo: en qué datos se apoya cada frase. No se edita a mano: para fijar uno, ver contenido/ia.json.",
