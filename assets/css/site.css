@@ -45,8 +45,8 @@ h1,h2,h3,p{margin:0}
 .eyebrow{font:500 12px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
 .prov{font:400 11px/1.5 var(--mono);color:var(--muted);display:inline-block}
 .prov b{color:var(--ink);font-weight:400;margin-right:6px}
-.page{padding:48px 0 56px}
-@media (max-width:760px){.page{padding:28px 0 40px}}
+.page{padding-top:48px;padding-bottom:56px}  /* sin tocar los costados: ese margen lo pone .wrap */
+@media (max-width:760px){.page{padding-top:28px;padding-bottom:40px}}
 [hidden]{display:none!important}
 
 /* ---------- header ---------- */
@@ -195,7 +195,7 @@ h1,h2,h3,p{margin:0}
 .phead h1{font-weight:700;font-size:58px;line-height:1.05;letter-spacing:-.03em;margin:4px 0 8px}
 .phead .lead{margin-top:0}
 @media (max-width:760px){.phead h1{font-size:34px}.phead{gap:16px}}
-@media (max-width:480px){.phead h1{font-size:clamp(20px,6.8vw,34px)}}  /* «Interdisciplinariedad» cabe en un teléfono */
+@media (max-width:480px){.phead h1{font-size:clamp(18px,6.2vw,34px)}}  /* «Interdisciplinariedad» cabe en un teléfono */
 .tabs{display:flex;border-bottom:1px solid var(--line);margin-top:28px;overflow-x:auto;scrollbar-width:thin}
 .tab{min-height:50px;padding:0 14px;display:flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none;font-size:16px;border-bottom:3px solid transparent;margin-bottom:-1px}
 .tab small{font:400 11px var(--mono);color:var(--muted)}
@@ -297,7 +297,7 @@ h1,h2,h3,p{margin:0}
 .fused .d{color:var(--muted)}
 .st{font:400 11px var(--mono);display:inline-flex;gap:6px;align-items:center}
 @media (max-width:960px){.fused{grid-template-columns:1fr 1fr}}
-@media (max-width:620px){.fused{grid-template-columns:1fr}}
+@media (max-width:620px){.fused{grid-template-columns:minmax(0,1fr)}.fused article{padding:20px 18px}}
 
 /* ---------- writing ---------- */
 .wlist{border-top:1px solid var(--line);margin-top:28px}
