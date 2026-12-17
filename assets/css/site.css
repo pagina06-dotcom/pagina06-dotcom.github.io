@@ -195,6 +195,7 @@ h1,h2,h3,p{margin:0}
 .phead h1{font-weight:700;font-size:58px;line-height:1.05;letter-spacing:-.03em;margin:4px 0 8px}
 .phead .lead{margin-top:0}
 @media (max-width:760px){.phead h1{font-size:34px}.phead{gap:16px}}
+@media (max-width:480px){.phead h1{font-size:clamp(20px,6.8vw,34px)}}  /* «Interdisciplinariedad» cabe en un teléfono */
 .tabs{display:flex;border-bottom:1px solid var(--line);margin-top:28px;overflow-x:auto;scrollbar-width:thin}
 .tab{min-height:50px;padding:0 14px;display:flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none;font-size:16px;border-bottom:3px solid transparent;margin-bottom:-1px}
 .tab small{font:400 11px var(--mono);color:var(--muted)}
