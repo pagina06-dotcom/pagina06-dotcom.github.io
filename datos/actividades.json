@@ -1,0 +1,375 @@
+{
+ "generado": "2026-12-17",
+ "actividades": [
+  {
+   "kind": [
+    "Seminar",
+    "Seminario"
+   ],
+   "rol": [
+    "Organizer",
+    "Organizador"
+   ],
+   "title": "Constitutional AI: Empirical Evidence for Self-Correcting Governance Systems - By Carlos Arleo",
+   "place": "",
+   "ini": "2026-02-26",
+   "fin": "2026-02-26",
+   "y": 2026,
+   "respaldo": {
+    "cita": "Organiser Tomas Veloz",
+    "fecha": "Thursday 26 February 2026 16:00 - Thursday 26 February 2026 17:00"
+   },
+   "id": "2885c38a53843ef8",
+   "url": "https://clea.research.vub.be/leap-seminar-constitutional-ai",
+   "fuente": "clea.research.vub.be",
+   "fecha": "2026-12-17",
+   "s": "research.wicked",
+   "also": [],
+   "perfil_ia": true
+  },
+  {
+   "kind": [
+    "Workshop",
+    "Taller"
+   ],
+   "rol": [
+    "Speaker",
+    "Expositor"
+   ],
+   "title": "Artificial Life 2025 Workshop: Matter-Information Interplays: Goal-Directedness in Metasystem Transitions",
+   "place": "Kyoto",
+   "ini": "2025-10-06",
+   "fin": "2025-10-06",
+   "y": 2025,
+   "respaldo": {
+    "cita": "Tomas Veloz (VUB-UM6P-UTEM, Belgium-Morocco-Chile)",
+    "fecha": "Monday 6 October 2025"
+   },
+   "id": "c234398cefa1c6f8",
+   "url": "https://clea.research.vub.be/artificial-life-2025-workshop-matter-information-interplays-goal-directedness-in-metasystem",
+   "fuente": "clea.research.vub.be",
+   "fecha": "2026-12-17",
+   "s": "inter.phil",
+   "also": [],
+   "perfil_ia": true
+  },
+  {
+   "kind": [
+    "Seminar",
+    "Seminario"
+   ],
+   "rol": [
+    "Organizer",
+    "Organizador"
+   ],
+   "title": "Rethinking Required: Complex Systems Are a Fundamental Barrier to Human Progress - by Boyan Angelov",
+   "place": "Brussels",
+   "ini": "2025-06-05",
+   "fin": "2025-06-05",
+   "y": 2025,
+   "respaldo": {
+    "cita": "Organiser Tomas Veloz",
+    "fecha": "05/06/2025 - 16:00 - 05/06/2025 - 17:00"
+   },
+   "id": "94af8d457726fd6f",
+   "url": "https://clea.research.vub.be/symp-seminar-rethinking-required-by-boyan-angelov",
+   "fuente": "clea.research.vub.be",
+   "fecha": "2026-12-17",
+   "s": "research.wicked",
+   "also": [],
+   "perfil_ia": true
+  },
+  {
+   "kind": [
+    "Workshop",
+    "Taller"
+   ],
+   "rol": [
+    "Organizer",
+    "Organizador"
+   ],
+   "title": "Workshop on Interdisciplinary Sustainability: Theory, Practice and Experience, Brussels",
+   "place": "USquare campus (VUB, ULB)",
+   "ini": "2025-02-19",
+   "fin": "2025-02-19",
+   "y": 2025,
+   "respaldo": {
+    "cita": "Organiser Organiser Tomas Veloz",
+    "fecha": "19/02/2025"
+   },
+   "id": "65491f8409500d8e",
+   "url": "https://clea.research.vub.be/workshop-on-interdisciplinary-sustainability-theory-practice-and-experience-brussels",
+   "fuente": "clea.research.vub.be",
+   "fecha": "2026-12-17",
+   "s": "cooperation.sust",
+   "also": [
+    "research.found"
+   ],
+   "perfil_ia": true
+  },
+  {
+   "kind": [
+    "Conference",
+    "Congreso"
+   ],
+   "rol": [
+    "Participant",
+    "Participante"
+   ],
+   "title": "Alife 2025",
+   "place": "Kioto",
+   "ini": "2025",
+   "fin": "2025",
+   "y": 2025,
+   "respaldo": {
+    "cita": "hasta su participación en el congreso ALIFE 2025 en Kioto, Veloz González demuestra que la ciencia hoy se construye sin fronteras.",
+    "fecha": "2025"
+   },
+   "id": "62160d89244e0018",
+   "url": "https://www.utem.cl/tomas-veloz-gonzalez-docente-depto-matematica-utem-al-internacionalizarnos-se-generan-mas-oportunidades-para-proyectos-de-investigacion",
+   "fuente": "utem.cl",
+   "fecha": "2026-12-17",
+   "s": "cooperation.acad",
+   "also": [],
+   "perfil_ia": true
+  },
+  {
+   "kind": [
+    "Talk",
+    "Charla"
+   ],
+   "rol": [
+    "Speaker",
+    "Expositor"
+   ],
+   "title": "Can Ecological Communities be Modeled as Autopoietic Reaction Networks?",
+   "place": "",
+   "ini": "2024-01",
+   "fin": "2024-01",
+   "y": 2024,
+   "respaldo": {
+    "cita": "Tomas' plenary talk “Can Ecological Communities be Modeled as Autopoietic Reaction Networks?” introduced the reaction networks modeling framework in the context of community ecology.",
+    "fecha": "January 2024"
+   },
+   "id": "8db94cb8e8cbe572",
+   "url": "https://clea.research.vub.be/review-of-clea-lectures-at-the-universities-of-oxford-and-the-philippines",
+   "fuente": "clea.research.vub.be",
+   "fecha": "2026-12-17",
+   "s": "research.cot",
+   "also": [
+    "cooperation.sust"
+   ],
+   "perfil_ia": true
+  },
+  {
+   "kind": [
+    "Talk",
+    "Charla"
+   ],
+   "rol": [
+    "Speaker",
+    "Expositor"
+   ],
+   "title": "Bridging between Quantum and Living Systems towards Human Cognition and AI",
+   "place": "University of Oxford",
+   "ini": "2024-01",
+   "fin": "2024-01",
+   "y": 2024,
+   "respaldo": {
+    "cita": "In January 2024, CLEA researchers Tomas Veloz and Stefan Leijnen were invited to speak at the conference “Causal Cognition in Humans and Machines” at the University of Oxford.",
+    "fecha": "January 2024"
+   },
+   "id": "c119f5279a2ba304",
+   "url": "https://clea.research.vub.be/review-of-clea-lectures-at-the-universities-of-oxford-and-the-philippines",
+   "fuente": "clea.research.vub.be",
+   "fecha": "2026-12-17",
+   "s": "research.qc",
+   "also": [],
+   "perfil_ia": true
+  },
+  {
+   "kind": [
+    "Workshop",
+    "Taller"
+   ],
+   "rol": [
+    "Organizer",
+    "Organizador"
+   ],
+   "title": "Artificial Intuition: Exploring the Nexus of human creativity and artificial intelligence",
+   "place": "",
+   "ini": "2023-10-16",
+   "fin": "2023-10-16",
+   "y": 2023,
+   "respaldo": {
+    "cita": "Tomas Veloz (Organizer), Systemic Modeling and Applications group/Mathematics Professor, CLEA-VUB, Belgium/UTEM, Chile",
+    "fecha": "16/10/2023"
+   },
+   "id": "4735eed6b10b516e",
+   "url": "https://clea.research.vub.be/artificial-intuition-exploring-the-nexus-of-human-creativity-and-artificial-intelligence",
+   "fuente": "clea.research.vub.be",
+   "fecha": "2026-12-17",
+   "s": "inter.art",
+   "also": [],
+   "perfil_ia": true
+  },
+  {
+   "kind": [
+    "Workshop",
+    "Taller"
+   ],
+   "rol": [
+    "Speaker",
+    "Expositor"
+   ],
+   "title": "Life x Machine Harmony: Engineering Meaningful Communication between Substrates",
+   "place": "Vrije Universiteit Brussel",
+   "ini": "2023-09-08",
+   "fin": "2023-09-08",
+   "y": 2023,
+   "respaldo": {
+    "cita": "Tomas Veloz - Director of Mathematical Modeling, Centre Leo Apostel, VUB",
+    "fecha": "08/09/2023"
+   },
+   "id": "3a51b269f2bf7b44",
+   "url": "https://clea.research.vub.be/workshop-life-x-machine-harmony-engineering-meaningful-communication-between-substrates",
+   "fuente": "clea.research.vub.be",
+   "fecha": "2026-12-17",
+   "s": "inter.phil",
+   "also": [],
+   "perfil_ia": true
+  },
+  {
+   "kind": [
+    "Talk",
+    "Charla"
+   ],
+   "rol": [
+    "Speaker",
+    "Expositor"
+   ],
+   "title": "The cognitive domain of a reaction network and its relation to the evolution of intelligence",
+   "place": "Sapporo (Hokkaido, Japan)",
+   "ini": "2023-07-26",
+   "fin": "2023-07-26",
+   "y": 2023,
+   "respaldo": {
+    "cita": "17:55-18:15 T. Veloz and S. Leijnen. The cognitive domain of a reaction network and its relation to the evolution of intelligence",
+    "fecha": "Wednesday 26 July 2023"
+   },
+   "id": "55e1ac86e7592d05",
+   "url": "https://sites.google.com/unisalento.it/sb-ai-8/home-page",
+   "fuente": "sites.google.com",
+   "fecha": "2026-12-17",
+   "s": "research.cot",
+   "also": [],
+   "perfil_ia": true
+  },
+  {
+   "kind": [
+    "Seminar",
+    "Seminario"
+   ],
+   "rol": [
+    "Speaker",
+    "Expositor"
+   ],
+   "title": "Modelamiento de sistemas ecológicos usando redes de reacciones",
+   "place": "Auditorio “Enrique González Villanueva” del ICB",
+   "ini": "2022-05-05",
+   "fin": "2022-05-05",
+   "y": 2022,
+   "respaldo": {
+    "cita": "Dr. Tomas Veloz (Centre Leo Apostel, Vrije Universiteit Brussel, Bélgica) y la Dra (c). Daniela Flores (Universidad de Chile), titulada: “Modelamiento de sistemas ecológicos usando redes de reacciones“.",
+    "fecha": "5 de mayo de 2022"
+   },
+   "id": "88256fbbdcb8e03c",
+   "url": "https://www.dbvb.utalca.cl/dbvb?p=986",
+   "fuente": "dbvb.utalca.cl",
+   "fecha": "2026-12-17",
+   "s": "research.cot",
+   "also": [
+    "cooperation.sust"
+   ],
+   "perfil_ia": true
+  },
+  {
+   "kind": [
+    "Talk",
+    "Charla"
+   ],
+   "rol": [
+    "Speaker",
+    "Expositor"
+   ],
+   "title": "Introduction to Chemical Organization Theory",
+   "place": "",
+   "ini": "2022-02",
+   "fin": "2022-02",
+   "y": 2022,
+   "respaldo": {
+    "cita": "Introduction to Chemical Organization Theory by Dr. Tomas Veloz (Granada Workshop 2022).",
+    "fecha": "February 2022"
+   },
+   "id": "3b4eef269e7d3253",
+   "url": "https://clea.research.vub.be/research/research-project-the-origins-of-goal-directedness/events",
+   "fuente": "clea.research.vub.be",
+   "fecha": "2026-12-17",
+   "s": "research.cot",
+   "also": [],
+   "perfil_ia": true
+  },
+  {
+   "kind": [
+    "Talk",
+    "Charla"
+   ],
+   "rol": [
+    "Speaker",
+    "Expositor"
+   ],
+   "title": "Modelos cuánticos en el procesamiento de información en ciencias cognitivas",
+   "place": "",
+   "ini": "2017-06-02",
+   "fin": "2017-06-02",
+   "y": 2017,
+   "respaldo": {
+    "cita": "La aplicación de modelos de la física cuántica en investigaciones cognitivas fue el tema de la conferencia que el Dr. Tomas Veloz, investigador de la Universidad Libre de Bruselas, Bélgica, brindó en la UNAJ, el viernes 2 de junio",
+    "fecha": "viernes 2 de junio"
+   },
+   "id": "0ed9823a058b414a",
+   "url": "https://www.unaj.edu.ar/modelos-cuanticos-en-el-procesamiento-de-informacion-en-ciencias-cognitivas",
+   "fuente": "unaj.edu.ar",
+   "fecha": "2026-12-17",
+   "s": "research.qc",
+   "also": [],
+   "perfil_ia": true
+  },
+  {
+   "kind": [
+    "Talk",
+    "Charla"
+   ],
+   "rol": [
+    "Speaker",
+    "Expositor"
+   ],
+   "title": "Toward a Quantum Theory of Cognition: History, Development and Perspectives",
+   "place": "",
+   "ini": "2015-11-09",
+   "fin": "2015-11-09",
+   "y": 2015,
+   "respaldo": {
+    "cita": "Arbeitsgemeinschaft NEURONALE NETZE UND KOGNITIVE SYSTEME 09.11.15, 14:00 Toward a Quantum Theory of Cognition: History, Development and Perspectives Tomas Veloz (University of British Columbia, Canada)",
+    "fecha": "09.11.15"
+   },
+   "id": "d9c4fa35cb33a52d",
+   "url": "https://www.mis.mpg.de/events/2015",
+   "fuente": "mis.mpg.de",
+   "fecha": "2026-12-17",
+   "s": "research.qc",
+   "also": [],
+   "perfil_ia": true
+  }
+ ]
+}
