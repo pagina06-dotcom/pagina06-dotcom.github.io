@@ -46,6 +46,8 @@ flowchart LR
     F --> SJ
     R <--> BM[datos/busquedas.json<br/>memoria de búsquedas]
     R --> TX[datos/textos.json<br/>textos con IA y su respaldo]
+    R --> AC[datos/actividades.json<br/>charlas y eventos de la web]
+    R <--> BW[datos/busqueda_web.json<br/>páginas ya revisadas]
     R --> IN[datos/informe.json<br/>cómo fue la ejecución]
     IN --> SJ
     C --> SJ
@@ -217,6 +219,23 @@ Qué cambió en el contenido en cada actualización y por qué ([0012](decisione
 | `a_mano` | `true` si se apoya en cargos cargados a mano; cambia la etiqueta |
 | `respaldo` | Por idioma, cada frase (`f`) con los datos en que se apoya (`datos`) |
 
+### 3.10 `actividades.json` y `busqueda_web.json`: búsqueda web de actividades
+
+`actividades` es la lista de charlas, talleres y estadías encontradas en la web, la más reciente primero. Ver la [decisión 0014](decisiones/0014-busqueda-web-de-actividades.md). `sitio.js` las lleva sin `respaldo`, sin las de `excluir` y con `a_mano: true` en las que ya están cargadas a mano.
+
+| Campo | Qué es |
+|---|---|
+| `id` | Huella de la página y el título |
+| `title`, `place` | Copiados tal cual de la página (`place` puede ir vacío) |
+| `kind`, `rol` | Tipo y rol de Tomás, `[inglés, español]`, de una lista fija |
+| `ini`, `fin`, `y` | Fechas `AAAA`, `AAAA-MM` o `AAAA-MM-DD`, y año de inicio |
+| `s`, `also` | Subárea principal y, si hay, una de otro perfil, elegidas por la IA entre las de `perfiles.json` (`s` puede ser `null`) |
+| `perfil_ia` | `true` cuando la IA ya eligió el perfil; sin él, `s` viene de `lineas.json` y se vuelve a pedir |
+| `url`, `fuente`, `fecha` | Página original, su dominio y cuándo se encontró |
+| `respaldo` | La frase que lo nombra y el texto de la fecha, tal cual |
+
+`busqueda_web.json` guarda `paginas`: huella de la dirección → `fecha` y resultado (`con actividades`, `sin actividades`, `no es sobre él`, `no se pudo leer`, `repetida`). Solo la huella, porque muchas páginas hablan de otras personas. La página no lo lee.
+
 ## 4. Contenido editable (`contenido/`)
 
 | Archivo | Qué guarda | Campos principales | Origen hoy | Origen previsto |
@@ -224,14 +243,15 @@ Qué cambió en el contenido en cada actualización y por qué ([0012](decisione
 | `perfil.json` | Nombre, título, rol, afiliaciones visibles, biografía, correo, fotos del carrusel | `bio`, `fotos[{src, d, lugar}]` | Escrito a mano a partir del sitio anterior | Biografía con IA (semana 6) |
 | `perfiles.json` | Las áreas de la persona (hasta 3 + la principal) y sus subáreas | `t` título, `r` rol, `sub` resumen, `subs[{id, t, d}]` | A mano | Textos con IA (semana 6) |
 | `proyectos.json` | Proyectos y fondos | `k` tipo, `t`, `o` organización, `y`, `st` estado (`on` vigente, `done` terminado), `s` subárea, `also`, `d` | A mano (ORCID no tiene fondos) | ORCID + búsqueda web (semana 8) |
-| `eventos.json` | Charlas, talleres y residencias | `when`, `y`, `kind`, `title`, `place`, `s`, `also`, `d` | A mano | Búsqueda web (semanas 7–8) |
+| `eventos.json` | Charlas, talleres y residencias | `when`, `y`, `kind`, `title`, `place`, `s`, `also`, `d` | A mano; la búsqueda web agrega las suyas en `datos/actividades.json` | Búsqueda web |
+| `busqueda_web.json` | Configuración de la búsqueda web | `nombres`, `temas`, `en_sitios`, `contexto`, `dominios_excluidos`, `excluir` | A mano | Fijo |
 | `premios.json` | Premios y nombramientos | `y`, `t`, `o`, `ll` | A mano (ORCID no tiene distinciones) | ORCID + búsqueda web |
 | `lugares.json` | Residencias y eventos para el mapa | `n`, `c` ciudad, `ll`, `y`, `k` (`ev` = evento o residencia) | A mano | Búsqueda web |
 | `escritos.json` | Ensayos, revista y videos | `k`, `t`, `y`, `s`, `u` enlace, `d` | A mano | RSS de Medium y API de YouTube (semana 9) |
 | `oportunidades.json` | Sección «Trabaja conmigo» | `t`, `d`, `s` | A mano | Textos con IA |
 | `lineas.json` | Reglas para sugerir la línea de cada obra, líneas confirmadas y obras ocultas | `reglas[[línea, regex, flags]]`, `confirmadas{id: línea}`, `ocultas[id]` | A mano | Decisiones de la persona |
 | `correcciones.json` | Lo que se corrige de las fuentes (ver 5) | ver 5 | A mano | Decisiones de la persona |
-| `ia.json` | Configuración de los textos con IA | `modelos{redactar, verificar}` (en orden de preferencia), `fijados[ids]` (no se generan), `usar_datos_declarados` | A mano |
+| `ia.json` | Configuración de la IA | `modelos{redactar, verificar, web_extraer, web_confirmar}` (en orden de preferencia), `fijados[ids]` (no se generan), `usar_datos_declarados` | A mano |
 | `fuentes.json` | Texto de la página de Fuentes: qué aporta cada fuente y cómo se consulta | `fuentes[{n, st, what, how, id}]`, `pasos`, `reglas_sellos` | A mano | Fijo |
 
 ## 5. Correcciones: corregir sin inventar

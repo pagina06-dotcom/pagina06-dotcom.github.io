@@ -8,6 +8,8 @@ Consulta las fuentes académicas, une los duplicados y escribe:
   datos/cambios.json         informe semanal: qué cambió en el contenido y por qué (historial; ver informe_semanal.py)
   datos/cambios.js           lo mismo, para Mi panel
   datos/citantes.json        quién cita cada obra, para explicar los cambios de citas (no va a la página)
+  datos/actividades.json     charlas, talleres y estadías encontradas en la web (actividades_web.py)
+  datos/busqueda_web.json    memoria de las páginas ya revisadas, solo con una huella de su dirección (no va a la página)
   datos/informe.json         cómo fue esta ejecución: etapas, tiempos, consultas y qué cambió (Mi panel)
   datos/sitio.js             publicaciones, perfil, fuentes e informe + contenido/*.json, listo para la página
 
@@ -16,6 +18,7 @@ Uso:
   python scripts/actualizar.py --rapido   sin la búsqueda de arXiv por título
   python scripts/actualizar.py --sin-red  solo vuelve a armar datos/sitio.js (tras editar contenido/)
   python scripts/actualizar.py --solo-s2  solo reintenta Semantic Scholar (lo usa el flujo si pidió esperar)
+  python scripts/actualizar.py --solo-web  solo busca charlas, talleres y estadías en la web
   python scripts/actualizar.py --aceptar-cambios  publica aunque haya cambios bruscos (tras revisarlos)
 
 Reglas: no se inventa nada. Si una fuente falla se conservan sus datos de la semana anterior;
@@ -23,7 +26,7 @@ si fallan ORCID u OpenAlex (la base de la lista) no se sobrescribe nada.
 Si una cifra cambia de golpe respecto de lo publicado, no se publica: se mantienen los datos anteriores y el
 script termina con el código 3 para que el flujo semanal avise (decisión 0009).
 Las obras que solo trae ORCID se buscan en OpenAlex por DOI o título para recuperar sus citas.
-Variables de entorno opcionales: OPENALEX_API_KEY (recomendada) y CONTACTO_API.
+Variables de entorno opcionales: OPENALEX_API_KEY (recomendada), GEMINI_API_KEY, TAVILY_API_KEY y CONTACTO_API.
 Solo usa la biblioteca estándar de Python 3.10+.
 """
 import argparse
@@ -40,6 +43,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
+import actividades_web
 import informe_semanal as semanal
 import textos_ia
 
@@ -72,6 +76,8 @@ UA = "tveloz-sitio/1.0 (sitio académico; GitHub Actions)" + (f" mailto:{CONTACT
 OPENALEX_KEY = os.environ.get("OPENALEX_API_KEY", "").strip()
 # Clave de Gemini (secreto de GitHub) para los textos redactados con IA. Sin clave se mantienen los publicados.
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+# Clave de Tavily (secreto de GitHub) para la búsqueda web de actividades. Sin clave se mantienen las publicadas.
+TAVILY_KEY = os.environ.get("TAVILY_API_KEY", "").strip()
 HOY = dt.date.today().isoformat()
 
 # Memoria de las búsquedas lentas (datos/busquedas.json): zbMATH tarda unos 7 s por DOI y arXiv pide
@@ -86,11 +92,11 @@ MEMORIA_USO = {}  # fuente -> {"consultadas", "de_memoria"}
 
 
 NOMBRES = {"orcid": "ORCID", "openalex": "OpenAlex", "crossref": "Crossref", "datacite": "DataCite",
-           "s2": "Semantic Scholar", "dblp": "DBLP", "zbmath": "zbMATH Open", "arxiv": "arXiv", "gemini": "Gemini"}
+           "s2": "Semantic Scholar", "dblp": "DBLP", "zbmath": "zbMATH Open", "arxiv": "arXiv", "gemini": "Gemini", "tavily": "Tavily"}
 SERVIDORES = {"pub.orcid.org": "ORCID", "api.openalex.org": "OpenAlex", "api.crossref.org": "Crossref",
               "api.datacite.org": "DataCite", "api.semanticscholar.org": "Semantic Scholar",
               "api.zbmath.org": "zbMATH Open", "export.arxiv.org": "arXiv",
-              "generativelanguage.googleapis.com": "Gemini"}
+              "generativelanguage.googleapis.com": "Gemini", "api.tavily.com": "Tavily"}
 SELLOS = ("crossref", "datacite", "s2", "zbmath", "arxiv", "dblp")
 
 
@@ -1078,6 +1084,52 @@ def escribir_textos(perfil, obras, estado, todos=False):
     return cambian
 
 
+def buscar_actividades(estado):
+    """Búsqueda web de actividades (actividades_web.py). Devuelve las nuevas, para el informe semanal.
+    Si algo falla se mantienen las publicadas: nunca detiene la actualización."""
+    log("Búsqueda web de charlas, talleres y estadías…")
+    t0, nuevas = time.time(), []
+    ruta, ruta_mem = os.path.join(DATOS, "actividades.json"), os.path.join(DATOS, "busqueda_web.json")
+    if not (TAVILY_KEY and GEMINI_KEY):
+        resumen = "sin clave de Tavily o de Gemini: se mantienen las publicadas"
+    else:
+        try:
+            modelos = leer_json(os.path.join(CONTENIDO, "ia.json"), {}).get("modelos", {})
+            previo, mem = leer_json(ruta), (leer_json(ruta_mem) or {}).get("paginas", {})
+            hallazgos, mem, nuevas, resumen = actividades_web.actualizar(
+                HOY, leer_json(os.path.join(CONTENIDO, "busqueda_web.json")), previo, mem,
+                leer_json(os.path.join(CONTENIDO, "lineas.json"), {"reglas": []})["reglas"],
+                (modelos.get("web_extraer") or [], modelos.get("web_confirmar") or []), (TAVILY_KEY, GEMINI_KEY), UA, log,
+                perfiles=leer_json(os.path.join(CONTENIDO, "perfiles.json"), {}).get("perfiles"))
+            if hallazgos != (previo or {}).get("actividades"):
+                escribir_json(ruta, {"generado": HOY, "actividades": hallazgos})
+            antiguo = (dt.date.today() - dt.timedelta(days=365)).isoformat()  # se olvida lo revisado hace más de un año
+            escribir_json(ruta_mem, {
+                "_nota": "Páginas que ya revisó la búsqueda web: huella de la dirección -> fecha y resultado. Solo la huella, "
+                         "porque muchas hablan de otras personas. La usa scripts/actividades_web.py; la página no la lee.",
+                "generado": HOY, "paginas": {k: v for k, v in sorted(mem.items()) if v["fecha"] >= antiguo}})
+            estado["tavily"] = {"estado": "ok", "fecha": HOY, "resultado": len(hallazgos)}
+        except Exception as e:  # noqa: BLE001
+            resumen = f"se mantienen las publicadas ({type(e).__name__}: {e})"
+            estado["tavily"] = {"estado": "error", "fecha": HOY, "resultado": "sin respuesta"}
+        for k, v in actividades_web.consultas.items():
+            CONSULTAS[k] = v
+        if textos_ia.consultas[0]:
+            CONSULTAS["generativelanguage.googleapis.com"] = textos_ia.consultas
+    etapa("Búsqueda web de actividades", t0, resumen)
+    log(f"  {resumen}")
+    return [{"t": a["title"], "y": a["y"], "ini": a["ini"], "kind": a["kind"], "fuente": a["fuente"], "url": a["url"]} for a in nuevas]
+
+
+def solo_web():
+    """--solo-web: busca actividades en la web sin consultar las demás fuentes."""
+    ruta = os.path.join(DATOS, "fuentes.json")
+    fuentes = leer_json(ruta)
+    buscar_actividades(fuentes["estado"])
+    escribir_json(ruta, fuentes)
+    armar_paquete()
+
+
 def solo_textos(todos=False):
     """--solo-textos: reescribe los textos con los datos ya publicados, sin consultar las demás fuentes."""
     ruta = os.path.join(DATOS, "fuentes.json")
@@ -1102,6 +1154,11 @@ def armar_paquete():
     textos = leer_json(os.path.join(DATOS, "textos.json"))
     if textos:  # la página solo necesita el texto y su fecha; el respaldo de cada frase queda en datos/textos.json
         datos["textos"] = {k: {"t": v["t"], "fecha": v["fecha"], "a_mano": bool(v.get("a_mano"))} for k, v in textos["textos"].items()}
+    acts = leer_json(os.path.join(DATOS, "actividades.json"))
+    if acts:  # sin las ocultadas a mano y marcando las que ya están cargadas a mano; el respaldo queda en datos/
+        vis = actividades_web.visibles(acts["actividades"], contenido.get("busqueda_web"))
+        rep = actividades_web.repetidas(vis, (contenido.get("eventos") or {}).get("eventos", []))
+        datos["actividades"] = [{**{k: v for k, v in a.items() if k != "respaldo"}, "a_mano": a["id"] in rep} for a in vis]
     paquete = {"contenido": contenido, "datos": datos}
     with open(os.path.join(DATOS, "sitio.js"), "w", encoding="utf-8") as f:
         f.write("// Generado por scripts/actualizar.py. No editar a mano.\n")
@@ -1125,6 +1182,7 @@ def main():
     ap.add_argument("--solo-s2", action="store_true", help="solo reintenta Semantic Scholar sobre los datos publicados")
     ap.add_argument("--solo-textos", action="store_true", help="solo reescribe los textos con IA que lo necesiten")
     ap.add_argument("--reescribir-textos", action="store_true", help="reescribe todos los textos con IA, aunque sus datos no cambiaran")
+    ap.add_argument("--solo-web", action="store_true", help="solo busca charlas, talleres y estadías en la web")
     ap.add_argument("--aceptar-cambios", action="store_true", help="publica aunque haya cambios bruscos")
     ap.add_argument("--aviso", metavar="RUTA", help="archivo donde dejar el detalle si la actualización se retiene")
     ap.add_argument("--informe", metavar="RUTA", help="archivo donde dejar el informe semanal de cambios (Markdown)")
@@ -1138,6 +1196,9 @@ def main():
         return
     if a.solo_textos:
         solo_textos(a.reescribir_textos)
+        return
+    if a.solo_web:
+        solo_web()
         return
 
     t_inicio = time.time()
@@ -1234,8 +1295,10 @@ def main():
             sys.exit(SALIDA_RETENIDO)
 
     textos_nuevos = escribir_textos(perfil, obras, estado, a.reescribir_textos)
+    actividades_nuevas = buscar_actividades(estado)
     if semana:
         semana["textos"] = textos_nuevos
+        semana["actividades"] = actividades_nuevas
     escribir_json(os.path.join(DATOS, "publicaciones.json"), {"generado": HOY, "obras": obras})
     escribir_json(os.path.join(DATOS, "perfil.json"), perfil)
     escribir_json(os.path.join(DATOS, "fuentes.json"), {"generado": HOY, "estado": estado})

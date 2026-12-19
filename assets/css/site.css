@@ -540,3 +540,11 @@ body.local{padding-bottom:72px}
 .blist li{margin:3px 0}
 .sumgrid .h3{font-size:16px;margin-top:14px}
 @media (max-width:860px){.sumgrid{grid-template-columns:1fr !important}}
+/* actividades encontradas en la web: la lista de Escritos, más compacta */
+.wlist.acts{margin-top:18px}
+.acts .wrow{grid-template-columns:170px 250px 1fr;padding:18px 0}
+.acts .wrow .y{font-size:14px;padding-top:4px}
+.acts .wrow .t{font-size:20px;line-height:1.25}
+.acts .wrow .d{margin-top:4px;font-size:15px}
+.acts .wrow .also{display:flex;flex-wrap:wrap;gap:4px 8px;margin-top:6px;font-size:13px}
+@media (max-width:860px){.acts .wrow{grid-template-columns:1fr;gap:4px}.acts .wrow .t{font-size:18px}}

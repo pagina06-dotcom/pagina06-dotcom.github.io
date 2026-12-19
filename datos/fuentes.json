@@ -61,6 +61,11 @@
    "estado": "ok",
    "fecha": "2026-12-17",
    "resultado": 8
+  },
+  "tavily": {
+   "estado": "ok",
+   "fecha": "2026-12-17",
+   "resultado": 15
   }
  }
 }

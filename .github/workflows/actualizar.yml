@@ -38,6 +38,7 @@ jobs:
           CONTACTO_API: ${{ vars.CONTACTO_API }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
         run: |
           codigo=0
           python scripts/actualizar.py $ACEPTAR $TEXTOS --aviso "$RUNNER_TEMP/aviso.md" --informe "$RUNNER_TEMP/informe.md" || codigo=$?
