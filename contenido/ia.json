@@ -1,9 +1,11 @@
 {
-  "_nota": "Configuración de los textos con IA (decisión 0008). modelos: se prueban en orden. fijados: ids de textos que no se generan y muestran lo cargado a mano (rol, bio, area.cooperation, area.inter, linea.cot, linea.qc, linea.wicked, linea.found). usar_datos_declarados: si es true, la biografía usa también los cargos de contenido/perfil.json, que no están en ORCID, y su etiqueta lo dice.",
-  "actualizado": "2026-12-16",
+  "_nota": "Configuración de la IA (decisiones 0008, 0013 y 0014). modelos: se prueban en orden; redactar y verificar son para los textos, web_extraer y web_confirmar para la búsqueda web de actividades. fijados: ids de textos que no se generan y muestran lo cargado a mano (rol, bio, area.cooperation, area.inter, linea.cot, linea.qc, linea.wicked, linea.found). usar_datos_declarados: si es true, la biografía usa también los cargos de contenido/perfil.json, que no están en ORCID, y su etiqueta lo dice.",
+  "actualizado": "2026-12-17",
   "modelos": {
     "redactar": ["gemini-3.8-flash", "gemini-3.6-flash"],
-    "verificar": ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+    "verificar": ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
+    "web_extraer": ["gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
+    "web_confirmar": ["gemini-3.8-flash", "gemini-3.6-flash"]
   },
   "fijados": [],
   "usar_datos_declarados": true

@@ -109,14 +109,27 @@
       "n": "Gemini",
       "st": "ok",
       "what": [
-        "Writes the biography and the texts of the areas and research lines, in English and Spanish.",
-        "Redacta la biografía y los textos de las áreas y líneas de investigación, en español e inglés."
+        "Writes the biography and the texts of the areas and research lines, in English and Spanish, and reads the pages found by the web search.",
+        "Redacta la biografía y los textos de las áreas y líneas de investigación, en español e inglés, y lee las páginas que encuentra la búsqueda web."
       ],
       "how": [
-        "Google's AI. It only receives data from ORCID and OpenAlex and, for the biography, the positions entered by hand; each sentence is checked against that data before publishing, and a text is rewritten only when its data change.",
-        "IA de Google. Solo recibe datos de ORCID y OpenAlex y, para la biografía, los cargos cargados a mano; cada frase se comprueba con esos datos antes de publicarse, y un texto se reescribe solo cuando cambian sus datos."
+        "Google's AI. For the texts it only receives data from ORCID and OpenAlex and, for the biography, the positions entered by hand; each sentence is checked against that data before publishing, and a text is rewritten only when its data change.",
+        "IA de Google. Para los textos solo recibe datos de ORCID y OpenAlex y, para la biografía, los cargos cargados a mano; cada frase se comprueba con esos datos antes de publicarse, y un texto se reescribe solo cuando cambian sus datos."
       ],
       "id": "gemini"
+    },
+    {
+      "n": "Tavily",
+      "st": "ok",
+      "what": [
+        "Talks, workshops, seminars and research stays that are not in any academic database.",
+        "Charlas, talleres, seminarios y estadías de investigación que no están en ninguna base académica."
+      ],
+      "how": [
+        "Web search API, about 30 searches a week, used only to find pages. The data are taken from the original page: the AI copies the title, date and place word for word, the code checks that they are on the page, and a second model confirms the activity. Social networks and academic profiles are excluded; anything doubtful is not published.",
+        "API de búsqueda web, unas 30 búsquedas por semana, solo para encontrar páginas. Los datos se toman de la página original: la IA copia el título, la fecha y el lugar tal como están, el código comprueba que estén en la página y un segundo modelo confirma la actividad. Se excluyen redes sociales y perfiles académicos; lo dudoso no se publica."
+      ],
+      "id": "tavily"
     },
     {
       "n": "Medium · YouTube",

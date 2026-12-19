@@ -155,6 +155,13 @@ class Otros(Base):
         self.assertFalse(s.hay_cambios(x))
         self.assertIn("Sin cambios desde el 2026-12-14", s.a_markdown(x))
 
+    def test_actividades_encontradas_en_la_web(self):
+        x = self.informe([obra(1)], [obra(1)])
+        x["actividades"] = [{"t": "Artificial Intuition", "y": 2023, "ini": "2023-10-16", "kind": ["Workshop", "Taller"],
+                             "fuente": "clea.research.vub.be", "url": "https://clea.research.vub.be/x"}]
+        self.assertTrue(s.hay_cambios(x))
+        self.assertIn("- Artificial Intuition (2023-10-16, taller). Fuente: clea.research.vub.be", s.a_markdown(x))
+
     def test_primera_ejecucion(self):
         self.assertIsNone(s.construir("2026-12-21", [], [obra(1)], None, perfil(), {}, {}, TOMAS, None))
 

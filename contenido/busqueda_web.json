@@ -1,0 +1,13 @@
+{
+  "_nota": "Búsqueda web de charlas, talleres y estadías (decisiones 0008 y 0014). nombres y temas: se combinan para armar las consultas; en_sitios: dominios donde se busca solo el nombre. contexto: palabras que distinguen a Tomás de otras personas con el mismo nombre (una página necesita al menos dos). dominios_excluidos: no se consultan. excluir: direcciones de páginas o ids de actividades (datos/actividades.json) que no deben mostrarse.",
+  "actualizado": "2026-12-17",
+  "nombres": ["\"Tomas Veloz\"", "\"Tomás Veloz\""],
+  "temas": [
+    ["seminar talk", "workshop speaker", "conference invited speaker", "chemical organization theory talk", "quantum cognition workshop", "goal-directedness workshop", "Center Leo Apostel event", "artificial life conference", "visiting researcher residency", "summer school lecturer", "Quantum Structures IQSA conference", "complex systems seminar", "sustainability workshop", "artificial intelligence creativity workshop"],
+    ["charla", "seminario", "taller", "conferencia", "congreso expositor", "UTEM seminario", "DICTA fundación evento", "IFICC complejidad charla", "cognición cuántica conferencia", "estadía de investigación", "coloquio matemáticas", "escuela de verano complejidad"]
+  ],
+  "en_sitios": ["clea.research.vub.be", "utem.cl", "dicta.cl", "vub.be", "um6p.ma", "uc.cl", "uchile.cl"],
+  "contexto": ["vub", "vrije universiteit brussel", "clea", "leo apostel", "brussels", "bruselas", "utem", "universidad tecnologica metropolitana", "dicta", "ificc", "um6p", "british columbia", "chemical organization", "organizaciones quimicas", "organizacion quimica", "quantum cognition", "cognicion cuantica", "quantum", "cuantica", "cuantico", "reaction network", "goal-directedness", "interdisciplinar", "complex systems", "complexity", "complejidad", "metasystem"],
+  "dominios_excluidos": ["linkedin.com", "facebook.com", "instagram.com", "x.com", "twitter.com", "tiktok.com", "youtube.com", "youtu.be", "researchgate.net", "academia.edu", "scholar.google.com", "scopus.com", "webofscience.com", "orcid.org", "openalex.org", "semanticscholar.org", "dblp.org", "arxiv.org", "doi.org", "springer.com", "sciencedirect.com", "mdpi.com", "wiley.com", "frontiersin.org", "plos.org", "nature.com", "nih.gov", "tandfonline.com", "philpapers.org", "worldscientific.com", "amazon.com", "goodreads.com", "rocketreach.co", "zoominfo.com", "outlook.com", "github.io", "medium.com", "substack.com", "spotify.com", "scholar.google.*"],
+  "excluir": []
+}

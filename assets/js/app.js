@@ -55,7 +55,13 @@ const T = {
   onlyOrcid: ['Only in ORCID', 'Solo en ORCID'], noLine: ['No line', 'Sin línea'], cites: ['citations', 'citas'], fix: ['Official journal according to Crossref:', 'Revista oficial según Crossref:'],
   noRes: ['No publications match these filters.', 'Ninguna publicación coincide con estos filtros.'], etal: ['et al.', 'et al.'],
   'talks.sub': ['Invited talks, workshops, seminars and conferences.', 'Charlas invitadas, talleres, seminarios y congresos.'],
-  'talks.note': ['Talks come from the backup form until ORCID has them. The image is taken from the linked page (its preview image or the video thumbnail), always with credit. If there is no image, the profile illustration is used.', 'Las charlas vienen del formulario de respaldo hasta que estén en ORCID. La imagen se toma de la página enlazada (su vista previa o la miniatura del video), siempre con crédito. Si no hay imagen, se usa la ilustración del perfil.'],
+  'talks.note': ['The cards above were entered by hand. For them, the image is taken from the linked page (its preview image or the video thumbnail), always with credit; if there is none, the profile illustration is used.', 'Las tarjetas de arriba se cargaron a mano. En ellas, la imagen se toma de la página enlazada (su vista previa o la miniatura del video), siempre con crédito; si no hay, se usa la ilustración del perfil.'],
+  webT: ['Found on the web', 'Encontradas en la web'],
+  webSub: ['Every week a web search looks for pages that mention his talks, workshops and research stays. The title, date and place are copied from the original page and checked against it; anything doubtful is not published.', 'Cada semana una búsqueda web encuentra páginas que mencionan sus charlas, talleres y estadías. El título, la fecha y el lugar se copian de la página original y se comprueban con ella; lo dudoso no se publica.'],
+  webTx: ['Found on the web · data extracted with AI', 'Encontrado en la web · datos extraídos con IA'],
+  webSrc: ['Found on the web · data extracted with AI · source: {d} · {f}', 'Encontrado en la web · datos extraídos con IA · fuente: {d} · {f}'],
+  webNone: ['No activities found on the web yet.', 'Aún no se han encontrado actividades en la web.'],
+  chAct: ['Talks, workshops and stays found on the web', 'Charlas, talleres y estadías encontradas en la web'],
   'journey.sub': ['Where he was and what he did, year by year.', 'Dónde estuvo y qué hizo, año por año.'],
   play: ['▶ Play', '▶ Reproducir'], pause: ['❚❚ Pause', '❚❚ Pausa'], playing: ['Playing', 'Reproduciendo'], paused: ['Paused', 'En pausa'], of: ['of', 'de'],
   prevY: ['Previous year', 'Año anterior'], nextY: ['Next year', 'Año siguiente'],
@@ -206,7 +212,7 @@ const txt = (id, man) => L(TX(id) ? TX(id).t : man);
 const MT = (id, html) => TX(id) ? html : M(html);
 const aiLbl = id => t(TX(id).a_mano ? 'aiTxD' : 'aiTx');
 const provT = (id, f) => TX(id) ? prov(true, aiLbl(id), TX(id).fecha) : prov(false, t('manual'), f);
-const PAG_MANUAL = ['talks', 'projects', 'writing', 'work'];  // páginas hechas solo de contenido a mano
+const PAG_MANUAL = ['projects', 'writing', 'work'];  // páginas hechas solo de contenido a mano
 
 /* ---------- datos ---------- */
 const PROF = C.perfiles.perfiles;
@@ -235,6 +241,15 @@ const manNombre = (k, x) => L(k === 'ev' ? x.title : k === 'lu' ? x.n : x.t);
 const MAN = Object.fromEntries(Object.entries(MAN_RAW).map(([k, xs]) => [k, SOLO_AUTO ? [] : (xs || []).filter(x => !MAN_FALTA[k](x).some(Boolean))]));
 const MAN_OCULTOS = Object.entries(MAN_RAW).flatMap(([k, xs]) => (xs || []).map(x => ({ k, x, falta: MAN_FALTA[k](x).filter(Boolean) })).filter(o => o.falta.length));
 const MAN_SIN_LL = [...MAN.lu.map(x => ({ k: 'lu', x })), ...MAN.aw.map(x => ({ k: 'aw', x }))].filter(o => !okLL(o.x.ll));
+/* Charlas, talleres y estadías encontradas en la web (ADR 0014). Las que ya están cargadas a mano (a_mano) se muestran
+   solo en «Solo automático», para ver qué encontraría la búsqueda por sí sola. */
+const WEB = (DD.actividades || []).filter(a => SOLO_AUTO || !a.a_mano);
+const fRango = (a, b) => {
+  const f = s => s.length === 10 ? fd(s) : s.length === 7 ? `${MES[lang][+s.slice(5, 7) - 1]} ${s.slice(0, 4)}` : s;
+  if (!b || a === b) return f(a);
+  if (a.length === 10 && b.length === 10 && a.slice(0, 7) === b.slice(0, 7)) return `${+a.slice(8)}–${f(b)}`;
+  return `${f(a)} – ${f(b)}`;
+};
 const ITEMS = [
   ...MAN.ev.map(x => ({ ...x, typ: 'ev' })),
   ...MAN.pr.map(x => ({ ...x, typ: 'pr' })),
@@ -245,7 +260,7 @@ const subOf = s => (PROF[profOf(s)].subs || []).find(x => x.id === s.split('.')[
 const subName = s => L(subOf(s)?.t) || s;
 const subHref = s => profOf(s) === 'research' ? `#home/line-${s.split('.')[1]}` : `#area-${s.replace('.', '/')}`;
 const inSub = (it, s) => it.s === s || (it.also || []).includes(s);
-const inProf = (it, k) => [it.s, ...(it.also || [])].some(s => profOf(s) === k);
+const inProf = (it, k) => [it.s, ...(it.also || [])].filter(Boolean).some(s => profOf(s) === k);
 const domain = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 const TYPES = { article: ['Article', 'Artículo'], 'conference-paper': ['Conference paper', 'Ponencia'], preprint: ['Preprint', 'Preprint'], 'book-chapter': ['Book chapter', 'Capítulo de libro'], book: ['Book', 'Libro'], editorial: ['Editorial', 'Editorial'], dissertation: ['Thesis', 'Tesis'], review: ['Review', 'Revisión'], other: ['Other', 'Otro'] };
 const tyName = k => L(TYPES[k] || [k, k]);
@@ -326,7 +341,8 @@ function home(line) {
   const P = C.perfil, st = DD.perfil.stats, photos = P.fotos;
   const latest = VIS.slice(0, 4);
   const others = PK.filter(k => k !== 'research');
-  const upnext = [...MAN.ev].sort((a, b) => (anio(b.y) || 0) - (anio(a.y) || 0)).slice(0, 3);
+  const upnext = [...MAN.ev.map(e => ({ e, k: String(anio(e.y) || '') })), ...WEB.map(w => ({ w, k: w.ini }))].sort((a, b) => b.k.localeCompare(a.k)).slice(0, 3);
+  const upProv = [upnext.some(x => x.e) && prov(false, t('manual'), C.eventos.actualizado), upnext.some(x => x.w) && prov(true, t('webTx'), (DD.fuentes.estado.tavily || {}).fecha)].filter(Boolean).join(' ');
   return `${MT('rol', `<div class="wrap">
   <section class="hero">
     <div class="hero-txt">
@@ -363,8 +379,8 @@ function home(line) {
   <section class="sec" id="lines"><div class="sec-h" style="margin-bottom:4px"><h2 class="h2">${t('lines')}</h2>${prov(true, t('autoAssign'))}</div>
     <p class="muted" style="font-size:14.5px;margin-bottom:16px">${t('linesSub')}</p>
     ${linesList(line)}${line ? linePanel(line) : ''}</section>
-  ${M(`<section class="sec"><div class="sec-h"><h2 class="h2">${t('upnext')}</h2>${prov(false, t('manual'), C.eventos.actualizado)}</div>
-    <div class="upnext">${upnext.map(e => `<article style="--pc:${pc(profOf(e.s))}"><div class="eyebrow" style="font-size:11px;color:var(--muted)">${av(profOf(e.s), 22)}${esc(L(e.kind))}</div><div class="t">${esc(e.title)}</div><div class="m">${esc(e.when)} · ${esc(e.place)}</div></article>`).join('')}</div></section>`)}
+  ${upnext.length ? `<section class="sec"><div class="sec-h"><h2 class="h2">${t('upnext')}</h2><span>${upProv}</span></div>
+    <div class="upnext">${upnext.map(({ e, w }) => w ? webUp(w) : `<article style="--pc:${pc(profOf(e.s))}"><div class="eyebrow" style="font-size:11px;color:var(--muted)">${av(profOf(e.s), 22)}${esc(L(e.kind))}</div><div class="t">${esc(e.title)}</div><div class="m">${esc(e.when)} · ${esc(e.place)}</div></article>`).join('')}</div></section>` : ''}
   </div>`;
 }
 function aboutEditor() {
@@ -537,20 +553,34 @@ function pubRow(w) {
 
 /* ---------- charlas, proyectos, escritos ---------- */
 const PF = { talks: '', projects: '' };
-function profChips(page, list) {
-  const ks = PK.filter(k => k !== 'free' || list.some(it => profOf(it.s) === 'free'));
-  return `<div class="pchips" role="group">${[['', t('allM'), list.length], ...ks.map(k => [k, L(PROF[k].t), list.filter(it => profOf(it.s) === k).length])]
+function profChips(page, list, total) {  // total: si hay elementos sin área, que solo cuentan en «Todos»
+  const ks = PK.filter(k => k !== 'free' || list.some(it => inProf(it, 'free')));
+  return `<div class="pchips" role="group">${[['', t('allM'), total ?? list.length], ...ks.map(k => [k, L(PROF[k].t), list.filter(it => inProf(it, k)).length])]
     .map(([k, n, c]) => `<button type="button" class="pchip" data-pf="${page}:${k}" aria-pressed="${PF[page] === k}">${k ? av(k, 22) : ''}${esc(n)} <small>${c}</small></button>`).join('')}</div>`;
+}
+const webHref = w => urlSegura(w.url);
+const webUp = w => `<article style="--pc:${w.s ? pc(profOf(w.s)) : 'var(--line)'}"><div class="eyebrow" style="font-size:11px;color:var(--muted)">${w.s ? av(profOf(w.s), 22) : ''}${esc(L(w.kind))} · ${esc(L(w.rol))}</div><div class="t">${webHref(w) ? `<a href="${esc(webHref(w))}" target="_blank" rel="noopener" style="text-decoration:none">${esc(w.title)} ↗</a>` : esc(w.title)}</div><div class="m">${esc(fRango(w.ini, w.fin))}${w.place ? ' · ' + esc(w.place) : ''}</div><div class="m" style="font-size:12px;margin-top:4px">${esc(t('webSrc', { d: w.fuente, f: fd(w.fecha) }))}</div></article>`;
+function webList(xs) {
+  if (!xs.length) return `<p class="note">${t('webNone')}</p>`;
+  return `<div class="wlist acts">${xs.map(w => `<div class="wrow"><div class="y">${esc(fRango(w.ini, w.fin))}</div>
+    <div><div class="k">${esc(L(w.kind))} · ${esc(L(w.rol))}</div>${w.s ? tag(w.s) : ''}${alsoTags(w)}</div>
+    <div>${webHref(w) ? `<a class="t" href="${esc(webHref(w))}" target="_blank" rel="noopener">${esc(w.title)} ↗</a>` : `<span class="t">${esc(w.title)}</span>`}
+    ${w.place ? `<p class="d">${esc(w.place)}</p>` : ''}<div class="u">${esc(t('webSrc', { d: w.fuente, f: fd(w.fecha) }))}</div></div></div>`).join('')}</div>`;
 }
 function talksPage() {
   const list = ITEMS.filter(it => it.typ === 'ev').sort((a, b) => b.y - a.y);
-  const vis = list.filter(it => !PF.talks || profOf(it.s) === PF.talks);
-  return `<div class="wrap page">${pageHead(t('nav.talks'), t('talks.sub'), prov(false, t('manual'), C.eventos.actualizado))}${profChips('talks', list)}
-    <div class="cards">${vis.map(itemCard).join('')}</div><p class="note">${t('talks.note')}</p></div>`;
+  const vis = list.filter(it => !PF.talks || inProf(it, PF.talks));
+  const web = WEB.filter(w => !PF.talks || inProf(w, PF.talks));
+  const tav = DD.fuentes.estado.tavily;
+  const provs = [list.length && prov(false, t('manual'), C.eventos.actualizado), tav && prov(true, t('webTx'), tav.fecha)].filter(Boolean).join(' ');
+  return `<div class="wrap page">${pageHead(t('nav.talks'), t('talks.sub'), provs)}${profChips('talks', [...list, ...WEB], list.length + WEB.length)}
+    ${vis.length ? `<div class="cards">${vis.map(itemCard).join('')}</div><p class="note">${t('talks.note')}</p>` : ''}
+    <section class="sec"><div class="sec-h" style="margin-bottom:4px"><h2 class="h2">${t('webT')}</h2>${tav ? prov(true, t('webTx'), tav.fecha) : ''}</div>
+    <p class="muted" style="font-size:14.5px;max-width:760px">${t('webSub')}</p>${webList(web)}</section></div>`;
 }
 function projectsPage() {
   const list = ITEMS.filter(it => it.typ === 'pr');
-  const vis = list.filter(it => !PF.projects || profOf(it.s) === PF.projects);
+  const vis = list.filter(it => !PF.projects || inProf(it, PF.projects));
   return `<div class="wrap page">${pageHead(t('nav.projects'), t('proj.sub'), prov(false, t('manual'), C.proyectos.actualizado, 'ORCID Funding = 0'))}${profChips('projects', list)}
     <div class="fused">${vis.map(it => `<article style="--pc:${pc(profOf(it.s))}"><div class="top" style="display:flex;justify-content:space-between;gap:10px;font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)"><span>${esc(L(it.k))}</span><span class="st" style="color:var(--ink)"><span class="sq-i ${it.st === 'on' ? 'ok' : ''}"></span>${t(it.st === 'on' ? 'on' : 'done')}</span></div>
       <div class="t">${esc(it.t)}</div><div class="o">${esc(it.o)} · <span class="mono">${esc(L(it.y))}</span></div><p class="d">${esc(L(it.d))}</p>
@@ -854,6 +884,7 @@ function cambiosSemana(x) {
       + o.perdidas.map(c => `<div class="m">− ${t('chCitL')}: ${esc(c.t || '—')}${anio(c)}. ${esc(L(c.porque))}</div>`).join('') + mas(o.n_perdidas, o.perdidas)))
     + sinC + sec('chPath', 0, x.trayectoria.map(p => esc(L(p))))
     + sec('chTxt', 1, (x.textos || []).map(o => `<b>${esc(L(o.n))}</b>${por(o.porque)}<div class="m">«${esc(L(o.t))}»</div>`))
+    + sec('chAct', 1, (x.actividades || []).map(o => `${urlSegura(o.url) ? `<a href="${esc(urlSegura(o.url))}" target="_blank" rel="noopener">${esc(o.t)}</a>` : esc(o.t)} <span class="muted">· ${esc(fRango(o.ini))} · ${esc(L(o.kind))}</span><div class="m">${esc(o.fuente)}</div>`))
     + sec('bSeals', 0, Object.entries(x.sellos).map(([k, [a, b]]) => `${esc(VS[k] || k)}: ${de(a, b)}`));
   return `<p class="muted" style="font-size:14px">${t('chSince', { d: fd(x.desde) })}${x.reconstruido ? ` · ${t('chRebuilt')}` : ''}</p>${html || `<p>${t('chZero')}</p>`}`;
 }
