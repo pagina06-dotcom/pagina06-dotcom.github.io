@@ -1,14 +1,50 @@
 {
  "_nota": "Páginas que ya revisó la búsqueda web: huella de la dirección -> fecha y resultado. Solo la huella, porque muchas hablan de otras personas. La usa scripts/actividades_web.py; la página no la lee.",
- "generado": "2026-12-17",
+ "generado": "2026-12-21",
  "paginas": {
   "035fc9d719644f02": {
    "fecha": "2026-12-17",
    "r": "con actividades"
   },
+  "037046ec312d76c9": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "04707da832c28f20": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
+  "078767d4d68b15f3": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
+  "0a495eb73353c1f9": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
   "0b266cfc969a6bca": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
+  },
+  "0b34c4ebffdeff7c": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "0bd76c64490e329f": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
+  "0bec49737b0ac681": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "0c706997d7b044ed": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "0d7402a9a04eb968": {
+   "fecha": "2026-12-21",
+   "r": "repetida"
   },
   "0ddd26939166eee0": {
    "fecha": "2026-12-17",
@@ -17,6 +53,10 @@
   "0dfded4674c06306": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
+  },
+  "0ed81fb2bd78f3ac": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
   },
   "0f85b93a071476d9": {
    "fecha": "2026-12-17",
@@ -34,6 +74,18 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "135026961fe8b2ee": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "138851d1de9b8508": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "1435d43e992e6bd4": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
   "147cfff5d5181974": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
@@ -41,6 +93,10 @@
   "160cb14ba1650929": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
+  },
+  "168bf658f1bab09d": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
   },
   "16c164cb09623210": {
    "fecha": "2026-12-17",
@@ -50,6 +106,10 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "18d53cc765b0a7d7": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
   "1a02f2a8d1cc103b": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
@@ -58,8 +118,40 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "1aad8a7ba584bd05": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "1b205f283945c34f": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "1b601be41d3e2123": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
   "1be366ec4089d585": {
    "fecha": "2026-12-17",
+   "r": "no se pudo leer"
+  },
+  "1c5bbb61dd3cff6f": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "1c608606cf20f92d": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
+  "1e09dfc5f4198ac1": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "1e65929c8c41cc3a": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "1ecdf92dcaded37f": {
+   "fecha": "2026-12-21",
    "r": "no se pudo leer"
   },
   "1f0e5a366a235bf3": {
@@ -70,13 +162,29 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "2011a3082d30346d": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
   "21767e491404de60": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
   },
+  "22e21ef3a6d5c392": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "22fb67cede40a545": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
   "244805cfbb721c4e": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
+  },
+  "2575d27930773a2e": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
   },
   "26588a079e5813bf": {
    "fecha": "2026-12-17",
@@ -86,9 +194,21 @@
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
   },
+  "27e392b1f6d0a15a": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
   "2b80064e028110f1": {
    "fecha": "2026-12-17",
    "r": "no es sobre él"
+  },
+  "2c730aed7a64884d": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "2cf44da11319b93e": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
   },
   "2d540e156cae6f8c": {
    "fecha": "2026-12-17",
@@ -98,6 +218,10 @@
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
   },
+  "2e2f6f6b500bc11e": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
   "2e37cb75b6b321ba": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
@@ -106,8 +230,16 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "3350861ee0e5b5d4": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
   "35300f583aa7bb86": {
    "fecha": "2026-12-17",
+   "r": "no es sobre él"
+  },
+  "365a4d01a8203896": {
+   "fecha": "2026-12-21",
    "r": "no es sobre él"
   },
   "373544eed21afbc2": {
@@ -118,8 +250,24 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "3bddebd2f7460246": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "3e3ba9d6866ecafe": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "3fa9f13b6f1ffec5": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
   "409d5727fb2a5b63": {
    "fecha": "2026-12-17",
+   "r": "no se pudo leer"
+  },
+  "421dd1334dcffc11": {
+   "fecha": "2026-12-21",
    "r": "no se pudo leer"
   },
   "43ced79710e10648": {
@@ -138,32 +286,84 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "4af51fdeb32521a5": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "4b06a42ff82e7df4": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
   "4ba285046c1be01c": {
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "4f903353bd80eb15": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "4ff0cfce86ddd17b": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
   "500c35ea82bf627f": {
    "fecha": "2026-12-17",
+   "r": "no es sobre él"
+  },
+  "5028d6c67f9e4196": {
+   "fecha": "2026-12-21",
    "r": "no es sobre él"
   },
   "5247ac19ced2aa1c": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
   },
+  "52b04ed538e83cc5": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
   "536e973153ce096b": {
    "fecha": "2026-12-17",
    "r": "con actividades"
+  },
+  "559eba1c1ae745c1": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
   },
   "55c161eca32fbc1f": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
   },
+  "573eed8c252de069": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
   "57e58e409dfcef4f": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
   },
+  "58b18e2f90bbb8b5": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "58fe095d3c622b53": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
   "595eacd3f42a4367": {
    "fecha": "2026-12-17",
+   "r": "no es sobre él"
+  },
+  "5a1de46b2297d20d": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "5af0fa96fe94cb27": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "5b2bead577e349ae": {
+   "fecha": "2026-12-21",
    "r": "no es sobre él"
   },
   "5bdc6061ffb20f3a": {
@@ -182,8 +382,20 @@
    "fecha": "2026-12-17",
    "r": "con actividades"
   },
+  "5e584f09756c9497": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "5ee1a1a63869010d": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
   "5fd86d0ed2c343fc": {
    "fecha": "2026-12-17",
+   "r": "no se pudo leer"
+  },
+  "6217b28d52faec89": {
+   "fecha": "2026-12-21",
    "r": "no se pudo leer"
   },
   "6249fd298f1972d8": {
@@ -194,6 +406,22 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "634c247422a2ac03": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "63a9d3b32d866aa1": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
+  "64031a954c0a4b1e": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "6469609c88bf903c": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
   "6485e47e5257ca0d": {
    "fecha": "2026-12-17",
    "r": "no es sobre él"
@@ -202,8 +430,16 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "677e0b39d66cd3a7": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
   "68b31ad143bea76e": {
    "fecha": "2026-12-17",
+   "r": "no es sobre él"
+  },
+  "6ad8b6003c227fd2": {
+   "fecha": "2026-12-21",
    "r": "no es sobre él"
   },
   "6b3a1395e71f777f": {
@@ -213,6 +449,10 @@
   "6b53e8c4e8d93730": {
    "fecha": "2026-12-17",
    "r": "repetida"
+  },
+  "6b714d59a67b68c5": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
   },
   "6cd5cfec3ab43230": {
    "fecha": "2026-12-17",
@@ -226,9 +466,25 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "73358ebada673de6": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "75822e8dd321b8f0": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
   "76d65512aeb3b8c9": {
    "fecha": "2026-12-17",
    "r": "con actividades"
+  },
+  "77f7e05a65c2f528": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "7a3282888fd5ccea": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
   },
   "7c41186f37ef0032": {
    "fecha": "2026-12-17",
@@ -237,6 +493,10 @@
   "7d1a342bd298d979": {
    "fecha": "2026-12-17",
    "r": "no es sobre él"
+  },
+  "7e83389f019862f6": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
   },
   "7feb6873f9e602d0": {
    "fecha": "2026-12-17",
@@ -254,8 +514,20 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "83a5bead2207e19d": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
   "874a26656427adb4": {
    "fecha": "2026-12-17",
+   "r": "no se pudo leer"
+  },
+  "87c8834837d172e1": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "89d322d57e8f2c33": {
+   "fecha": "2026-12-21",
    "r": "no se pudo leer"
   },
   "8b12b6629e6040d7": {
@@ -266,13 +538,37 @@
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
   },
+  "8f0c82045a6ee5f6": {
+   "fecha": "2026-12-21",
+   "r": "repetida"
+  },
   "901fa662d82c4172": {
    "fecha": "2026-12-17",
+   "r": "no es sobre él"
+  },
+  "932167670240a3f9": {
+   "fecha": "2026-12-21",
    "r": "no es sobre él"
   },
   "9353cd8372479469": {
    "fecha": "2026-12-17",
    "r": "no es sobre él"
+  },
+  "93a1e041d7fc5fc7": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "93bbb88b4141506a": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
+  "93f53cb9656e0a96": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "953dc350ea4cee6d": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
   },
   "9697137e63211f77": {
    "fecha": "2026-12-17",
@@ -282,9 +578,17 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "991300c3a0c0434f": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
   "9951204689d51780": {
    "fecha": "2026-12-17",
    "r": "no es sobre él"
+  },
+  "996738b3262fe8ab": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
   },
   "9b9e87aee9782e1f": {
    "fecha": "2026-12-17",
@@ -298,24 +602,80 @@
    "fecha": "2026-12-17",
    "r": "con actividades"
   },
+  "9f0c18b6c7355134": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
   "9fed517a677931c5": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
   },
+  "9ff82c2c18c30b0f": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
+  "a3e2147472953875": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
   "a5897b30779d9f4b": {
    "fecha": "2026-12-17",
+   "r": "no se pudo leer"
+  },
+  "a68fd709a25f180b": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
+  "a81bc8202c03bede": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "a8dc1f1f87b9ccb1": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "a95ef77328803645": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "aa0cd3406bc37d36": {
+   "fecha": "2026-12-21",
    "r": "no se pudo leer"
   },
   "aa8a5dda957ae778": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
   },
+  "aab0cbc122cb4c0f": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "ab59311a67f953da": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "aca0b3385bb39ee8": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "ada776523ed1f9aa": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
   "ae489e307075d4df": {
    "fecha": "2026-12-17",
    "r": "con actividades"
   },
+  "aebcb6760066cfda": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
   "afbf0a5bda7f78ab": {
    "fecha": "2026-12-17",
+   "r": "no se pudo leer"
+  },
+  "b06648fc0d839545": {
+   "fecha": "2026-12-21",
    "r": "no se pudo leer"
   },
   "b0885c9aaa00b0df": {
@@ -325,6 +685,18 @@
   "b1b80fa760296c36": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
+  },
+  "b294caec2801b9b0": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "b31953d406382151": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "b52bf4bc0bdc2f61": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
   },
   "b564d46ef3354fae": {
    "fecha": "2026-12-17",
@@ -346,6 +718,14 @@
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
   },
+  "b99144604b197404": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "bf01342d9d463a73": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
   "bf297deeff0aae7a": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
@@ -353,6 +733,18 @@
   "bf3f209dac2a0ba5": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
+  },
+  "bfb04af795071bd8": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
+  "bfe9959222438d16": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "c3a483a268bb8ff6": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
   },
   "c3a7650f9118fa41": {
    "fecha": "2026-12-17",
@@ -370,12 +762,24 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "c6d882419a23c1f9": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
+  "c6dcabd62771871b": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
   "c787ef9f1adc705a": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
   },
   "c7cb7cd344cec25f": {
    "fecha": "2026-12-17",
+   "r": "no es sobre él"
+  },
+  "c8f8b5f3bb5be1de": {
+   "fecha": "2026-12-21",
    "r": "no es sobre él"
   },
   "c9f8e58ea56e80e0": {
@@ -394,6 +798,22 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "cdb0f06e6ac1eb9b": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
+  "ce22561a66f91a8f": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "cf0722296da2c226": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "cf40887d316c4714": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
   "cfa227e93b68bcf4": {
    "fecha": "2026-12-17",
    "r": "no es sobre él"
@@ -402,12 +822,24 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "d011f8554207be04": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
   "d0d03150819eb623": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
   },
+  "d2089911698d9d41": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
   "d2ab9fdd8b5b6276": {
    "fecha": "2026-12-17",
+   "r": "no es sobre él"
+  },
+  "d45eac8a6a3fa478": {
+   "fecha": "2026-12-21",
    "r": "no es sobre él"
   },
   "d5159053561fbda5": {
@@ -422,6 +854,10 @@
    "fecha": "2026-12-17",
    "r": "con actividades"
   },
+  "d7da1a5153c91a61": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
   "d8e35dd3782e2c29": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
@@ -430,9 +866,33 @@
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
   },
+  "dad0baade1e56e2a": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
   "daf063f36572b391": {
    "fecha": "2026-12-17",
    "r": "no es sobre él"
+  },
+  "db09a63621e0db15": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "deccb83f60980f3c": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "df5440fd5c66c951": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "df5490b63bca898e": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "dfd550f4435d25e7": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
   },
   "e0818c7c6a0ab4a3": {
    "fecha": "2026-12-17",
@@ -442,6 +902,30 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "e189a6f2c2d0fd3c": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
+  "e262e39495dd90ba": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "e305bc9867790b8c": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "e5e8e54197ed6048": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "e61ace817ce453ef": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "e68c5dfc5a68f42a": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
   "e6a2f351aa580532": {
    "fecha": "2026-12-17",
    "r": "no es sobre él"
@@ -450,9 +934,25 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "eae7f1e5494650cc": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
   "ebdbea33c4c3a9d7": {
    "fecha": "2026-12-17",
    "r": "no es sobre él"
+  },
+  "ec8513f9ee955335": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "ef049f6267e2c091": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
+  "ef994ae7ba0d4e8c": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
   },
   "efc537459c246b1a": {
    "fecha": "2026-12-17",
@@ -470,13 +970,41 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "f1f94dd6cf05f1a8": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
   "f260ac5e2ff8783b": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
   },
+  "f2c96f9a5c152ad5": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
+  },
   "f2fe6b8481e6fde0": {
    "fecha": "2026-12-17",
    "r": "no es sobre él"
+  },
+  "f468b13115672a54": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "f4e66d2d30b12faf": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "f65ab282d07055ae": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "f668253b2273e87b": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "f73a553fd6c6f794": {
+   "fecha": "2026-12-21",
+   "r": "sin actividades"
   },
   "f757bf050d19dfdc": {
    "fecha": "2026-12-17",
@@ -486,12 +1014,28 @@
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
   },
+  "f9d3ba86e9609667": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
   "fb2163c83a4a3600": {
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
   "fbb743b8789a17f0": {
    "fecha": "2026-12-17",
+   "r": "no es sobre él"
+  },
+  "fbdd276f941e0b62": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "fcad622984bf512a": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "fd23487d3ef69407": {
+   "fecha": "2026-12-21",
    "r": "no es sobre él"
   },
   "fd53c17c5c30dfa9": {
@@ -502,8 +1046,28 @@
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
   },
+  "fe8b520fc3b33baf": {
+   "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
   "fe9dd7cdbde5da2a": {
    "fecha": "2026-12-17",
+   "r": "no es sobre él"
+  },
+  "fec291a86642c615": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "ff1005e0eb070cc8": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "ff1d5e46e5b41574": {
+   "fecha": "2026-12-21",
+   "r": "no es sobre él"
+  },
+  "ffe9d89f8f952f1f": {
+   "fecha": "2026-12-21",
    "r": "no es sobre él"
   }
  }

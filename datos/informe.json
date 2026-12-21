@@ -1,19 +1,19 @@
 {
- "generado": "2026-12-17",
- "inicio": "2026-12-17T01:27:34+00:00",
- "duracion_s": 356,
+ "generado": "2026-12-21",
+ "inicio": "2026-12-21T07:03:08+00:00",
+ "duracion_s": 996,
  "donde": "GitHub Actions",
  "modo": "completo",
  "etapas": [
   {
    "n": "ORCID: obras, formación y cargos",
-   "s": 1.2,
+   "s": 0.9,
    "r": "115 obras"
   },
   {
    "n": "OpenAlex: perfil y obras",
-   "s": 1.8,
-   "r": "90 obras, 1128 citas"
+   "s": 0.8,
+   "r": "90 obras, 1159 citas"
   },
   {
    "n": "Unión de ORCID y OpenAlex",
@@ -22,115 +22,212 @@
   },
   {
    "n": "Recuperación de citas (obras solo en ORCID)",
-   "s": 7.2,
+   "s": 4.8,
    "r": "0 recuperadas (0 citas), 4 duplicadas unidas"
   },
   {
    "n": "Sellos: Crossref y DataCite",
-   "s": 23.0,
+   "s": 26.2,
    "r": "71 sellos de Crossref · 8 sellos de DataCite"
   },
   {
    "n": "Sellos: Semantic Scholar y DBLP",
-   "s": 81.8,
+   "s": 102.4,
    "r": "81 sellos de Semantic Scholar · 47 sellos de DBLP"
   },
   {
    "n": "Sellos: zbMATH Open",
-   "s": 35.5,
-   "r": "21 sellos de zbMATH Open"
+   "s": 156.9,
+   "r": "zbMATH Open: error"
   },
   {
    "n": "Sellos: arXiv",
-   "s": 56.9,
+   "s": 26.1,
    "r": "34 sellos de arXiv"
   },
   {
    "n": "Obras sin DOI: revisión en Crossref",
-   "s": 21.5,
+   "s": 29.0,
    "r": "8 revisadas"
   },
   {
    "n": "Perfil: cifras, coautores y afiliaciones",
-   "s": 0.6,
+   "s": 0.3,
    "r": "11 afiliaciones"
   },
   {
    "n": "Informe semanal: quién cita cada obra y motivos de los cambios",
-   "s": 4.2,
-   "r": "687 obras que citan"
+   "s": 2.4,
+   "r": "706 obras que citan"
   },
   {
    "n": "Textos con IA",
-   "s": 122.4,
-   "r": "8 escritos, 0 sin cambios"
+   "s": 0.0,
+   "r": "0 escritos, 8 sin cambios"
+  },
+  {
+   "n": "Búsqueda web de actividades",
+   "s": 646.5,
+   "r": "0 actividades nuevas, 14 en total; 34 páginas leídas; Gemini no alcanzó a revisar todo"
   }
  ],
  "consultas": [
   {
    "fuente": "Gemini",
-   "n": 4,
-   "s": 122.4
+   "n": 42,
+   "s": 282.0
+  },
+  {
+   "fuente": "Páginas web",
+   "n": 129,
+   "s": 171.4
+  },
+  {
+   "fuente": "zbMATH Open",
+   "n": 1,
+   "s": 156.9
   },
   {
    "fuente": "Crossref",
    "n": 92,
-   "s": 38.7
-  },
-  {
-   "fuente": "zbMATH Open",
-   "n": 8,
-   "s": 33.9
-  },
-  {
-   "fuente": "arXiv",
-   "n": 8,
-   "s": 32.1
+   "s": 51.3
   },
   {
    "fuente": "Semantic Scholar",
    "n": 17,
-   "s": 28.6
+   "s": 43.2
+  },
+  {
+   "fuente": "Tavily",
+   "n": 33,
+   "s": 18.7
   },
   {
    "fuente": "OpenAlex",
    "n": 23,
-   "s": 10.7
+   "s": 5.2
   },
   {
    "fuente": "DataCite",
    "n": 8,
-   "s": 4.5
+   "s": 2.8
+  },
+  {
+   "fuente": "arXiv",
+   "n": 8,
+   "s": 1.3
   },
   {
    "fuente": "ORCID",
    "n": 7,
-   "s": 1.2
+   "s": 0.9
   }
  ],
  "memoria": {
-  "zbmath": {
-   "consultadas": 8,
-   "de_memoria": 71
-  },
   "arxiv": {
    "consultadas": 8,
    "de_memoria": 56
   }
  },
  "cambios": {
-  "desde": "2026-12-15",
-  "cifras": {},
+  "desde": "2026-12-17",
+  "cifras": {
+   "cites": [
+    1128,
+    1159
+   ],
+   "i10": [
+    32,
+    34
+   ]
+  },
   "obras_nuevas": [],
   "obras_quitadas": [],
-  "citas": [],
-  "obras_con_citas_nuevas": 0,
+  "citas": [
+   {
+    "t": "Toward aitiopoietic cognition: bridging the evolutionary divide between biological and machine-learned causal systems",
+    "antes": 4,
+    "ahora": 8
+   },
+   {
+    "t": "Chemical Organization Theory as a General Modeling Framework for Self-Sustaining Systems",
+    "antes": 9,
+    "ahora": 11
+   },
+   {
+    "t": "Spin and Wind Directions I: Identifying Entanglement in Nature and Cognition",
+    "antes": 34,
+    "ahora": 36
+   },
+   {
+    "t": "Reaction Networks as a Language for Systemic Modeling: Fundamentals and Examples",
+    "antes": 33,
+    "ahora": 35
+   },
+   {
+    "t": "Spin and Wind Directions II: A Bell State Quantum Model",
+    "antes": 22,
+    "ahora": 24
+   },
+   {
+    "t": "Quantum Cognition Beyond Hilbert Space: Fundamentals and Applications",
+    "antes": 10,
+    "ahora": 12
+   },
+   {
+    "t": "Cycles and the Qualitative Evolution of Chemical Systems",
+    "antes": 44,
+    "ahora": 46
+   },
+   {
+    "t": "Complexity and Evolution",
+    "antes": 1,
+    "ahora": 2
+   },
+   {
+    "t": "Reaction Network Modeling of Complex Ecological Interactions: Endosymbiosis and Multilevel Regulation",
+    "antes": 13,
+    "ahora": 14
+   },
+   {
+    "t": "Goals as Emergent Autopoietic Processes",
+    "antes": 12,
+    "ahora": 13
+   },
+   {
+    "t": "Toward endosymbiosis modeling using reaction networks",
+    "antes": 7,
+    "ahora": 8
+   },
+   {
+    "t": "An Analytic Framework for Systems Resilience Based on Reaction Networks",
+    "antes": 4,
+    "ahora": 5
+   },
+   {
+    "t": "Beyond planetary-scale feedback self-regulation: Gaia as an autopoietic system",
+    "antes": 31,
+    "ahora": 32
+   },
+   {
+    "t": "The Complexity–Stability Debate, Chemical Organization Theory, and the Identification of Non-classical Structures in Ecology",
+    "antes": 30,
+    "ahora": 31
+   },
+   {
+    "t": "From Quantum Axiomatics to Quantum Conceptuality",
+    "antes": 7,
+    "ahora": 8
+   }
+  ],
+  "obras_con_citas_nuevas": 21,
   "sellos": {}
  },
  "manual": {
+  "busqueda_web": "2026-12-17",
   "escritos": "2026-10-19",
   "eventos": "2026-10-19",
-  "ia": "2026-12-16",
+  "ia": "2026-12-17",
   "lugares": "2026-10-19",
   "oportunidades": "2026-10-19",
   "perfil": "2026-10-19",

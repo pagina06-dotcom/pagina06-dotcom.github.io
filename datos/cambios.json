@@ -1,6 +1,401 @@
 {
- "generado": "2026-12-17",
+ "generado": "2026-12-21",
  "semanas": [
+  {
+   "fecha": "2026-12-21",
+   "desde": "2026-12-17",
+   "cifras": {
+    "cites": {
+     "antes": 1128,
+     "ahora": 1159,
+     "porque": [
+      "Within the list: +30 from works that gained citations (21). The total is calculated separately by OpenAlex and may not match this sum.",
+      "En las obras de la lista: +30 por obras que ganan citas (21). El total lo calcula OpenAlex por su cuenta y puede no coincidir con esta suma."
+     ]
+    },
+    "i10": {
+     "antes": 32,
+     "ahora": 34,
+     "porque": [
+      "Works that reached 10 citations: “Chemical Organization Theory as a General Modeling Framework for Self-Sustaining Systems” (9 → 11); “Meaning–Focused and Quantum–Inspired Information Retrieval” (9 → 10).",
+      "Obras que llegaron a 10 citas: «Chemical Organization Theory as a General Modeling Framework for Self-Sustaining Systems» (9 → 11); «Meaning–Focused and Quantum–Inspired Information Retrieval» (9 → 10)."
+     ]
+    }
+   },
+   "nuevas": [],
+   "eliminadas": [],
+   "modificadas": [],
+   "citas": [
+    {
+     "t": "Toward aitiopoietic cognition: bridging the evolutionary divide between biological and machine-learned causal systems",
+     "y": 2025,
+     "doi": "10.3389/fcogn.2025.1618381",
+     "antes": 4,
+     "ahora": 8,
+     "nuevas": [
+      {
+       "t": "Addendum: Crossing the Autopoietic Divide: Resolving the Substrate Problem Through Emerging Technologies (Volume III)",
+       "y": 2026
+      },
+      {
+       "t": "Information Energetics and the Somatic Substrate of Self",
+       "y": 2026
+      },
+      {
+       "t": "The Affective Identity Attractor: Morse Topologies of the Self and the Scaling of Phenomenal Depth",
+       "y": 2026
+      },
+      {
+       "t": "Constitutional Physics: Empirical Validation of Aitiopoietic Cognition in Artificial Substrates",
+       "y": 2025
+      }
+     ],
+     "n_nuevas": 4,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": null
+    },
+    {
+     "t": "Chemical Organization Theory as a General Modeling Framework for Self-Sustaining Systems",
+     "y": 2024,
+     "doi": "10.3390/systems12040111",
+     "antes": 9,
+     "ahora": 11,
+     "nuevas": [
+      {
+       "t": "Polarity Generalization and Self-Preservation: An Extended Framework Spanning Material Fundamentals, Life, and Consciousness",
+       "y": 2026
+      }
+     ],
+     "n_nuevas": 1,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": null
+    },
+    {
+     "t": "Cycles and the Qualitative Evolution of Chemical Systems",
+     "y": 2012,
+     "doi": "10.1371/journal.pone.0045772",
+     "antes": 44,
+     "ahora": 46,
+     "nuevas": [
+      {
+       "t": "Coding cycles and population persistence in a self-interpreting artificial chemistry",
+       "y": 2026
+      },
+      {
+       "t": "The Pre-Integrative Rejection Principle: A Universal Integrity Filter in Self-Maintaining Systems",
+       "y": 2026
+      }
+     ],
+     "n_nuevas": 2,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": null
+    },
+    {
+     "t": "Quantum Cognition Beyond Hilbert Space: Fundamentals and Applications",
+     "y": 2017,
+     "doi": "10.1007/978-3-319-52289-0_7",
+     "antes": 10,
+     "ahora": 12,
+     "nuevas": [
+      {
+       "t": "Computational Wave Field Theory",
+       "y": 2026
+      },
+      {
+       "t": "Semantic State Algebra: Typed Binary Readout, Conservative Complex Embedding, and Operator Order Effects",
+       "y": 2026
+      }
+     ],
+     "n_nuevas": 2,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": null
+    },
+    {
+     "t": "Reaction Networks as a Language for Systemic Modeling: Fundamentals and Examples",
+     "y": 2017,
+     "doi": "10.3390/systems5010011",
+     "antes": 33,
+     "ahora": 35,
+     "nuevas": [
+      {
+       "t": "Open-Ended Biological Evolution, Coinductive Constraint Closure, and Limited Anticipation",
+       "y": 2026
+      }
+     ],
+     "n_nuevas": 1,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": null
+    },
+    {
+     "t": "Spin and Wind Directions I: Identifying Entanglement in Nature and Cognition",
+     "y": 2017,
+     "doi": "10.1007/s10699-017-9528-9",
+     "antes": 34,
+     "ahora": 36,
+     "nuevas": [
+      {
+       "t": "Investigation and Modelling of Quantum-like User Cognitive Behaviour in Information Access and Retrieval",
+       "y": 2021
+      }
+     ],
+     "n_nuevas": 1,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": null
+    },
+    {
+     "t": "Spin and Wind Directions II: A Bell State Quantum Model",
+     "y": 2017,
+     "doi": "10.1007/s10699-017-9530-2",
+     "antes": 22,
+     "ahora": 24,
+     "nuevas": [],
+     "n_nuevas": 0,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": [
+      "OpenAlex changed the count without changing the list of works that cite it.",
+      "OpenAlex cambió el número sin cambiar la lista de obras que la citan."
+     ]
+    },
+    {
+     "t": "An Analytic Framework for Systems Resilience Based on Reaction Networks",
+     "y": 2021,
+     "doi": null,
+     "antes": 4,
+     "ahora": 5,
+     "nuevas": [],
+     "n_nuevas": 0,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": [
+      "OpenAlex changed the count without changing the list of works that cite it.",
+      "OpenAlex cambió el número sin cambiar la lista de obras que la citan."
+     ]
+    },
+    {
+     "t": "Beyond planetary-scale feedback self-regulation: Gaia as an autopoietic system",
+     "y": 2020,
+     "doi": "10.1016/j.biosystems.2020.104314",
+     "antes": 31,
+     "ahora": 32,
+     "nuevas": [
+      {
+       "t": "HIGHER-ORDER EMBEDDED ORGANIZATION",
+       "y": 2026
+      }
+     ],
+     "n_nuevas": 1,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": null
+    },
+    {
+     "t": "Complexity and Evolution",
+     "y": 2023,
+     "doi": "10.3390/e25020286",
+     "antes": 1,
+     "ahora": 2,
+     "nuevas": [
+      {
+       "t": "Form diversity and architectural identity in residential façade design: evidence from traditional Baghdad houses",
+       "y": 2026
+      }
+     ],
+     "n_nuevas": 1,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": null
+    },
+    {
+     "t": "From Quantum Axiomatics to Quantum Conceptuality",
+     "y": 2019,
+     "doi": "10.1007/s41470-019-00030-7",
+     "antes": 7,
+     "ahora": 8,
+     "nuevas": [
+      {
+       "t": "Semantic Function as a Mathematical Model of Quantum Conceptualism",
+       "y": 2025
+      }
+     ],
+     "n_nuevas": 1,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": null
+    },
+    {
+     "t": "Goals as Emergent Autopoietic Processes",
+     "y": 2021,
+     "doi": "10.3389/fbioe.2021.720652",
+     "antes": 12,
+     "ahora": 13,
+     "nuevas": [
+      {
+       "t": "THE SYSTEMIC GOAL-TRANSFORMATION THEORY (SGTT) : A General Theoretical Framework of Activity-Embedded Goal Emergence, Goal Transformation, and Multi-Systemic Consequences",
+       "y": 2026
+      }
+     ],
+     "n_nuevas": 1,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": null
+    },
+    {
+     "t": "Meaning–Focused and Quantum–Inspired Information Retrieval",
+     "y": 2014,
+     "doi": "10.1007/978-3-642-54943-4_7",
+     "antes": 9,
+     "ahora": 10,
+     "nuevas": [
+      {
+       "t": "Sub Quantum Semantic Collapse (SSC) : A Probabilistic Framework for Semantic Problem Solving Beyond Quantum Algorithms. (IEEE)",
+       "y": 2025
+      }
+     ],
+     "n_nuevas": 1,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": null
+    },
+    {
+     "t": "On the Existence of Synergies and the Separability of Closed Reaction Networks",
+     "y": 2019,
+     "doi": "10.1007/978-3-030-19432-1_7",
+     "antes": 6,
+     "ahora": 7,
+     "nuevas": [],
+     "n_nuevas": 0,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": [
+      "OpenAlex changed the count without changing the list of works that cite it.",
+      "OpenAlex cambió el número sin cambiar la lista de obras que la citan."
+     ]
+    },
+    {
+     "t": "Quantum Structure in Cognition and the Foundations of Human Reasoning",
+     "y": 2015,
+     "doi": "10.1007/s10773-015-2717-9",
+     "antes": 30,
+     "ahora": 31,
+     "nuevas": [
+      {
+       "t": "Intensional superpositions: exploring comprehension and incomprehension in a neurophysical framework",
+       "y": 2023
+      }
+     ],
+     "n_nuevas": 1,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": null
+    },
+    {
+     "t": "Quantum Structure in Cognition: Fundamentals and Applications",
+     "y": 2011,
+     "doi": "10.48550/arxiv.1104.3344",
+     "antes": 20,
+     "ahora": 21,
+     "nuevas": [
+      {
+       "t": "The Quantolinguistic Revolution",
+       "y": 2026
+      }
+     ],
+     "n_nuevas": 1,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": null
+    },
+    {
+     "t": "Reaction Network Modeling of Complex Ecological Interactions: Endosymbiosis and Multilevel Regulation",
+     "y": 2021,
+     "doi": "10.1155/2021/8760937",
+     "antes": 13,
+     "ahora": 14,
+     "nuevas": [],
+     "n_nuevas": 0,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": [
+      "OpenAlex changed the count without changing the list of works that cite it.",
+      "OpenAlex cambió el número sin cambiar la lista de obras que la citan."
+     ]
+    },
+    {
+     "t": "Reaction Networks as a Language for Systemic Modeling: On the Study of Structural Changes",
+     "y": 2017,
+     "doi": "10.3390/systems5020030",
+     "antes": 12,
+     "ahora": 13,
+     "nuevas": [],
+     "n_nuevas": 0,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": [
+      "OpenAlex changed the count without changing the list of works that cite it.",
+      "OpenAlex cambió el número sin cambiar la lista de obras que la citan."
+     ]
+    },
+    {
+     "t": "The Complexity–Stability Debate, Chemical Organization Theory, and the Identification of Non-classical Structures in Ecology",
+     "y": 2019,
+     "doi": "10.1007/s10699-019-09639-y",
+     "antes": 30,
+     "ahora": 31,
+     "nuevas": [],
+     "n_nuevas": 0,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": [
+      "OpenAlex changed the count without changing the list of works that cite it.",
+      "OpenAlex cambió el número sin cambiar la lista de obras que la citan."
+     ]
+    },
+    {
+     "t": "The Guppy Effect as Interference",
+     "y": 2012,
+     "doi": "10.1007/978-3-642-35659-9_4",
+     "antes": 44,
+     "ahora": 45,
+     "nuevas": [
+      {
+       "t": "Dalla matematizzazione dell'economia neoclassica alla fisica quantistica nei processi cognitivi. Certezze e crisi dell?idea di razionalit�: dall?homo oeconomicus ai modelli quantistici della mente",
+       "y": 2014
+      }
+     ],
+     "n_nuevas": 1,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": null
+    },
+    {
+     "t": "Toward endosymbiosis modeling using reaction networks",
+     "y": 2021,
+     "doi": "10.1007/s00500-020-05530-2",
+     "antes": 7,
+     "ahora": 8,
+     "nuevas": [],
+     "n_nuevas": 0,
+     "perdidas": [],
+     "n_perdidas": 0,
+     "porque": [
+      "OpenAlex changed the count without changing the list of works that cite it.",
+      "OpenAlex cambió el número sin cambiar la lista de obras que la citan."
+     ]
+    }
+   ],
+   "sin_citantes": false,
+   "trayectoria": [],
+   "sellos": {},
+   "textos": [],
+   "actividades": []
+  },
   {
    "fecha": "2026-12-17",
    "desde": "2026-12-15",

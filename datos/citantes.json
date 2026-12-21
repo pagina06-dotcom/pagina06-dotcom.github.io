@@ -1,6 +1,6 @@
 {
  "_nota": "Qué obras citan a cada una según OpenAlex (id de la obra -> ids que la citan; id que cita -> título y año). La usa el informe semanal para explicar los cambios de citas; la página no la lee.",
- "generado": "2026-12-17",
+ "generado": "2026-12-21",
  "obras": {
   "W1422654747": [
    "W2978564980",
@@ -15,6 +15,7 @@
    "W2225076184",
    "W2293809318",
    "W3017120257",
+   "W7110041872",
    "W7134951423",
    "W7164579726"
   ],
@@ -48,7 +49,8 @@
    "W3168982779",
    "W4221102768",
    "W4296300207",
-   "W7158543190"
+   "W7158543190",
+   "W7240528054"
   ],
   "W1602026409": [
    "W2156902004",
@@ -171,7 +173,8 @@
    "W7133541723",
    "W7148565582",
    "W7167904591",
-   "W7222427527"
+   "W7222427527",
+   "W77785789"
   ],
   "W1991041849": [
    "W2208552489",
@@ -297,7 +300,9 @@
    "W4380884801",
    "W4403648747",
    "W4406205538",
-   "W7172515406"
+   "W7127283333",
+   "W7172515406",
+   "W7223847411"
   ],
   "W2070160870": [
    "W1602618379",
@@ -472,6 +477,7 @@
    "W4415909842",
    "W4416768191",
    "W7214088057",
+   "W7250612168",
    "W777486201"
   ],
   "W2203448447": [
@@ -492,6 +498,7 @@
    "W3095128604",
    "W3123216939",
    "W3127691782",
+   "W3170335132",
    "W3203831525",
    "W3205000659",
    "W3210348850",
@@ -532,7 +539,9 @@
    "W4250784356",
    "W4312206445",
    "W7122810009",
+   "W7156988563",
    "W7162416930",
+   "W7201975412",
    "W7204888975"
   ],
   "W2524079042": [
@@ -596,7 +605,8 @@
    "W7166712249",
    "W7166840673",
    "W7172515406",
-   "W7221006175"
+   "W7221006175",
+   "W7252396852"
   ],
   "W2603542455": [
    "W2940907552",
@@ -734,7 +744,8 @@
    "W4407132613",
    "W4414769092",
    "W4415560653",
-   "W4416735204"
+   "W4416735204",
+   "W7223744463"
   ],
   "W2883281068": [
    "W2887491794",
@@ -928,6 +939,7 @@
    "W7167083132",
    "W7172228737",
    "W7203727873",
+   "W7204123660",
    "W7204483697"
   ],
   "W3118804957": [
@@ -1090,7 +1102,8 @@
    "W7131105411",
    "W7140182040",
    "W7165632939",
-   "W7166840673"
+   "W7166840673",
+   "W7250212136"
   ],
   "W4210505024": [
    "W4281746823",
@@ -1133,7 +1146,9 @@
    "W7166840673",
    "W7172515406"
   ],
-  "W4319159720": [],
+  "W4319159720": [
+   "W7252575635"
+  ],
   "W4382284367": [
    "W4386125542",
    "W4392112856",
@@ -1188,6 +1203,7 @@
    "W4406905868",
    "W4417133685",
    "W7116700637",
+   "W7160500319",
    "W7161497681",
    "W7166712249",
    "W7172515406",
@@ -1197,7 +1213,11 @@
   ],
   "W4413080894": [
    "W4417215589",
+   "W7105675256",
+   "W7161385980",
+   "W7162553342",
    "W7172480467",
+   "W7214548078",
    "W7241505169",
    "W7247752864"
   ],
@@ -2258,6 +2278,10 @@
    "The Brain and the New Foundations of Mathematics",
    2021
   ],
+  "W3170335132": [
+   "Investigation and Modelling of Quantum-like User Cognitive Behaviour in Information Access and Retrieval",
+   2021
+  ],
   "W3173384106": [
    "A New Challenge for Machine Ethics Regarding Decision-Making in Manufacturing Systems",
    2021
@@ -2951,7 +2975,7 @@
    2024
   ],
   "W4398210941": [
-   "Philosophically Specified Types of Methods Important for Theoretical Natural Science*",
+   "Philosophically Specified Types of Methods Important for Theoretical Natural Science",
    2024
   ],
   "W4399223951": [
@@ -3438,6 +3462,14 @@
    "Evolutionary and Interpretive Archaeologies: A Dialogue",
    2016
   ],
+  "W7105675256": [
+   "Constitutional Physics: Empirical Validation of Aitiopoietic Cognition in Artificial Substrates",
+   2025
+  ],
+  "W7110041872": [
+   "Sub Quantum Semantic Collapse (SSC) : A Probabilistic Framework for Semantic Problem Solving Beyond Quantum Algorithms. (IEEE)",
+   2025
+  ],
   "W7110559522": [
    "Movement-based performing arts as an approach to embodied learning in secondary teacher education",
    2025
@@ -3472,6 +3504,10 @@
   ],
   "W7126150376": [
    "Adaptation and task progress in minimalistic immersive virtual reality",
+   2026
+  ],
+  "W7127283333": [
+   "The Pre-Integrative Rejection Principle: A Universal Integrity Filter in Self-Maintaining Systems",
    2026
   ],
   "W7127635123": [
@@ -3610,6 +3646,10 @@
    "First-order endotactic reaction networks",
    2026
   ],
+  "W7156988563": [
+   "Computational Wave Field Theory",
+   2026
+  ],
   "W7158543190": [
    "A Quantum Probabilistic Framework for Context-Dependent Memory",
    2026
@@ -3626,8 +3666,16 @@
    "Predicting mathematics well-being in secondary school students: An integrated model of self-determination and social support in Indonesia",
    2026
   ],
+  "W7160500319": [
+   "Polarity Generalization and Self-Preservation: An Extended Framework Spanning Material Fundamentals, Life, and Consciousness",
+   2026
+  ],
   "W7161146059": [
    "Opportunities and challenges for strengthening early childhood education through collaboration: Lessons from the southernmost city of the world",
+   2026
+  ],
+  "W7161385980": [
+   "The Affective Identity Attractor: Morse Topologies of the Self and the Scaling of Phenomenal Depth",
    2026
   ],
   "W7161497681": [
@@ -3648,6 +3696,10 @@
   ],
   "W7162416930": [
    "Pretty Good Measurement for Radiomics: A Quantum-Inspired Multi-Class Classifier for Lung Cancer Subtyping and Prostate Cancer Risk Stratification",
+   2026
+  ],
+  "W7162553342": [
+   "Information Energetics and the Somatic Substrate of Self",
    2026
   ],
   "W7163150990": [
@@ -3794,6 +3846,10 @@
    "A systematic literature review of ecological conceptualizations in mathematics teacher education research and methodological implications",
    2026
   ],
+  "W7201975412": [
+   "Semantic State Algebra: Typed Binary Readout, Conservative Complex Embedding, and Operator Order Effects",
+   2026
+  ],
   "W7202395137": [
    "Interactive GUIs and 3D Visualization in Computational Mathematics Education: A Systematic Literature Review",
    2026
@@ -3808,6 +3864,10 @@
   ],
   "W7203986351": [
    "A comparative study of the effects of quantum-entangled collaboration versus conventional cooperative learning on EFL learners’ collective engagement and emotional synchrony",
+   2026
+  ],
+  "W7204123660": [
+   "HIGHER-ORDER EMBEDDED ORGANIZATION",
    2026
   ],
   "W7204483697": [
@@ -3854,6 +3914,10 @@
    "Reply to comments arXiv:2512.07881 and arXiv:2601.06104 on quantum structure in human and AI-generated language",
    2026
   ],
+  "W7214548078": [
+   "Addendum: Crossing the Autopoietic Divide: Resolving the Substrate Problem Through Emerging Technologies (Volume III)",
+   2026
+  ],
   "W7214636364": [
    "Assessing tipping-point risk in carbon dioxide removal with a network-based framework",
    2026
@@ -3894,6 +3958,14 @@
    "Analysis of Science Literacy of Physics Education Students at UIN Walisongo Semarang Using the PISA Model Test Instrument",
    2025
   ],
+  "W7223744463": [
+   "Semantic Function as a Mathematical Model of Quantum Conceptualism",
+   2025
+  ],
+  "W7223847411": [
+   "Coding cycles and population persistence in a self-interpreting artificial chemistry",
+   2026
+  ],
   "W7225911759": [
    "The Biophysics of Developmental Bioelectricity: How Philosophical Ideas Can Most Effectively Interface with Empirical Work in Morphogenesis",
    2026
@@ -3916,6 +3988,10 @@
   ],
   "W7240036249": [
    "Construction and Mechanism Analysis of an Immersive Technology Environment Experience Learning Model Based on Reinforcement Learning",
+   2026
+  ],
+  "W7240528054": [
+   "The Quantolinguistic Revolution",
    2026
   ],
   "W7240815460": [
@@ -3946,13 +4022,33 @@
    "Closure Is Interpretation: Autopoiesis, Epigenetic Memory and the Structural Coupling of Organism and Environment",
    2026
   ],
+  "W7250212136": [
+   "THE SYSTEMIC GOAL-TRANSFORMATION THEORY (SGTT) : A General Theoretical Framework of Activity-Embedded Goal Emergence, Goal Transformation, and Multi-Systemic Consequences",
+   2026
+  ],
   "W7250537348": [
    "Superposition and Complementarity: New Avenues for Understanding Cognition",
+   2026
+  ],
+  "W7250612168": [
+   "Intensional superpositions: exploring comprehension and incomprehension in a neurophysical framework",
+   2023
+  ],
+  "W7252396852": [
+   "Open-Ended Biological Evolution, Coinductive Constraint Closure, and Limited Anticipation",
+   2026
+  ],
+  "W7252575635": [
+   "Form diversity and architectural identity in residential façade design: evidence from traditional Baghdad houses",
    2026
   ],
   "W777486201": [
    "Generalized Quantum Theory, Contextual Emergence and Non-Hierarchic Alternatives",
    2016
+  ],
+  "W77785789": [
+   "Dalla matematizzazione dell'economia neoclassica alla fisica quantistica nei processi cognitivi. Certezze e crisi dell?idea di razionalit�: dall?homo oeconomicus ai modelli quantistici della mente",
+   2014
   ]
  }
 }

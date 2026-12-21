@@ -1,53 +1,53 @@
 {
- "generado": "2026-12-17",
+ "generado": "2026-12-21",
  "estado": {
   "orcid": {
    "estado": "ok",
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "resultado": 115
   },
   "openalex": {
    "estado": "ok",
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "resultado": 90,
-   "cites": 1128,
+   "cites": 1159,
    "h": 21
   },
   "crossref": {
    "estado": "ok",
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "resultado": 71
   },
   "datacite": {
    "estado": "ok",
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "resultado": 8
   },
   "s2": {
    "estado": "ok",
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "resultado": 81,
-   "sin_revisar": 2
+   "sin_revisar": 5
   },
   "dblp": {
    "estado": "ok",
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "resultado": 47,
-   "sin_revisar": 2
+   "sin_revisar": 5
   },
   "zbmath": {
-   "estado": "ok",
-   "fecha": "2026-12-17",
-   "resultado": 21
+   "estado": "error",
+   "fecha": "2026-12-21",
+   "resultado": "HTTP Error 502: Proxy Error"
   },
   "arxiv": {
    "estado": "ok",
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "resultado": 34
   },
   "recuperacion": {
    "estado": "ok",
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "resultado": 0,
    "citas": 0,
    "duplicadas": 4,
@@ -59,13 +59,13 @@
   },
   "gemini": {
    "estado": "ok",
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "resultado": 8
   },
   "tavily": {
    "estado": "ok",
-   "fecha": "2026-12-17",
-   "resultado": 15
+   "fecha": "2026-12-21",
+   "resultado": 14
   }
  }
 }

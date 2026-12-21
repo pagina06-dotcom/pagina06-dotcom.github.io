@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17",
+ "generado": "2026-12-21",
  "obras": [
   {
    "id": "10.3390/e28070754",
@@ -212,7 +212,7 @@
    "temas": [
     "Quantum Mechanics and Applications",
     "Advanced Algebra and Logic",
-    "Advanced Operator Algebra Research"
+    "Noncommutative and Quantum Gravity Theories"
    ],
    "oa": "W7214602344",
    "fuentes": [
@@ -238,7 +238,7 @@
    "id": "10.3389/fcogn.2025.1618381",
    "t": "Toward aitiopoietic cognition: bridging the evolutionary divide between biological and machine-learned causal systems",
    "y": 2025,
-   "c": 4,
+   "c": 8,
    "v": "Frontiers in Cognition",
    "vtipo": "journal",
    "ty": "review",
@@ -355,7 +355,7 @@
    "id": "10.3390/systems12040111",
    "t": "Chemical Organization Theory as a General Modeling Framework for Self-Sustaining Systems",
    "y": 2024,
-   "c": 9,
+   "c": 11,
    "v": "Systems",
    "vtipo": "journal",
    "ty": "review",
@@ -571,7 +571,7 @@
    "temas": [
     "Cognitive Science and Education Research",
     "Cognitive Computing and Networks",
-    "Psychiatry, Mental Health, Neuroscience"
+    "Cognitive Architectures and Artificial General Intelligence"
    ],
    "oa": "W4390119338",
    "fuentes": [
@@ -595,7 +595,7 @@
    "id": "10.3390/e25020286",
    "t": "Complexity and Evolution",
    "y": 2023,
-   "c": 1,
+   "c": 2,
    "v": "Entropy",
    "vtipo": "journal",
    "ty": "editorial",
@@ -625,7 +625,7 @@
     },
     "s2": {
      "venue": "Entropy",
-     "cites": 0
+     "cites": 1
     },
     "dblp": {
      "id": "journals/entropy/VelozHW23"
@@ -689,7 +689,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "revista",
     "id": null,
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-21",
     "comprobar": "https://api.crossref.org/journals?rows=20&query=Constructivist%20Foundations",
     "cr": null
    }
@@ -718,7 +718,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "revista",
     "id": null,
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-21",
     "comprobar": "https://api.crossref.org/journals?rows=20&query=Constructivist%20Foundations",
     "cr": null
    }
@@ -747,7 +747,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "revista",
     "id": "ISSN 1782-348X",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-21",
     "comprobar": "https://api.crossref.org/journals/1782-348X",
     "cr": null
    }
@@ -776,7 +776,7 @@
     "estado": "fuente_con_doi",
     "tipo": "revista",
     "id": null,
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-21",
     "comprobar": "https://api.crossref.org/journals?rows=20&query=REVISTA%20DE%20MODELAMIENTO%20MATEM%C3%81TICO%20DE%20SISTEMAS%20BIOL%C3%93GICOS",
     "cr": {
      "t": "Revista de modelamiento matemático de sistemas biológicos",
@@ -957,7 +957,7 @@
    "id": "10.1155/2021/8760937",
    "t": "Reaction Network Modeling of Complex Ecological Interactions: Endosymbiosis and Multilevel Regulation",
    "y": 2021,
-   "c": 13,
+   "c": 14,
    "v": "Complexity",
    "vtipo": "journal",
    "ty": "article",
@@ -997,7 +997,7 @@
    "id": "10.3389/fbioe.2021.720652",
    "t": "Goals as Emergent Autopoietic Processes",
    "y": 2021,
-   "c": 12,
+   "c": 13,
    "v": "Frontiers in Bioengineering and Biotechnology",
    "vtipo": "journal",
    "ty": "article",
@@ -1033,7 +1033,7 @@
    "id": "10.1007/s00500-020-05530-2",
    "t": "Toward endosymbiosis modeling using reaction networks",
    "y": 2021,
-   "c": 7,
+   "c": 8,
    "v": "Soft Computing",
    "vtipo": "journal",
    "ty": "article",
@@ -1073,7 +1073,7 @@
    "id": "oa:W3215694212",
    "t": "An Analytic Framework for Systems Resilience Based on Reaction Networks",
    "y": 2021,
-   "c": 4,
+   "c": 5,
    "v": "Complexity",
    "vtipo": "journal",
    "ty": "article",
@@ -1121,7 +1121,7 @@
    "temas": [
     "Quantum Mechanics and Applications",
     "Philosophy of Biology and Scientific Explanation",
-    "Logic and Philosophy of Science"
+    "Relativity and Gravitational Theory"
    ],
    "oa": "W3148117859",
    "fuentes": [
@@ -1227,7 +1227,7 @@
    "id": "10.1016/j.biosystems.2020.104314",
    "t": "Beyond planetary-scale feedback self-regulation: Gaia as an autopoietic system",
    "y": 2020,
-   "c": 31,
+   "c": 32,
    "v": "Biosystems",
    "vtipo": "journal",
    "ty": "article",
@@ -1424,7 +1424,7 @@
    "id": "10.1007/s10699-019-09639-y",
    "t": "The Complexity–Stability Debate, Chemical Organization Theory, and the Identification of Non-classical Structures in Ecology",
    "y": 2019,
-   "c": 30,
+   "c": 31,
    "v": "Foundations of Science",
    "vtipo": "journal",
    "ty": "article",
@@ -1466,7 +1466,7 @@
    "id": "10.1007/s41470-019-00030-7",
    "t": "From Quantum Axiomatics to Quantum Conceptuality",
    "y": 2019,
-   "c": 7,
+   "c": 8,
    "v": "Activitas Nervosa Superior",
    "vtipo": "journal",
    "ty": "article",
@@ -1508,7 +1508,7 @@
    "id": "10.1007/978-3-030-19432-1_7",
    "t": "On the Existence of Synergies and the Separability of Closed Reaction Networks",
    "y": 2019,
-   "c": 6,
+   "c": 7,
    "v": "Lecture notes in computer science",
    "vtipo": "book series",
    "ty": "conference-paper",
@@ -1742,7 +1742,7 @@
     "estado": "crossref_tiene",
     "doi": "10.1007/s10699-019-09639-y",
     "en": "Foundations of Science",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-21",
     "comprobar": "https://doi.org/10.1007/s10699-019-09639-y",
     "cr": {
      "t": "The Complexity–Stability Debate, Chemical Organization Theory, and the Identification of Non-classical Structures in Ecology",
@@ -2112,7 +2112,7 @@
    "id": "10.1007/s10699-017-9528-9",
    "t": "Spin and Wind Directions I: Identifying Entanglement in Nature and Cognition",
    "y": 2017,
-   "c": 34,
+   "c": 36,
    "v": "Foundations of Science",
    "vtipo": "journal",
    "ty": "article",
@@ -2157,7 +2157,7 @@
    "id": "10.3390/systems5010011",
    "t": "Reaction Networks as a Language for Systemic Modeling: Fundamentals and Examples",
    "y": 2017,
-   "c": 33,
+   "c": 35,
    "v": "Systems",
    "vtipo": "journal",
    "ty": "article",
@@ -2197,7 +2197,7 @@
    "id": "10.1007/s10699-017-9530-2",
    "t": "Spin and Wind Directions II: A Bell State Quantum Model",
    "y": 2017,
-   "c": 22,
+   "c": 24,
    "v": "Foundations of Science",
    "vtipo": "journal",
    "ty": "article",
@@ -2293,7 +2293,7 @@
    "id": "10.3390/systems5020030",
    "t": "Reaction Networks as a Language for Systemic Modeling: On the Study of Structural Changes",
    "y": 2017,
-   "c": 12,
+   "c": 13,
    "v": "Systems",
    "vtipo": "journal",
    "ty": "article",
@@ -2333,7 +2333,7 @@
    "id": "10.1007/978-3-319-52289-0_7",
    "t": "Quantum Cognition Beyond Hilbert Space: Fundamentals and Applications",
    "y": 2017,
-   "c": 10,
+   "c": 12,
    "v": "Lecture notes in computer science",
    "vtipo": "book series",
    "ty": "conference-paper",
@@ -2510,7 +2510,7 @@
    "t": "New fundamental evidence of non-classical structure in the combination of natural concepts",
    "y": 2016,
    "c": 52,
-   "v": "Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences",
+   "v": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
    "vtipo": "journal",
    "ty": "article",
    "doi": "10.1098/rsta.2015.0095",
@@ -2582,7 +2582,7 @@
    },
    "sin_doi": {
     "estado": "sin_resultado",
-    "fecha": "2026-12-17"
+    "fecha": "2026-12-21"
    }
   },
   {
@@ -2611,7 +2611,7 @@
    },
    "sin_doi": {
     "estado": "sin_resultado",
-    "fecha": "2026-12-17"
+    "fecha": "2026-12-21"
    }
   },
   {
@@ -2662,7 +2662,7 @@
    "id": "10.1007/s10773-015-2717-9",
    "t": "Quantum Structure in Cognition and the Foundations of Human Reasoning",
    "y": 2015,
-   "c": 30,
+   "c": 31,
    "v": "International Journal of Theoretical Physics",
    "vtipo": "journal",
    "ty": "article",
@@ -2990,7 +2990,7 @@
    "id": "10.1007/978-3-642-54943-4_7",
    "t": "Meaning–Focused and Quantum–Inspired Information Retrieval",
    "y": 2014,
-   "c": 9,
+   "c": 10,
    "v": "Lecture notes in computer science",
    "vtipo": "book series",
    "ty": "conference-paper",
@@ -3142,7 +3142,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "libro",
     "id": "ISBN 978-956-9409-01-1",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-21",
     "comprobar": "https://api.crossref.org/works?rows=1&select=container-title,publisher&filter=isbn:978-956-9409-01-1",
     "cr": null
    }
@@ -3160,7 +3160,7 @@
     "Liane M. Gabora",
     "Stefan Leijnen",
     "Tomás Veloz",
-    "Carl P. Lipo"
+    "Carl Philipp Lipo"
    ],
    "n": 4,
    "temas": [
@@ -3219,7 +3219,7 @@
     },
     "s2": {
      "venue": "Annual Meeting of the Cognitive Science Society",
-     "cites": 12
+     "cites": 13
     },
     "arxiv": {
      "id": "1310.0737"
@@ -3398,10 +3398,51 @@
    }
   },
   {
+   "id": "10.1371/journal.pone.0045772",
+   "t": "Cycles and the Qualitative Evolution of Chemical Systems",
+   "y": 2012,
+   "c": 46,
+   "v": "PLoS ONE",
+   "vtipo": "journal",
+   "ty": "article",
+   "doi": "10.1371/journal.pone.0045772",
+   "au": [
+    "Peter Kreyssig",
+    "Gabi Escuela",
+    "Bryan Reynaert",
+    "Tomás Veloz",
+    "Bashar Ibrahim",
+    "Peter Dittrich"
+   ],
+   "n": 6,
+   "temas": [
+    "Gene Regulatory Network Analysis",
+    "Origins and Evolution of Life",
+    "Complex Systems and Dynamics"
+   ],
+   "oa": "W2044688788",
+   "fuentes": [
+    "openalex",
+    "orcid"
+   ],
+   "linea": "cot",
+   "linea_estado": "sugerida",
+   "oculta": false,
+   "vf": {
+    "crossref": {
+     "venue": "PLoS ONE"
+    },
+    "s2": {
+     "venue": "PLoS ONE",
+     "cites": 40
+    }
+   }
+  },
+  {
    "id": "10.1007/978-3-642-35659-9_4",
    "t": "The Guppy Effect as Interference",
    "y": 2012,
-   "c": 44,
+   "c": 45,
    "v": "Lecture notes in computer science",
    "vtipo": "book series",
    "ty": "conference-paper",
@@ -3439,47 +3480,6 @@
     },
     "dblp": {
      "id": "conf/qi/AertsBGV12"
-    }
-   }
-  },
-  {
-   "id": "10.1371/journal.pone.0045772",
-   "t": "Cycles and the Qualitative Evolution of Chemical Systems",
-   "y": 2012,
-   "c": 44,
-   "v": "PLoS ONE",
-   "vtipo": "journal",
-   "ty": "article",
-   "doi": "10.1371/journal.pone.0045772",
-   "au": [
-    "Peter Kreyssig",
-    "Gabi Escuela",
-    "Bryan Reynaert",
-    "Tomás Veloz",
-    "Bashar Ibrahim",
-    "Peter Dittrich"
-   ],
-   "n": 6,
-   "temas": [
-    "Gene Regulatory Network Analysis",
-    "Origins and Evolution of Life",
-    "Complex Systems and Dynamics"
-   ],
-   "oa": "W2044688788",
-   "fuentes": [
-    "openalex",
-    "orcid"
-   ],
-   "linea": "cot",
-   "linea_estado": "sugerida",
-   "oculta": false,
-   "vf": {
-    "crossref": {
-     "venue": "PLoS ONE"
-    },
-    "s2": {
-     "venue": "PLoS ONE",
-     "cites": 40
     }
    }
   },
@@ -3529,7 +3529,7 @@
    "id": "10.48550/arxiv.1104.3344",
    "t": "Quantum Structure in Cognition: Fundamentals and Applications",
    "y": 2011,
-   "c": 20,
+   "c": 21,
    "v": "arXiv",
    "vtipo": "repository",
    "ty": "preprint",

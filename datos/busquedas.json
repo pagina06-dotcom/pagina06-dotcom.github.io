@@ -1,17 +1,17 @@
 {
  "_nota": "Última búsqueda de cada obra en las fuentes lentas (id: el encontrado, o null). La usa scripts/actualizar.py para no repetirlas cada semana; la página no la lee.",
- "generado": "2026-12-17",
+ "generado": "2026-12-21",
  "arxiv": {
   "10.1007/978-3-030-19432-1_7": {
    "fecha": "2026-11-18",
    "id": null
   },
   "10.1007/978-3-031-41862-4": {
-   "fecha": "2026-11-18",
+   "fecha": "2026-12-21",
    "id": null
   },
   "10.1007/978-3-031-41862-4_8": {
-   "fecha": "2026-11-18",
+   "fecha": "2026-12-21",
    "id": null
   },
   "10.1007/978-3-319-57837-8": {
@@ -99,15 +99,15 @@
    "id": null
   },
   "10.1162/isal_a_00665": {
-   "fecha": "2026-11-18",
+   "fecha": "2026-12-21",
    "id": null
   },
   "10.1162/isal_a_00707": {
-   "fecha": "2026-11-18",
+   "fecha": "2026-12-21",
    "id": null
   },
   "10.1177/10597123231183996": {
-   "fecha": "2026-11-18",
+   "fecha": "2026-12-21",
    "id": null
   },
   "10.1371/journal.pone.0045772": {
@@ -167,7 +167,7 @@
    "id": null
   },
   "10.3390/e25020286": {
-   "fecha": "2026-11-18",
+   "fecha": "2026-12-21",
    "id": null
   },
   "10.3390/e28070754": {
@@ -175,7 +175,7 @@
    "id": null
   },
   "10.3390/systems12040111": {
-   "fecha": "2026-11-18",
+   "fecha": "2026-12-21",
    "id": null
   },
   "10.3390/systems5010011": {
@@ -255,7 +255,7 @@
    "id": "1604.08270v1"
   },
   "orcid:166333869": {
-   "fecha": "2026-11-18",
+   "fecha": "2026-12-21",
    "id": null
   },
   "orcid:222599400": {
