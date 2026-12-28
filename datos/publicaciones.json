@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21",
+ "generado": "2026-12-28",
  "obras": [
   {
    "id": "10.3390/e28070754",
@@ -98,7 +98,8 @@
    ],
    "oa": "W7166712249",
    "fuentes": [
-    "openalex"
+    "openalex",
+    "orcid"
    ],
    "linea": "found",
    "linea_estado": "sugerida",
@@ -235,6 +236,35 @@
    }
   },
   {
+   "id": "orcid:237687347",
+   "t": "At the Threshold of a Grammar of Knowing",
+   "y": 2026,
+   "c": null,
+   "v": "Constructivist Foundations",
+   "vtipo": null,
+   "ty": "article",
+   "doi": null,
+   "au": [],
+   "n": null,
+   "temas": [],
+   "oa": null,
+   "fuentes": [
+    "orcid"
+   ],
+   "linea": null,
+   "linea_estado": "sugerida",
+   "oculta": false,
+   "vf": {},
+   "sin_doi": {
+    "estado": "fuente_sin_doi",
+    "tipo": "revista",
+    "id": null,
+    "fecha": "2026-12-28",
+    "comprobar": "https://api.crossref.org/journals?rows=20&query=Constructivist%20Foundations",
+    "cr": null
+   }
+  },
+  {
    "id": "10.3389/fcogn.2025.1618381",
    "t": "Toward aitiopoietic cognition: bridging the evolutionary divide between biological and machine-learned causal systems",
    "y": 2025,
@@ -355,7 +385,7 @@
    "id": "10.3390/systems12040111",
    "t": "Chemical Organization Theory as a General Modeling Framework for Self-Sustaining Systems",
    "y": 2024,
-   "c": 11,
+   "c": 12,
    "v": "Systems",
    "vtipo": "journal",
    "ty": "review",
@@ -385,7 +415,7 @@
     },
     "s2": {
      "venue": "Syst.",
-     "cites": 5
+     "cites": 6
     },
     "dblp": {
      "id": "journals/systems/HeylighenBV24"
@@ -689,7 +719,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "revista",
     "id": null,
-    "fecha": "2026-12-21",
+    "fecha": "2026-12-28",
     "comprobar": "https://api.crossref.org/journals?rows=20&query=Constructivist%20Foundations",
     "cr": null
    }
@@ -718,7 +748,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "revista",
     "id": null,
-    "fecha": "2026-12-21",
+    "fecha": "2026-12-28",
     "comprobar": "https://api.crossref.org/journals?rows=20&query=Constructivist%20Foundations",
     "cr": null
    }
@@ -747,7 +777,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "revista",
     "id": "ISSN 1782-348X",
-    "fecha": "2026-12-21",
+    "fecha": "2026-12-28",
     "comprobar": "https://api.crossref.org/journals/1782-348X",
     "cr": null
    }
@@ -776,7 +806,7 @@
     "estado": "fuente_con_doi",
     "tipo": "revista",
     "id": null,
-    "fecha": "2026-12-21",
+    "fecha": "2026-12-28",
     "comprobar": "https://api.crossref.org/journals?rows=20&query=REVISTA%20DE%20MODELAMIENTO%20MATEM%C3%81TICO%20DE%20SISTEMAS%20BIOL%C3%93GICOS",
     "cr": {
      "t": "Revista de modelamiento matemático de sistemas biológicos",
@@ -908,7 +938,7 @@
     },
     "s2": {
      "venue": "Frontiers in Education",
-     "cites": 47
+     "cites": 48
     }
    }
   },
@@ -1062,7 +1092,7 @@
     },
     "s2": {
      "venue": "Soft Computing - A Fusion of Foundations, Methodologies and Applications",
-     "cites": 5
+     "cites": 6
     },
     "dblp": {
      "id": "journals/soco/VelozF21"
@@ -1227,7 +1257,7 @@
    "id": "10.1016/j.biosystems.2020.104314",
    "t": "Beyond planetary-scale feedback self-regulation: Gaia as an autopoietic system",
    "y": 2020,
-   "c": 32,
+   "c": 33,
    "v": "Biosystems",
    "vtipo": "journal",
    "ty": "article",
@@ -1257,7 +1287,7 @@
     },
     "s2": {
      "venue": "Biosyst.",
-     "cites": 22
+     "cites": 23
     },
     "dblp": {
      "id": "journals/biosystems/RubinVM21"
@@ -1379,7 +1409,7 @@
    "id": "10.1140/epjp/i2019-12987-0",
    "t": "Quantum entanglement in physical and cognitive systems: A conceptual analysis and a general representation",
    "y": 2019,
-   "c": 55,
+   "c": 56,
    "v": "The European Physical Journal Plus",
    "vtipo": "journal",
    "ty": "article",
@@ -1413,7 +1443,7 @@
     },
     "s2": {
      "venue": "The European Physical Journal Plus",
-     "cites": 46
+     "cites": 47
     },
     "arxiv": {
      "id": "1903.09103"
@@ -1452,7 +1482,7 @@
     },
     "s2": {
      "venue": "Foundations of Science",
-     "cites": 20
+     "cites": 21
     },
     "arxiv": {
      "id": "1911.08006"
@@ -1509,7 +1539,7 @@
    "t": "On the Existence of Synergies and the Separability of Closed Reaction Networks",
    "y": 2019,
    "c": 7,
-   "v": "Lecture notes in computer science",
+   "v": "Lecture Notes in Computer Science",
    "vtipo": "book series",
    "ty": "conference-paper",
    "doi": "10.1007/978-3-030-19432-1_7",
@@ -1732,17 +1762,17 @@
    "vf": {
     "s2": {
      "venue": "Foundations of Science",
-     "cites": 20
+     "cites": 21
     },
     "arxiv": {
-     "id": "1911.08006v1"
+     "id": "1911.08006"
     }
    },
    "sin_doi": {
     "estado": "crossref_tiene",
     "doi": "10.1007/s10699-019-09639-y",
     "en": "Foundations of Science",
-    "fecha": "2026-12-21",
+    "fecha": "2026-12-28",
     "comprobar": "https://doi.org/10.1007/s10699-019-09639-y",
     "cr": {
      "t": "The Complexity–Stability Debate, Chemical Organization Theory, and the Identification of Non-classical Structures in Ecology",
@@ -2186,7 +2216,7 @@
     },
     "s2": {
      "venue": "Syst.",
-     "cites": 31
+     "cites": 32
     },
     "dblp": {
      "id": "journals/systems/VelozR17"
@@ -2334,7 +2364,7 @@
    "t": "Quantum Cognition Beyond Hilbert Space: Fundamentals and Applications",
    "y": 2017,
    "c": 12,
-   "v": "Lecture notes in computer science",
+   "v": "Lecture Notes in Computer Science",
    "vtipo": "book series",
    "ty": "conference-paper",
    "doi": "10.1007/978-3-319-52289-0_7",
@@ -2380,7 +2410,7 @@
    "t": "Context and Interference Effects in the Combinations of Natural Concepts",
    "y": 2017,
    "c": 8,
-   "v": "Lecture notes in computer science",
+   "v": "Lecture Notes in Computer Science",
    "vtipo": "book series",
    "ty": "conference-paper",
    "doi": "10.1007/978-3-319-57837-8_54",
@@ -2428,7 +2458,7 @@
    "t": "Acreditación en Red: un sistema de acreditación distribuida para la educación continua",
    "y": 2017,
    "c": 8,
-   "v": "Innoeduca International Journal of Technology and Educational Innovation",
+   "v": "Innoeduca. International Journal of Technology and Educational Innovation",
    "vtipo": "journal",
    "ty": "article",
    "doi": "10.24310/innoeduca.2017.v3i2.3057",
@@ -2466,9 +2496,9 @@
    "t": "Modeling and Using Context: 10th International and Interdisciplinary Conference, CONTEXT 2017, Paris, France, June 20-23, 2017, Proceedings",
    "y": 2017,
    "c": 8,
-   "v": "Lecture notes in computer science",
+   "v": "Lecture Notes in Computer Science",
    "vtipo": "book series",
-   "ty": "conference-paper",
+   "ty": "book",
    "doi": "10.1007/978-3-319-57837-8",
    "au": [
     "Diederik Aerts",
@@ -2582,7 +2612,7 @@
    },
    "sin_doi": {
     "estado": "sin_resultado",
-    "fecha": "2026-12-21"
+    "fecha": "2026-12-28"
    }
   },
   {
@@ -2611,7 +2641,7 @@
    },
    "sin_doi": {
     "estado": "sin_resultado",
-    "fecha": "2026-12-21"
+    "fecha": "2026-12-28"
    }
   },
   {
@@ -2991,7 +3021,7 @@
    "t": "Meaning–Focused and Quantum–Inspired Information Retrieval",
    "y": 2014,
    "c": 10,
-   "v": "Lecture notes in computer science",
+   "v": "Lecture Notes in Computer Science",
    "vtipo": "book series",
    "ty": "conference-paper",
    "doi": "10.1007/978-3-642-54943-4_7",
@@ -3036,9 +3066,9 @@
    "t": "Quantum Interaction: 7th International Conference, QI 2013, Leicester, UK, July 25-27, 2013. Selected Papers",
    "y": 2014,
    "c": 5,
-   "v": "Lecture notes in computer science",
+   "v": "Lecture Notes in Computer Science",
    "vtipo": "book series",
-   "ty": "conference-paper",
+   "ty": "book",
    "doi": "10.1007/978-3-642-54943-4",
    "au": [
     "Diederik Aerts",
@@ -3080,7 +3110,7 @@
    "t": "Measuring Conceptual Entanglement in Collections of Documents",
    "y": 2014,
    "c": 3,
-   "v": "Lecture notes in computer science",
+   "v": "Lecture Notes in Computer Science",
    "vtipo": "book series",
    "ty": "conference-paper",
    "doi": "10.1007/978-3-642-54943-4_12",
@@ -3142,7 +3172,7 @@
     "estado": "fuente_sin_doi",
     "tipo": "libro",
     "id": "ISBN 978-956-9409-01-1",
-    "fecha": "2026-12-21",
+    "fecha": "2026-12-28",
     "comprobar": "https://api.crossref.org/works?rows=1&select=container-title,publisher&filter=isbn:978-956-9409-01-1",
     "cr": null
    }
@@ -3152,9 +3182,9 @@
    "t": "A Non-Phylogenetic Conceptual Network Architecture for Organizing Classes of Material Artifacts into Cultural Lineages",
    "y": 2013,
    "c": 10,
-   "v": "Proceedings of the Annual Meeting of the Cognitive Science Society",
-   "vtipo": "journal",
-   "ty": "article",
+   "v": "arXiv",
+   "vtipo": "repository",
+   "ty": "preprint",
    "doi": "10.48550/arxiv.1309.2981",
    "au": [
     "Liane M. Gabora",
@@ -3190,9 +3220,9 @@
    "t": "A Conceptual Network-Based Approach to Inferring the Cultural Evolutionary History of the Baltic Psaltery",
    "y": 2013,
    "c": 8,
-   "v": "Proceedings of the Annual Meeting of the Cognitive Science Society",
-   "vtipo": "journal",
-   "ty": "article",
+   "v": "arXiv",
+   "vtipo": "repository",
+   "ty": "preprint",
    "doi": "10.48550/arxiv.1310.0737",
    "au": [
     "Tomás Veloz",
@@ -3401,7 +3431,7 @@
    "id": "10.1371/journal.pone.0045772",
    "t": "Cycles and the Qualitative Evolution of Chemical Systems",
    "y": 2012,
-   "c": 46,
+   "c": 48,
    "v": "PLoS ONE",
    "vtipo": "journal",
    "ty": "article",
@@ -3434,7 +3464,7 @@
     },
     "s2": {
      "venue": "PLoS ONE",
-     "cites": 40
+     "cites": 41
     }
    }
   },
@@ -3443,7 +3473,7 @@
    "t": "The Guppy Effect as Interference",
    "y": 2012,
    "c": 45,
-   "v": "Lecture notes in computer science",
+   "v": "Lecture Notes in Computer Science",
    "vtipo": "book series",
    "ty": "conference-paper",
    "doi": "10.1007/978-3-642-35659-9_4",
@@ -3575,7 +3605,7 @@
    "t": "Toward a Formal Model of the Shifting Relationship between Concepts and Contexts during Associative Thought",
    "y": 2011,
    "c": 18,
-   "v": "Lecture notes in computer science",
+   "v": "Lecture Notes in Computer Science",
    "vtipo": "book series",
    "ty": "conference-paper",
    "doi": "10.1007/978-3-642-24971-6_4",
@@ -3655,8 +3685,8 @@
    "t": "Toward a Formal Model of the Shifting Relationship between Concepts and Contexts in Associative Thought",
    "y": 2011,
    "c": 0,
-   "v": "Proceedings of the Annual Meeting of the Cognitive Science Society",
-   "vtipo": "journal",
+   "v": "eScholarship (California Digital Library)",
+   "vtipo": "repository",
    "ty": "article",
    "doi": null,
    "au": [
@@ -3690,8 +3720,8 @@
    "id": "10.1007/978-3-642-18123-8_25",
    "t": "Feasibility of Organizations – A Refinement of Chemical Organization Theory with Application to P Systems",
    "y": 2010,
-   "c": 20,
-   "v": "Lecture notes in computer science",
+   "c": 21,
+   "v": "Lecture Notes in Computer Science",
    "vtipo": "book series",
    "ty": "conference-paper",
    "doi": "10.1007/978-3-642-18123-8_25",

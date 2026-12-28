@@ -1,6 +1,6 @@
 {
  "_nota": "Páginas que ya revisó la búsqueda web: huella de la dirección -> fecha y resultado. Solo la huella, porque muchas hablan de otras personas. La usa scripts/actividades_web.py; la página no la lee.",
- "generado": "2026-12-21",
+ "generado": "2026-12-28",
  "paginas": {
   "035fc9d719644f02": {
    "fecha": "2026-12-17",
@@ -10,9 +10,17 @@
    "fecha": "2026-12-21",
    "r": "no se pudo leer"
   },
+  "03747b2f7a99d7ba": {
+   "fecha": "2026-12-28",
+   "r": "sin actividades"
+  },
   "04707da832c28f20": {
    "fecha": "2026-12-21",
    "r": "sin actividades"
+  },
+  "06d448b281d4773d": {
+   "fecha": "2026-12-28",
+   "r": "no se pudo leer"
   },
   "078767d4d68b15f3": {
    "fecha": "2026-12-21",
@@ -21,6 +29,14 @@
   "0a495eb73353c1f9": {
    "fecha": "2026-12-21",
    "r": "no es sobre él"
+  },
+  "0a8ef8320d5436b7": {
+   "fecha": "2026-12-28",
+   "r": "no se pudo leer"
+  },
+  "0ac86f64d87daedb": {
+   "fecha": "2026-12-28",
+   "r": "no se pudo leer"
   },
   "0b266cfc969a6bca": {
    "fecha": "2026-12-17",
@@ -122,6 +138,10 @@
    "fecha": "2026-12-21",
    "r": "no es sobre él"
   },
+  "1ad9de97df3ef634": {
+   "fecha": "2026-12-28",
+   "r": "no es sobre él"
+  },
   "1b205f283945c34f": {
    "fecha": "2026-12-21",
    "r": "no es sobre él"
@@ -158,6 +178,14 @@
    "fecha": "2026-12-17",
    "r": "con actividades"
   },
+  "1f82fecbb4bd552e": {
+   "fecha": "2026-12-28",
+   "r": "no es sobre él"
+  },
+  "1f99be1fb39a0702": {
+   "fecha": "2026-12-28",
+   "r": "sin actividades"
+  },
   "1fe7e12475cd6e1b": {
    "fecha": "2026-12-17",
    "r": "no es sobre él"
@@ -168,6 +196,10 @@
   },
   "21767e491404de60": {
    "fecha": "2026-12-17",
+   "r": "no se pudo leer"
+  },
+  "21d23dca46283010": {
+   "fecha": "2026-12-28",
    "r": "no se pudo leer"
   },
   "22e21ef3a6d5c392": {
@@ -198,6 +230,14 @@
    "fecha": "2026-12-21",
    "r": "no se pudo leer"
   },
+  "294adb26dbd44367": {
+   "fecha": "2026-12-28",
+   "r": "no se pudo leer"
+  },
+  "296dd02fbe1c1f42": {
+   "fecha": "2026-12-28",
+   "r": "no se pudo leer"
+  },
   "2b80064e028110f1": {
    "fecha": "2026-12-17",
    "r": "no es sobre él"
@@ -226,6 +266,10 @@
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
   },
+  "307e79bc6399581a": {
+   "fecha": "2026-12-28",
+   "r": "no se pudo leer"
+  },
   "30ece7cec5994919": {
    "fecha": "2026-12-17",
    "r": "no es sobre él"
@@ -241,6 +285,10 @@
   "365a4d01a8203896": {
    "fecha": "2026-12-21",
    "r": "no es sobre él"
+  },
+  "370be6f80c55a2e6": {
+   "fecha": "2026-12-28",
+   "r": "no se pudo leer"
   },
   "373544eed21afbc2": {
    "fecha": "2026-12-17",
@@ -266,6 +314,10 @@
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
   },
+  "40fa7fb778a8cf0a": {
+   "fecha": "2026-12-28",
+   "r": "no se pudo leer"
+  },
   "421dd1334dcffc11": {
    "fecha": "2026-12-21",
    "r": "no se pudo leer"
@@ -284,6 +336,10 @@
   },
   "4585aacc4af8ccdd": {
    "fecha": "2026-12-17",
+   "r": "no es sobre él"
+  },
+  "46fc0e56059742cf": {
+   "fecha": "2026-12-28",
    "r": "no es sobre él"
   },
   "4af51fdeb32521a5": {
@@ -332,6 +388,10 @@
   },
   "55c161eca32fbc1f": {
    "fecha": "2026-12-17",
+   "r": "no se pudo leer"
+  },
+  "55d13481ab808c20": {
+   "fecha": "2026-12-28",
    "r": "no se pudo leer"
   },
   "573eed8c252de069": {
@@ -390,6 +450,10 @@
    "fecha": "2026-12-21",
    "r": "no es sobre él"
   },
+  "5efb92cdc28f2af9": {
+   "fecha": "2026-12-28",
+   "r": "no es sobre él"
+  },
   "5fd86d0ed2c343fc": {
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
@@ -438,6 +502,10 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "692128294d0513cd": {
+   "fecha": "2026-12-28",
+   "r": "no se pudo leer"
+  },
   "6ad8b6003c227fd2": {
    "fecha": "2026-12-21",
    "r": "no es sobre él"
@@ -462,6 +530,14 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "6e1106ce2c250ff3": {
+   "fecha": "2026-12-28",
+   "r": "no es sobre él"
+  },
+  "6fee5f979b29765a": {
+   "fecha": "2026-12-28",
+   "r": "sin actividades"
+  },
   "72182c98a9fe5e18": {
    "fecha": "2026-12-17",
    "r": "no es sobre él"
@@ -474,17 +550,41 @@
    "fecha": "2026-12-21",
    "r": "no se pudo leer"
   },
+  "76864ea884f0ff21": {
+   "fecha": "2026-12-28",
+   "r": "no es sobre él"
+  },
   "76d65512aeb3b8c9": {
    "fecha": "2026-12-17",
    "r": "con actividades"
+  },
+  "774c6da8b0a0dfc6": {
+   "fecha": "2026-12-28",
+   "r": "no es sobre él"
   },
   "77f7e05a65c2f528": {
    "fecha": "2026-12-21",
    "r": "no se pudo leer"
   },
+  "795e2d9d9abb978b": {
+   "fecha": "2026-12-28",
+   "r": "no se pudo leer"
+  },
+  "7988eb4140646d58": {
+   "fecha": "2026-12-28",
+   "r": "no se pudo leer"
+  },
   "7a3282888fd5ccea": {
    "fecha": "2026-12-21",
    "r": "no es sobre él"
+  },
+  "7a35b85bef81e953": {
+   "fecha": "2026-12-28",
+   "r": "no se pudo leer"
+  },
+  "7c30ca9f7c8c4da3": {
+   "fecha": "2026-12-28",
+   "r": "no se pudo leer"
   },
   "7c41186f37ef0032": {
    "fecha": "2026-12-17",
@@ -517,6 +617,14 @@
   "83a5bead2207e19d": {
    "fecha": "2026-12-21",
    "r": "no se pudo leer"
+  },
+  "86d68f6b9a684419": {
+   "fecha": "2026-12-28",
+   "r": "no se pudo leer"
+  },
+  "873af79edd0c20b1": {
+   "fecha": "2026-12-28",
+   "r": "no es sobre él"
   },
   "874a26656427adb4": {
    "fecha": "2026-12-17",
@@ -565,6 +673,10 @@
   "93f53cb9656e0a96": {
    "fecha": "2026-12-21",
    "r": "no se pudo leer"
+  },
+  "9498ac181f3d3876": {
+   "fecha": "2026-12-28",
+   "r": "sin actividades"
   },
   "953dc350ea4cee6d": {
    "fecha": "2026-12-21",
@@ -630,6 +742,10 @@
    "fecha": "2026-12-21",
    "r": "no es sobre él"
   },
+  "a8ca924c8c986abb": {
+   "fecha": "2026-12-28",
+   "r": "no es sobre él"
+  },
   "a8dc1f1f87b9ccb1": {
    "fecha": "2026-12-21",
    "r": "no es sobre él"
@@ -654,6 +770,10 @@
    "fecha": "2026-12-21",
    "r": "no se pudo leer"
   },
+  "ab84cdbefa7495c4": {
+   "fecha": "2026-12-28",
+   "r": "no es sobre él"
+  },
   "aca0b3385bb39ee8": {
    "fecha": "2026-12-21",
    "r": "no es sobre él"
@@ -674,6 +794,10 @@
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
   },
+  "b04fd92087214587": {
+   "fecha": "2026-12-28",
+   "r": "no es sobre él"
+  },
   "b06648fc0d839545": {
    "fecha": "2026-12-21",
    "r": "no se pudo leer"
@@ -681,6 +805,10 @@
   "b0885c9aaa00b0df": {
    "fecha": "2026-12-17",
    "r": "no es sobre él"
+  },
+  "b117afa3454eb6a4": {
+   "fecha": "2026-12-28",
+   "r": "no se pudo leer"
   },
   "b1b80fa760296c36": {
    "fecha": "2026-12-17",
@@ -718,8 +846,16 @@
    "fecha": "2026-12-17",
    "r": "no se pudo leer"
   },
+  "b8e5e2a9f82fd837": {
+   "fecha": "2026-12-28",
+   "r": "sin actividades"
+  },
   "b99144604b197404": {
    "fecha": "2026-12-21",
+   "r": "no se pudo leer"
+  },
+  "bd4585b7d9ebde42": {
+   "fecha": "2026-12-28",
    "r": "no se pudo leer"
   },
   "bf01342d9d463a73": {
@@ -762,6 +898,10 @@
    "fecha": "2026-12-17",
    "r": "no es sobre él"
   },
+  "c56c25e75dd39a1c": {
+   "fecha": "2026-12-28",
+   "r": "no es sobre él"
+  },
   "c6d882419a23c1f9": {
    "fecha": "2026-12-21",
    "r": "sin actividades"
@@ -784,6 +924,10 @@
   },
   "c9f8e58ea56e80e0": {
    "fecha": "2026-12-17",
+   "r": "no se pudo leer"
+  },
+  "ca502a77bdf2a96f": {
+   "fecha": "2026-12-28",
    "r": "no se pudo leer"
   },
   "cac43e6c9118fc83": {
@@ -833,6 +977,10 @@
   "d2089911698d9d41": {
    "fecha": "2026-12-21",
    "r": "no se pudo leer"
+  },
+  "d2715b3095ff61e1": {
+   "fecha": "2026-12-28",
+   "r": "no es sobre él"
   },
   "d2ab9fdd8b5b6276": {
    "fecha": "2026-12-17",
@@ -946,6 +1094,10 @@
    "fecha": "2026-12-21",
    "r": "no es sobre él"
   },
+  "edb7612358b072d7": {
+   "fecha": "2026-12-28",
+   "r": "no es sobre él"
+  },
   "ef049f6267e2c091": {
    "fecha": "2026-12-21",
    "r": "sin actividades"
@@ -994,6 +1146,10 @@
    "fecha": "2026-12-21",
    "r": "no es sobre él"
   },
+  "f5839918fde85595": {
+   "fecha": "2026-12-28",
+   "r": "no se pudo leer"
+  },
   "f65ab282d07055ae": {
    "fecha": "2026-12-21",
    "r": "no se pudo leer"
@@ -1018,6 +1174,10 @@
    "fecha": "2026-12-21",
    "r": "no es sobre él"
   },
+  "fb03b5b34f7ec5d3": {
+   "fecha": "2026-12-28",
+   "r": "no se pudo leer"
+  },
   "fb2163c83a4a3600": {
    "fecha": "2026-12-17",
    "r": "no es sobre él"
@@ -1025,6 +1185,10 @@
   "fbb743b8789a17f0": {
    "fecha": "2026-12-17",
    "r": "no es sobre él"
+  },
+  "fbd23c2cd686ba62": {
+   "fecha": "2026-12-28",
+   "r": "sin actividades"
   },
   "fbdd276f941e0b62": {
    "fecha": "2026-12-21",

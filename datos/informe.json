@@ -1,64 +1,64 @@
 {
- "generado": "2026-12-21",
- "inicio": "2026-12-21T07:03:08+00:00",
- "duracion_s": 996,
+ "generado": "2026-12-28",
+ "inicio": "2026-12-28T15:37:14+00:00",
+ "duracion_s": 746,
  "donde": "GitHub Actions",
  "modo": "completo",
  "etapas": [
   {
    "n": "ORCID: obras, formación y cargos",
-   "s": 0.9,
-   "r": "115 obras"
+   "s": 1.4,
+   "r": "118 obras"
   },
   {
    "n": "OpenAlex: perfil y obras",
-   "s": 0.8,
-   "r": "90 obras, 1159 citas"
+   "s": 1.1,
+   "r": "90 obras, 1165 citas"
   },
   {
    "n": "Unión de ORCID y OpenAlex",
    "s": 0.0,
-   "r": "99 obras (15 solo en ORCID)"
+   "r": "100 obras (16 solo en ORCID)"
   },
   {
    "n": "Recuperación de citas (obras solo en ORCID)",
-   "s": 4.8,
+   "s": 6.9,
    "r": "0 recuperadas (0 citas), 4 duplicadas unidas"
   },
   {
    "n": "Sellos: Crossref y DataCite",
-   "s": 26.2,
+   "s": 57.4,
    "r": "71 sellos de Crossref · 8 sellos de DataCite"
   },
   {
    "n": "Sellos: Semantic Scholar y DBLP",
-   "s": 102.4,
+   "s": 125.7,
    "r": "81 sellos de Semantic Scholar · 47 sellos de DBLP"
   },
   {
    "n": "Sellos: zbMATH Open",
-   "s": 156.9,
-   "r": "zbMATH Open: error"
+   "s": 13.6,
+   "r": "21 sellos de zbMATH Open"
   },
   {
    "n": "Sellos: arXiv",
-   "s": 26.1,
+   "s": 30.2,
    "r": "34 sellos de arXiv"
   },
   {
    "n": "Obras sin DOI: revisión en Crossref",
-   "s": 29.0,
-   "r": "8 revisadas"
+   "s": 55.5,
+   "r": "9 revisadas"
   },
   {
    "n": "Perfil: cifras, coautores y afiliaciones",
-   "s": 0.3,
+   "s": 0.5,
    "r": "11 afiliaciones"
   },
   {
    "n": "Informe semanal: quién cita cada obra y motivos de los cambios",
-   "s": 2.4,
-   "r": "706 obras que citan"
+   "s": 3.1,
+   "r": "708 obras que citan"
   },
   {
    "n": "Textos con IA",
@@ -67,160 +67,119 @@
   },
   {
    "n": "Búsqueda web de actividades",
-   "s": 646.5,
-   "r": "0 actividades nuevas, 14 en total; 34 páginas leídas; Gemini no alcanzó a revisar todo"
+   "s": 451.0,
+   "r": "0 actividades nuevas, 14 en total; 13 páginas leídas; Gemini no alcanzó a revisar todo"
   }
  ],
  "consultas": [
   {
    "fuente": "Gemini",
-   "n": 42,
-   "s": 282.0
-  },
-  {
-   "fuente": "Páginas web",
-   "n": 129,
-   "s": 171.4
-  },
-  {
-   "fuente": "zbMATH Open",
-   "n": 1,
-   "s": 156.9
+   "n": 14,
+   "s": 277.2
   },
   {
    "fuente": "Crossref",
-   "n": 92,
-   "s": 51.3
+   "n": 94,
+   "s": 67.4
   },
   {
    "fuente": "Semantic Scholar",
-   "n": 17,
-   "s": 43.2
+   "n": 18,
+   "s": 49.5
   },
   {
-   "fuente": "Tavily",
-   "n": 33,
-   "s": 18.7
-  },
-  {
-   "fuente": "OpenAlex",
-   "n": 23,
-   "s": 5.2
+   "fuente": "Páginas web",
+   "n": 35,
+   "s": 48.1
   },
   {
    "fuente": "DataCite",
    "n": 8,
-   "s": 2.8
+   "s": 44.2
+  },
+  {
+   "fuente": "Tavily",
+   "n": 33,
+   "s": 29.1
+  },
+  {
+   "fuente": "zbMATH Open",
+   "n": 8,
+   "s": 12.0
+  },
+  {
+   "fuente": "OpenAlex",
+   "n": 24,
+   "s": 8.3
   },
   {
    "fuente": "arXiv",
-   "n": 8,
-   "s": 1.3
+   "n": 9,
+   "s": 2.3
   },
   {
    "fuente": "ORCID",
    "n": 7,
-   "s": 0.9
+   "s": 1.4
   }
  ],
  "memoria": {
-  "arxiv": {
+  "zbmath": {
    "consultadas": 8,
-   "de_memoria": 56
+   "de_memoria": 71
+  },
+  "arxiv": {
+   "consultadas": 9,
+   "de_memoria": 55
   }
  },
  "cambios": {
-  "desde": "2026-12-17",
+  "desde": "2026-12-21",
   "cifras": {
-   "cites": [
-    1128,
-    1159
+   "works": [
+    95,
+    96
    ],
-   "i10": [
-    32,
-    34
+   "cites": [
+    1159,
+    1165
    ]
   },
-  "obras_nuevas": [],
+  "obras_nuevas": [
+   {
+    "t": "At the Threshold of a Grammar of Knowing",
+    "y": 2026
+   }
+  ],
   "obras_quitadas": [],
   "citas": [
    {
-    "t": "Toward aitiopoietic cognition: bridging the evolutionary divide between biological and machine-learned causal systems",
-    "antes": 4,
-    "ahora": 8
+    "t": "Cycles and the Qualitative Evolution of Chemical Systems",
+    "antes": 46,
+    "ahora": 48
    },
    {
     "t": "Chemical Organization Theory as a General Modeling Framework for Self-Sustaining Systems",
-    "antes": 9,
-    "ahora": 11
-   },
-   {
-    "t": "Spin and Wind Directions I: Identifying Entanglement in Nature and Cognition",
-    "antes": 34,
-    "ahora": 36
-   },
-   {
-    "t": "Reaction Networks as a Language for Systemic Modeling: Fundamentals and Examples",
-    "antes": 33,
-    "ahora": 35
-   },
-   {
-    "t": "Spin and Wind Directions II: A Bell State Quantum Model",
-    "antes": 22,
-    "ahora": 24
-   },
-   {
-    "t": "Quantum Cognition Beyond Hilbert Space: Fundamentals and Applications",
-    "antes": 10,
+    "antes": 11,
     "ahora": 12
    },
    {
-    "t": "Cycles and the Qualitative Evolution of Chemical Systems",
-    "antes": 44,
-    "ahora": 46
-   },
-   {
-    "t": "Complexity and Evolution",
-    "antes": 1,
-    "ahora": 2
-   },
-   {
-    "t": "Reaction Network Modeling of Complex Ecological Interactions: Endosymbiosis and Multilevel Regulation",
-    "antes": 13,
-    "ahora": 14
-   },
-   {
-    "t": "Goals as Emergent Autopoietic Processes",
-    "antes": 12,
-    "ahora": 13
-   },
-   {
-    "t": "Toward endosymbiosis modeling using reaction networks",
-    "antes": 7,
-    "ahora": 8
-   },
-   {
-    "t": "An Analytic Framework for Systems Resilience Based on Reaction Networks",
-    "antes": 4,
-    "ahora": 5
-   },
-   {
     "t": "Beyond planetary-scale feedback self-regulation: Gaia as an autopoietic system",
-    "antes": 31,
-    "ahora": 32
+    "antes": 32,
+    "ahora": 33
    },
    {
-    "t": "The Complexity–Stability Debate, Chemical Organization Theory, and the Identification of Non-classical Structures in Ecology",
-    "antes": 30,
-    "ahora": 31
+    "t": "Quantum entanglement in physical and cognitive systems: A conceptual analysis and a general representation",
+    "antes": 55,
+    "ahora": 56
    },
    {
-    "t": "From Quantum Axiomatics to Quantum Conceptuality",
-    "antes": 7,
-    "ahora": 8
+    "t": "Feasibility of Organizations – A Refinement of Chemical Organization Theory with Application to P Systems",
+    "antes": 20,
+    "ahora": 21
    }
   ],
-  "obras_con_citas_nuevas": 21,
+  "obras_con_citas_nuevas": 5,
   "sellos": {}
  },
  "manual": {

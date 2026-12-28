@@ -1,6 +1,6 @@
 {
  "_nota": "Qué obras citan a cada una según OpenAlex (id de la obra -> ids que la citan; id que cita -> título y año). La usa el informe semanal para explicar los cambios de citas; la página no la lee.",
- "generado": "2026-12-21",
+ "generado": "2026-12-28",
  "obras": {
   "W1422654747": [
    "W2978564980",
@@ -302,7 +302,8 @@
    "W4406205538",
    "W7127283333",
    "W7172515406",
-   "W7223847411"
+   "W7223847411",
+   "W7254660148"
   ],
   "W2070160870": [
    "W1602618379",
@@ -852,7 +853,8 @@
    "W7154833633",
    "W7163417935",
    "W7163785407",
-   "W7214127220"
+   "W7214127220",
+   "W7254008520"
   ],
   "W2940907552": [
    "W3110625162",
@@ -1209,7 +1211,8 @@
    "W7172515406",
    "W7219957625",
    "W7221006175",
-   "W7242078279"
+   "W7242078279",
+   "W7254660148"
   ],
   "W4413080894": [
    "W4417215589",
@@ -2471,7 +2474,7 @@
    2018
   ],
   "W4236166796": [
-   "Stability Analysis of Linear θ-Method For Coupled Differential Equation with One Delay",
+   "Stability Analysis of Linear θ-Method for Coupled Differential Equation with One Delay",
    2019
   ],
   "W4239115278": [
@@ -3460,7 +3463,7 @@
   ],
   "W643874393": [
    "Evolutionary and Interpretive Archaeologies: A Dialogue",
-   2016
+   2011
   ],
   "W7105675256": [
    "Constitutional Physics: Empirical Validation of Aitiopoietic Cognition in Artificial Substrates",
@@ -4040,6 +4043,14 @@
   ],
   "W7252575635": [
    "Form diversity and architectural identity in residential façade design: evidence from traditional Baghdad houses",
+   2026
+  ],
+  "W7254008520": [
+   "A Contextual Updating Explanation for Entanglement and Bose-Einstein Statistics in Language",
+   2026
+  ],
+  "W7254660148": [
+   "Autocatalytic persistent subspaces as drivers of complexity in chemical flow networks",
    2026
   ],
   "W777486201": [
