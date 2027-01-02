@@ -1,6 +1,6 @@
 # Sitio de Tomás Veloz — prototipo
 
-Plantillas del sitio según el handoff de Claude Design (dirección «Grilla»), con datos reales obtenidos de las APIs.
+Plantillas del sitio según el diseño aprobado (dirección «Grilla»), con datos reales obtenidos de las APIs.
 
 | Archivo | Qué es |
 |---|---|
