@@ -26,3 +26,4 @@ Las decisiones no se borran. Si una cambia, se escribe una nueva que reemplaza a
 | [0012](0012-informe-semanal-de-cambios.md) | Informe semanal de cambios, con el motivo de cada uno | Aceptada | 2026-12-15 |
 | [0013](0013-textos-con-ia.md) | Textos redactados con IA: cada frase con su respaldo y dos filtros | Aceptada | 2026-12-16 |
 | [0014](0014-busqueda-web-de-actividades.md) | Búsqueda web de actividades: cada dato tal cual en la página original | Aceptada | 2026-12-17 |
+| [0015](0015-ubicacion-de-las-actividades.md) | Ubicación de las actividades en el mapa: solo nombres exactos y sin ambigüedad | Propuesta | 2027-01-01 |

@@ -58,6 +58,8 @@ const T = {
   'talks.note': ['The cards above were entered by hand. For them, the image is taken from the linked page (its preview image or the video thumbnail), always with credit; if there is none, the profile illustration is used.', 'Las tarjetas de arriba se cargaron a mano. En ellas, la imagen se toma de la página enlazada (su vista previa o la miniatura del video), siempre con crédito; si no hay, se usa la ilustración del perfil.'],
   webT: ['Found on the web', 'Encontradas en la web'],
   webSub: ['Every week a web search looks for pages that mention his talks, workshops and research stays. The title, date and place are copied from the original page and checked against it; anything doubtful is not published.', 'Cada semana una búsqueda web encuentra páginas que mencionan sus charlas, talleres y estadías. El título, la fecha y el lugar se copian de la página original y se comprueban con ella; lo dudoso no se publica.'],
+  webShort: ['Web, extracted with AI · {d}', 'Web, extraído con IA · {d}'],
+  enTotal: ['{n} in total', '{n} en total'], acercar: ['Zoom in to separate them', 'Acercar para separarlas'],
   webTx: ['Found on the web · data extracted with AI', 'Encontrado en la web · datos extraídos con IA'],
   webSrc: ['Found on the web · data extracted with AI · source: {d} · {f}', 'Encontrado en la web · datos extraídos con IA · fuente: {d} · {f}'],
   webNone: ['No activities found on the web yet.', 'Aún no se han encontrado actividades en la web.'],
@@ -603,12 +605,14 @@ function workPage() {
 }
 
 /* ---------- trayectoria ---------- */
-let year = null, playing = false, playTimer = null, map = null, markers = [], tiles = null, mapTiles = null;
+let year = null, playing = false, playTimer = null, map = null, puntos = [], capa = null, mostrado = new Map(), listas = new Map(), tiles = null, mapTiles = null;
 const parseY = s => { const m = String(s).match(/\d{4}/g) || []; return [+m[0], m[1] ? +m[1] : +m[0]]; };
 function places() {
   const out = DD.perfil.afiliaciones.filter(a => (a.anios || []).length).map(a => ({ n: a.n, c: [a.ciudad, a.pais].filter(Boolean).join(', '), ll: a.ll, a: a.anios[0], b: a.anios[a.anios.length - 1], k: 'aff' }));
   MAN.lu.forEach(x => { const [a, b] = parseY(x.y); out.push({ n: x.n, c: x.c || '', ll: okLL(x.ll) ? x.ll : null, a, b, k: 'ev' }); });
   MAN.aw.forEach(x => out.push({ n: L(x.t), c: x.o || '', ll: okLL(x.ll) ? x.ll : null, a: anio(x.y), b: anio(x.y), k: 'aw' }));
+  // Actividades encontradas en la web (ADR 0015): sin ubicación segura van igual en la lista y en el panel del año, sin punto en el mapa
+  WEB.forEach(w => out.push({ n: w.title, c: w.geo ? L(w.geo.c) : w.place || '', ll: w.geo && okLL(w.geo.ll) ? w.geo.ll : null, a: w.y, b: anio(w.fin) || w.y, k: 'ev', w }));
   orcidRows().ok.filter(r => r.k === 'edu' && (r.desde || r.hasta)).forEach(r => {
     const m = DD.perfil.afiliaciones.find(a => okLL(a.ll) && mismaInst(a.n, r.org));
     out.push({ n: `${r.rol} · ${r.org}`, c: (m ? [m.ciudad, m.pais] : [r.ciudad, r.pais]).filter(Boolean).join(', '), ll: m ? m.ll : null, a: r.desde || r.hasta, b: r.hasta || r.desde, k: 'edu' });
@@ -616,6 +620,8 @@ function places() {
   return out;
 }
 const KCOL = { aff: '--p-research', ev: '--p-coop', aw: '--p-inter', edu: '--p-free' };
+const pName = p => p.w && webHref(p.w) ? `<a href="${esc(webHref(p.w))}" target="_blank" rel="noopener">${esc(p.n)} ↗</a>` : esc(p.n);
+const pMeta = (p, rol) => p.w ? [p.c, L(p.w.kind), rol && L(p.w.rol), fRango(p.w.ini, p.w.fin)].filter(Boolean).map(esc).join(' · ') + `<br><span class="src">■ ${esc(t('webShort', { d: p.w.fuente }))}</span>` : '';
 const KLAB = { aff: 'kAff', ev: 'kEv', aw: 'kAw', edu: 'kEdu' };
 /* Formación y cargos desde ORCID (ADR 0011, datos incompletos):
    - sin lo esencial (institución; en formación, también el título) no se muestran;
@@ -653,14 +659,14 @@ function journeyPage() {
   const byY = Object.fromEntries(DD.perfil.por_anio), mx = Math.max(...Object.values(byY));
   const ys = []; for (let y = y0; y <= y1; y++) ys.push(y);
   const ps = places().sort((a, b) => b.a - a.a || b.b - a.b);
-  return `<div class="wrap page">${pageHead(t('nav.journey'), t('journey.sub'), prov(true, 'OpenAlex + ORCID', GEN))}
+  return `<div class="wrap page">${pageHead(t('nav.journey'), t('journey.sub'), [prov(true, 'OpenAlex + ORCID', GEN), WEB.length && prov(true, t('webTx'), (DD.fuentes.estado.tavily || {}).fecha)].filter(Boolean).join(' '))}
   <div class="jgrid"><div class="mapbox" id="mapbox" tabindex="0" aria-label="${t('nav.journey')}"><div id="map"><div class="bigyear" id="bigY">${year}</div></div>
     <div class="ctl"><button class="sq" type="button" data-y="-1" aria-label="${t('prevY')}">‹</button><button class="play" type="button" data-play>${playing ? t('pause') : t('play')}</button><button class="sq" type="button" data-y="1" aria-label="${t('nextY')}">›</button><span class="stat-t" id="playSt"></span></div>
     <div class="hist" role="slider" aria-valuemin="${y0}" aria-valuemax="${y1}" aria-valuenow="${year}" aria-label="${t('nav.journey')}">${ys.map(y => `<button type="button" data-year="${y}" style="height:${Math.max(8, (byY[y] || 0) / mx * 100)}%" aria-label="${y}"></button>`).join('')}</div>
     <div class="hlab">${ys.map(y => `<span>${y % 3 === y0 % 3 ? "'" + String(y).slice(2) : ''}</span>`).join('')}</div>
-    <div class="legend"><span><i style="background:var(--p-research)"></i>${t('kAff')}</span>${M(`<span><i style="background:var(--p-coop)"></i>${t('kEv')}</span><span><i style="background:var(--p-inter)"></i>${t('kAw')}</span>`)}${ps.some(p => p.k === 'edu' && okLL(p.ll)) ? `<span><i style="background:var(--p-free)"></i>${t('kEdu')}</span>` : ''}<span><i style="border:1.5px solid var(--muted)"></i>${t('pastYears')}</span><span>${t('stopsRM')}</span></div></div>
+    <div class="legend"><span><i style="background:var(--p-research)"></i>${t('kAff')}</span>${ps.some(p => p.k === 'ev') ? `<span><i style="background:var(--p-coop)"></i>${t('kEv')}</span>` : ''}${M(`<span><i style="background:var(--p-inter)"></i>${t('kAw')}</span>`)}${ps.some(p => p.k === 'edu' && okLL(p.ll)) ? `<span><i style="background:var(--p-free)"></i>${t('kEdu')}</span>` : ''}<span><i style="border:1.5px solid var(--muted)"></i>${t('pastYears')}</span><span>${t('stopsRM')}</span></div></div>
     <div class="ypanel" id="ypanel" aria-live="polite"></div></div>
-  <section class="sec"><h2 class="h2" style="margin-bottom:8px">${t('fullJ')}</h2><div class="tl">${ps.map(p => `<div><span class="y">${p.a}${p.b !== p.a ? '–' + (p.b >= NOW - 1 && p.k === 'aff' ? t('present') : p.b) : ''}</span><i style="background:var(${KCOL[p.k]})"></i><span><span class="t">${esc(p.n)}</span><br><span class="m">${[esc(p.c), t(KLAB[p.k])].filter(Boolean).join(' · ')}</span></span></div>`).join('')}</div></section>
+  <section class="sec"><h2 class="h2" style="margin-bottom:8px">${t('fullJ')}</h2><div class="tl">${ps.map(p => `<div><span class="y">${p.a}${p.b !== p.a ? '–' + (p.b >= NOW - 1 && p.k === 'aff' ? t('present') : p.b) : ''}</span><i style="background:var(${KCOL[p.k]})"></i><span><span class="t">${pName(p)}</span><br><span class="m">${pMeta(p, true) || [esc(p.c), t(KLAB[p.k])].filter(Boolean).join(' · ')}</span></span></div>`).join('')}</div></section>
   ${orcidSection()}</div>`;
 }
 function initMap() {
@@ -669,12 +675,16 @@ function initMap() {
   mapTiles = () => {
     if (!map) return;
     if (tiles) map.removeLayer(tiles);
-    tiles = window.L.tileLayer(`https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_${isDark() ? 'Dark' : 'Light'}_Gray_Base/MapServer/tile/{z}/{y}/{x}`, { attribution: 'Tiles &copy; Esri · Leaflet', maxZoom: 16 }).addTo(map);
+    tiles = window.L.tileLayer(`https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_${isDark() ? 'Dark' : 'Light'}_Gray_Base/MapServer/tile/{z}/{y}/{x}`, { attribution: 'Tiles &copy; Esri · GeoNames · Leaflet', maxZoom: 16 }).addTo(map);
   };
   mapTiles();
   const ps = places().filter(p => okLL(p.ll));
   map.fitBounds(ps.map(p => p.ll), { padding: [40, 40] });
-  markers = ps.map(p => ({ p, m: window.L.marker(p.ll, { keyboard: false }) }));
+  map.setMaxBounds([[-85, -540], [85, 540]]);  // sin franjas vacías arriba o abajo al alejarse
+  puntos = ps;
+  capa = window.L.layerGroup().addTo(map);
+  map.on('click', () => cerrarListas());
+  map.on('zoomend', () => pintarMapa(true));  // al acercar o alejar, los puntos se separan o se juntan
   setYear(year);
   fijarAltura();
   if (!reduced && !playing) play();
@@ -686,23 +696,155 @@ function setYear(y) {
   document.querySelectorAll('.hist button').forEach(b => { const v = +b.dataset.year; b.className = v === year ? 'cur' : v < year ? 'past' : ''; });
   $('.hist').setAttribute('aria-valuenow', year);
   $('#playSt').textContent = `${t(playing ? 'playing' : 'paused')} · ${year} ${t('of')} ${y0}–${y1}`;
-  markers.forEach(({ p, m }) => {
-    const active = p.a <= year && year <= p.b, past = p.b < year;
-    if (!active && !past) { if (map.hasLayer(m)) map.removeLayer(m); return; }
-    const cls = active ? `pin on${p.a === year ? ' ring' : ''}` : 'pin';
-    m.setIcon(window.L.divIcon({ className: '', html: `<div class="${cls}" style="--pc:var(${KCOL[p.k]})"></div>`, iconSize: active ? [16, 16] : [10, 10] }));
-    m.unbindTooltip();
-    if (active) m.bindTooltip(`${p.c.split(',')[0]} · ${p.n}${p.a === year ? ` (${t('new')})` : ''}`, { permanent: true, direction: 'right', className: 'plabel', offset: [10, 0] });
-    if (!map.hasLayer(m)) m.addTo(map);
-    m.setZIndexOffset(active ? 1000 : 0);
-  });
+  listas.clear();
+  pintarMapa();
   yearPanel();
+}
+/* Puntos del mapa. Lo de una misma ciudad va en un punto, con un cuadro por tipo. Las ciudades que a este zoom quedan
+   casi encima se juntan en un solo cuadrado grande que dice cuántas cosas hay («2 afiliaciones»); al acercar se separan. */
+const JUNTOS = 30;  // píxeles libres que necesitan dos ciudades para verse separadas
+const CUENTA = {
+  aff: [['affiliation', 'afiliación'], ['affiliations', 'afiliaciones']], ev: [['activity', 'actividad'], ['activities', 'actividades']],
+  aw: [['award', 'premio'], ['awards', 'premios']], edu: [['degree', 'título'], ['degrees', 'títulos']],
+};
+const tiposDe = xs => Object.keys(KCOL).filter(k => xs.some(p => p.k === k));
+const anchoDe = c => { const n = tiposDe(c.act).length; return n * 16 + (n - 1) * 18; };
+function ciudadesDe(y) {
+  const out = [];
+  puntos.filter(p => p.a <= y).forEach(p => {
+    let c = out.find(x => Math.abs(x.ll[0] - p.ll[0]) < 0.3 && Math.abs(x.ll[1] - p.ll[1]) < 0.3);
+    if (!c) out.push(c = { ll: p.ll, act: [], past: [] });
+    (y <= p.b ? c.act : c.past).push(p);
+  });
+  return out;
+}
+function agrupar(ciudades, z) {
+  const cs = ciudades.map(c => ({ c, x: map.project(c.ll, z), w: anchoDe(c) - 16 }));
+  const cerca = (a, b) => { const [i, d] = a.x.x <= b.x.x ? [a, b] : [b, a]; return Math.hypot(Math.max(0, d.x.x - i.x.x - i.w), d.x.y - i.x.y) < JUNTOS; };
+  let gs = [];
+  cs.forEach(n => { const toca = gs.filter(g => g.some(m => cerca(m, n))); gs = [...gs.filter(g => !toca.includes(g)), [...toca.flat(), n]]; });
+  return gs.map(g => ({
+    cs: g.map(n => n.c), act: g.flatMap(n => n.c.act),
+    ll: g.length === 1 ? window.L.latLng(g[0].c.ll) : map.unproject(g.reduce((s, n) => s.add(n.x), window.L.point(0, 0)).divideBy(g.length), z),
+  }));
+}
+const medir = (() => { let cx; return s => { cx = cx || document.createElement('canvas').getContext('2d'); cx.font = `600 12px ${getComputedStyle(document.body).fontFamily}`; return cx.measureText(s).width + 14; }; })();
+const cuenta = xs => tiposDe(xs).map(k => { const n = xs.filter(p => p.k === k).length; return `${n} ${L(CUENTA[k][n > 1 ? 1 : 0])}`; }).join(' · ');
+/* Lista desplegable de una etiqueta con varias cosas. listas guarda lo que la persona abrió o cerró este año;
+   si no tocó nada, con el mapa acercado (ZOOM_LISTA) y espacio libre aparece abierta. */
+const ZOOM_LISTA = 5, FILA = 46;
+function abrirLista(caja, abre) {
+  const b = caja.querySelector('button'), ul = caja.querySelector('ul');
+  b.setAttribute('aria-expanded', abre); ul.hidden = !abre;
+  caja.closest('.plabel').style.zIndex = abre ? 10 : '';
+  if (!abre) return;
+  ul.style.cssText = '';
+  const M = map.getContainer().getBoundingClientRect(), B = b.getBoundingClientRect(), abajo = M.bottom - B.bottom - 6, arriba = B.top - M.top - 6;
+  const sube = ul.offsetHeight > abajo && arriba > abajo;  // sin espacio abajo se abre hacia arriba
+  ul.classList.toggle('sube', sube);
+  ul.style.maxHeight = Math.max(60, sube ? arriba : abajo) + 'px';
+  const R = ul.getBoundingClientRect(), dx = R.right > M.right - 4 ? M.right - 4 - R.right : R.left < M.left + 4 ? M.left + 4 - R.left : 0;
+  if (dx && B.right > M.left && B.left < M.right) ul.style.translate = dx + 'px';
+}
+function cerrarListas(menos) {
+  document.querySelectorAll('#map .lista').forEach(c => { if (c !== menos && !c.querySelector('ul').hidden) { listas.set(c.dataset.k, false); abrirLista(c, false); } });
+}
+function etiquetaLista(g, texto) {
+  const caja = document.createElement('div'), varias = g.cs.length > 1;
+  caja.className = 'lista'; caja.dataset.k = g.k;
+  const tipo = p => p.w ? `${L(p.w.kind)} · ${fRango(p.w.ini, p.w.fin)}` : t(KLAB[p.k]);
+  caja.innerHTML = `<button type="button" aria-expanded="false">${esc(texto)}<span aria-hidden="true">▾</span></button><ul hidden>${[...g.act].sort((a, b) => Object.keys(KCOL).indexOf(a.k) - Object.keys(KCOL).indexOf(b.k))
+    .map(p => `<li><i style="background:var(${KCOL[p.k]})"></i><div><b>${pName(p)}</b><small>${esc([varias && p.k !== 'aw' ? p.c.split(',')[0] : '', tipo(p), p.a === year && !p.w ? t('new') : ''].filter(Boolean).join(' · '))}</small></div></li>`).join('')}</ul>`;
+  window.L.DomEvent.disableClickPropagation(caja);
+  const b = caja.querySelector('button');
+  b.addEventListener('click', () => {
+    const abre = b.getAttribute('aria-expanded') !== 'true';
+    if (abre && playing) { play(); listas.set(g.k, true); pintarMapa(); return; }  // en pausa: si no, el año cambia y la lista se va
+    cerrarListas(caja); listas.set(g.k, abre); abrirLista(caja, abre);
+  });
+  caja.addEventListener('keydown', e => { if (e.key === 'Escape') { listas.set(g.k, false); abrirLista(caja, false); b.focus(); } e.stopPropagation(); });
+  return caja;
+}
+function separar(g) {  // acerca lo justo para que cada ciudad del grupo tenga su propio cuadro
+  if (playing) play();
+  let z = map.getZoom() + 1;
+  while (z < 10 && agrupar(g.cs, z).length < g.cs.length) z++;
+  map.setView(g.ll, z, { animate: !reduced });
+}
+function pintarMapa(deZoom) {
+  if (!map || !capa) return;
+  capa.eachLayer(m => m.getTooltip()?.getElement()?.remove());  // sin esperar el desvanecido: se vería encima de la nueva
+  capa.clearLayers();
+  const ciudades = ciudadesDe(year), grupos = agrupar(ciudades.filter(c => c.act.length), map.getZoom());
+  const px = ll => map.latLngToContainerPoint(ll), tam = map.getSize(), antes = mostrado;
+  mostrado = new Map();
+  grupos.forEach(g => {
+    const c = px(g.ll), varias = g.cs.length > 1;
+    g.k = g.cs.map(x => x.ll.join(',')).join(';');
+    g.nuevo = g.act.some(p => p.a === year);
+    g.r = varias ? [c.x - 13, c.y - 13, c.x + 13, c.y + 13] : [c.x - 8, c.y - 8, c.x - 8 + anchoDe(g.cs[0]), c.y + 8];
+    g.cs.forEach(x => mostrado.set(String(x.ll), g.ll));
+  });
+  // Años anteriores: no se dibujan si quedan debajo de un cuadro activo
+  ciudades.filter(c => !c.act.length).forEach(c => {
+    const q = px(c.ll);
+    if (grupos.some(({ r }) => q.x > r[0] - 12 && q.x < r[2] + 12 && q.y > r[1] - 12 && q.y < r[3] + 12)) return;
+    capa.addLayer(window.L.marker(c.ll, { keyboard: false, interactive: false, icon: window.L.divIcon({ className: '', html: '<div class="pin"></div>', iconSize: [10, 10] }) }));
+  });
+  const ocupado = grupos.map(g => ({ g, r: g.nuevo ? [g.r[0] - 8, g.r[1] - 8, g.r[2] + 8, g.r[3] + 8] : g.r }));
+  const choca = (a, g) => ocupado.some(o => o.g !== g && a[0] < o.r[2] && a[2] > o.r[0] && a[1] < o.r[3] && a[3] > o.r[1]);
+  grupos.sort((a, b) => b.cs.length - a.cs.length).forEach(g => {
+    const varias = g.cs.length > 1, tipos = tiposDe(g.act), c = px(g.ll);
+    let textos, html;
+    if (varias) {
+      textos = [cuenta(g.act), t('enTotal', { n: g.act.length })];
+      const fondo = tipos.length === 1 ? `var(${KCOL[tipos[0]]})` : `linear-gradient(90deg,${tipos.map((k, i) => `var(${KCOL[k]}) ${i / tipos.length * 100}% ${(i + 1) / tipos.length * 100}%`).join(',')})`;
+      html = `<div class="pin on grupo${g.nuevo ? ' ring' : ''}" style="--pc:var(${KCOL[tipos[0]]});background:${fondo}">${g.act.length}</div>`;
+    } else {
+      const p = g.act.find(x => x.k === tipos[0]), lugar = g.act.find(x => x.k !== 'aw');
+      const nombre = p.w ? L(p.w.kind) : p.n, ciudad = lugar && lugar.c.split(',')[0];
+      textos = g.act.length > 1 ? [[ciudad, cuenta(g.act)].filter(Boolean).join(' · '), `${ciudad || ''} (${g.act.length})`.trim()]
+        : [`${p.k === 'aw' ? nombre : ciudad + ' · ' + nombre}${p.a === year ? ` (${t('new')})` : ''}`, ciudad || nombre];
+      html = tipos.map(k => `<div class="pin on${g.act.some(x => x.k === k && x.a === year) ? ' ring' : ''}" style="--pc:var(${KCOL[k]})"></div>`).join('');
+    }
+    // Etiqueta: la completa si cabe a la derecha o a la izquierda sin tapar nada; si no, solo la ciudad
+    const visible = c.x > 0 && c.x < tam.x && c.y > 0 && c.y < tam.y;
+    const op = textos.flatMap(s => ['right', 'left'].map(d => { const w = medir(s) + (g.act.length > 1 ? 16 : 0), x = d === 'right' ? g.r[2] + 8 : g.r[0] - 8 - w; return { s, d, r: [x, c.y - 11, x + w, c.y + 11] }; }));
+    const et = op.find(o => !choca(o.r, g) && (!visible || (o.r[0] >= 0 && o.r[2] <= tam.x))) || op.slice(-2).find(o => !choca(o.r, g)) || op[op.length - 2];
+    ocupado.push({ g, r: et.r });
+    const lista = g.act.length > 1 ? etiquetaLista(g, et.s) : null;
+    const cabe = [et.r[0], et.r[3], et.r[0] + 260, et.r[3] + g.act.length * FILA];
+    // De dónde viene cada ciudad cuando el zoom la separa o la junta
+    const origen = deZoom === true && !reduced ? [...new Map(g.cs.map(x => antes.get(String(x.ll))).filter(Boolean).map(q => [String(q), q])).values()] : [];
+    const desde = origen.map(q => px(q).subtract(c)), mueve = desde.length === 1 && Math.hypot(desde[0].x, desde[0].y) > 2, junta = desde.length > 1;
+    const m = window.L.marker(g.ll, {
+      keyboard: varias, interactive: varias, zIndexOffset: 1000, title: varias ? [...g.act.map(p => `${p.c.split(',')[0]} · ${p.n}`), t('acercar')].join('\n') : '',
+      icon: window.L.divIcon({ className: '', html: `<div class="pins">${junta ? desde.map(() => `<div class="pin on viaja" style="--pc:var(${KCOL[tipos[0]]})"></div>`).join('') : ''}${html}</div>`, iconSize: [g.r[2] - g.r[0], g.r[3] - g.r[1]], iconAnchor: [c.x - g.r[0], c.y - g.r[1]] }),
+    });
+    m.bindTooltip(lista || esc(et.s), { interactive: !!lista, opacity: 1, permanent: true, direction: et.d, className: 'plabel' + (varias ? ' total' : ''), offset: [et.d === 'right' ? g.r[2] - c.x + 2 : g.r[0] - c.x - 2, 0] });
+    capa.addLayer(m);
+    if (lista && (listas.get(g.k) ?? (!varias && visible && map.getZoom() >= ZOOM_LISTA && !choca(cabe, g)))) abrirLista(lista, true);
+    const el = m.getElement();
+    if (varias) {
+      el.setAttribute('aria-label', `${et.s}. ${t('acercar')}`);
+      m.on('click', () => separar(g));
+      el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); map.getContainer().focus({ preventScroll: true }); separar(g); } });
+    }
+    if (!mueve && !junta) return;
+    const ritmo = { duration: 550, easing: 'cubic-bezier(.2,.8,.2,1)' }, caja = el.querySelector('.pins');
+    if (mueve) caja.animate([{ transform: `translate(${desde[0].x}px,${desde[0].y}px)` }, { transform: 'none' }], ritmo);
+    else {
+      caja.querySelectorAll('.viaja').forEach((v, i) => { v.animate([{ transform: `translate(${desde[i].x}px,${desde[i].y}px)` }, { transform: 'none' }], ritmo).onfinish = () => v.remove(); });
+      caja.querySelector('.grupo').animate([{ transform: 'scale(.3)', opacity: 0 }, { transform: 'scale(.3)', opacity: 0, offset: .4 }, { transform: 'none', opacity: 1 }], ritmo);
+    }
+    m.getTooltip().getElement().animate([{ opacity: 0, offset: 0 }, { opacity: 0, offset: .6 }], ritmo);
+  });
 }
 function yearHtml(year) {
   const ps = places(), ws = VIS.filter(w => w.y === year);
   const act = ps.filter(p => p.a <= year && year <= p.b);
   const top = [...ws].sort((a, b) => (b.c || 0) - (a.c || 0))[0];
-  const grp = (k, title) => { const xs = act.filter(p => p.k === k); return xs.length ? `<div class="sub-eb">${title}</div>${xs.map(p => `<div class="yi"><i style="background:var(${KCOL[p.k]})"></i><div><div class="t">${esc(p.n)}${p.a === year ? `<span class="new">${t('new')}</span>` : ''}</div><div class="m">${[esc(p.c), p.b === year && year < NOW ? t('lastYear') : ''].filter(Boolean).join(' · ')}</div></div></div>`).join('')}` : ''; };
+  const grp = (k, title) => { const xs = act.filter(p => p.k === k); return xs.length ? `<div class="sub-eb">${title}</div>${xs.map(p => `<div class="yi"><i style="background:var(${KCOL[p.k]})"></i><div><div class="t">${pName(p)}${p.a === year && !p.w ? `<span class="new">${t('new')}</span>` : ''}</div><div class="m">${pMeta(p) || [esc(p.c), p.b === year && year < NOW ? t('lastYear') : ''].filter(Boolean).join(' · ')}</div></div></div>`).join('')}` : ''; };
   return `<div class="yh"><b>${year}</b><div class="n"><b>${ws.length}</b>${t('pubsYear')}</div></div>
     ${grp('aff', t('affs')) || `<p class="muted" style="font-size:14px;margin-top:14px">${t('noAff')}</p>`}${grp('ev', t('evs'))}${grp('aw', t('aws'))}${grp('edu', t('edus'))}
     ${top ? `<div class="sub-eb" style="border-top:1px solid var(--line);padding-top:14px">${t('topYear')}</div><div class="yi"><i style="background:var(--p-research)"></i><div><div class="t">${esc(top.t)}</div><div class="m">${esc(venue(top) || '')} · ${top.c ?? '—'} ${t('cites')} · ■ OpenAlex</div></div></div>` : ''}`;
@@ -958,7 +1100,7 @@ function route() {
   const h = decodeURIComponent(location.hash.slice(1)) || 'home';
   const [a, b] = h.split('/');
   clearInterval(playTimer); playing = false;
-  if (map) { map.remove(); map = null; markers = []; tiles = null; }
+  if (map) { map.remove(); map = null; puntos = []; capa = null; mostrado = new Map(); tiles = null; }
   let page = a, html;
   if (ADMIN && a === 'panel') {
     $('#app').innerHTML = panel(b || '');
