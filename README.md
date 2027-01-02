@@ -11,6 +11,8 @@ Plantillas del sitio según el diseño aprobado (dirección «Grilla»), con dat
 | `scripts/textos_ia.py` | Textos redactados con IA (Gemini) y los filtros que los comprueban |
 | `scripts/actividades_web.py` | Búsqueda web de charlas, talleres y estadías (Tavily + Gemini) y sus comprobaciones |
 | `scripts/ubicaciones.py` | Ciudad y coordenadas de esas actividades, para el mapa (GeoNames y OpenAlex) |
+| `scripts/antecedentes.py` | Proyectos y fondos, revisión por pares, volumen y páginas de cada publicación |
+| `scripts/cv.py` | CV en PDF, en español e inglés, con los mismos datos del sitio |
 | `contenido/*.json` | Lo que se carga por formulario: textos, perfiles, charlas, proyectos, escritos, correcciones |
 | `datos/*.json` | Lo que genera el recolector. No se edita a mano |
 | `datos/sitio.js` | Paquete que lee la página (contenido + datos) |
@@ -59,6 +61,8 @@ Si una fuente falla, se conservan sus sellos anteriores y la página de Fuentes 
 **Textos con IA.** La frase de la portada, la biografía y los textos de áreas y líneas los redacta Gemini a partir de los datos de ORCID y OpenAlex. Cada frase se comprueba con esos datos antes de publicarse, y un texto se reescribe solo cuando cambian los suyos; si Gemini no responde, quedan los anteriores. La clave se lee de `GEMINI_API_KEY`: en GitHub es un secreto del repositorio y en el computador va en `.env`. Para pedir que los reescriba todos: Actions → «Actualizar datos» → Run workflow, marcando «Reescribir los textos con IA» (o `--reescribir-textos` en el computador). Para que un texto no se genere y muestre lo cargado a mano, se agrega su identificador a `fijados` en `contenido/ia.json`. Detalle en la [decisión 0013](docs/tecnico/decisiones/0013-textos-con-ia.md).
 
 **Charlas y eventos desde la web.** Cada semana se buscan en la web (Tavily) páginas que mencionen charlas, talleres, seminarios y estadías de Tomás. De cada página, Gemini copia el título, la fecha y el lugar; el recolector comprueba que estén tal cual en la página, y otro modelo confirma la actividad. Lo dudoso no se publica, y lo publicado se conserva si un servicio falla. La clave se lee de `TAVILY_API_KEY` (secreto del repositorio en GitHub, `.env` en el computador). Para ocultar una actividad equivocada, se agrega su dirección a `excluir` en `contenido/busqueda_web.json`. Detalle en la [decisión 0014](docs/tecnico/decisiones/0014-busqueda-web-de-actividades.md).
+
+**CV en PDF.** Cada vez que se arma `datos/sitio.js` se generan también `datos/cv-es.pdf` y `datos/cv-en.pdf`, solo si los datos cambiaron. Hace falta Chrome o Edge (GitHub Actions ya trae Chrome); si no hay, quedan los anteriores. Solo van las publicaciones en las que Tomás figura como autor: para agregar una sin autores registrados que él confirmó, se pone su `id` en `incluir` de `contenido/cv.json`. Detalle en la [decisión 0016](docs/tecnico/decisiones/0016-cv-en-pdf.md).
 
 **Clave de OpenAlex.** Desde noviembre de 2026 OpenAlex cobra cada consulta contra un presupuesto diario. Sin clave, ese presupuesto es pequeño (US$ 0,10) y lo comparten todos los que salen por la misma IP, como pasa en GitHub Actions. Con una clave gratuita (https://openalex.org/settings/api) el presupuesto es de US$ 1 al día, de sobra para una ejecución semanal. La clave se lee de la variable de entorno `OPENALEX_API_KEY`; en GitHub va como secreto del repositorio con ese mismo nombre.
 

@@ -237,6 +237,18 @@ Qué cambió en el contenido en cada actualización y por qué ([0012](decisione
 
 `busqueda_web.json` guarda `paginas`: huella de la dirección → `fecha` y resultado (`con actividades`, `sin actividades`, `no es sobre él`, `no se pudo leer`, `repetida`). Solo la huella, porque muchas páginas hablan de otras personas. La página no lo lee.
 
+### 3.11 `cv-es.pdf`, `cv-en.pdf` y `cv.json`: CV en PDF
+
+Los genera `scripts/cv.py` ([decisión 0016](decisiones/0016-cv-en-pdf.md)). `cv.json` guarda la `fecha` de los datos del CV y `huellas` (una por idioma), para no repetirlo si nada cambió. `sitio.js` lleva solo la fecha.
+
+### 3.12 `antecedentes.json`: proyectos, revisión por pares y páginas
+
+Lo genera `scripts/antecedentes.py` ([decisión 0017](decisiones/0017-antecedentes-automaticos.md)).
+
+- `proyectos`: `t` título, `o` financista, `prog` programa, `cod` códigos, `ini` y `fin` años, `rol` (`responsable`, `investigador` o `financia`), `n` publicaciones que lo reconocen, `s` línea. En `sitio.js` se agrega `a_mano` si ya está en `contenido/proyectos.json`.
+- `revisiones`: `revista`, `n` revisiones, `desde` y `hasta`.
+- `biblio`: por id de obra, `vol`, `num` y `pag`.
+
 ## 4. Contenido editable (`contenido/`)
 
 | Archivo | Qué guarda | Campos principales | Origen hoy | Origen previsto |
@@ -246,6 +258,7 @@ Qué cambió en el contenido en cada actualización y por qué ([0012](decisione
 | `proyectos.json` | Proyectos y fondos | `k` tipo, `t`, `o` organización, `y`, `st` estado (`on` vigente, `done` terminado), `s` subárea, `also`, `d` | A mano (ORCID no tiene fondos) | ORCID + búsqueda web (semana 8) |
 | `eventos.json` | Charlas, talleres y residencias | `when`, `y`, `kind`, `title`, `place`, `s`, `also`, `d` | A mano; la búsqueda web agrega las suyas en `datos/actividades.json` | Búsqueda web |
 | `busqueda_web.json` | Configuración de la búsqueda web | `nombres`, `temas`, `en_sitios`, `contexto`, `dominios_excluidos`, `excluir` | A mano | Fijo |
+| `cv.json` | Configuración del CV en PDF | `incluir`: obras sin autores registrados que Tomás confirmó | A mano | Fijo |
 | `premios.json` | Premios y nombramientos | `y`, `t`, `o`, `ll` | A mano (ORCID no tiene distinciones) | ORCID + búsqueda web |
 | `lugares.json` | Residencias y eventos para el mapa | `n`, `c` ciudad, `ll`, `y`, `k` (`ev` = evento o residencia) | A mano | Búsqueda web |
 | `escritos.json` | Ensayos, revista y videos | `k`, `t`, `y`, `s`, `u` enlace, `d` | A mano | RSS de Medium y API de YouTube (semana 9) |

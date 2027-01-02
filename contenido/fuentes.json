@@ -5,8 +5,8 @@
       "n": "ORCID",
       "st": "ok",
       "what": [
-        "Publications, education and positions.",
-        "Publicaciones, formación y cargos."
+        "Publications, education, positions and peer review.",
+        "Publicaciones, formación, cargos y revisión por pares."
       ],
       "how": [
         "Public ORCID API, queried weekly with his ORCID iD. He keeps his ORCID up to date and the site follows.",
@@ -18,8 +18,8 @@
       "n": "OpenAlex",
       "st": "ok",
       "what": [
-        "Citations for each publication, h-index and i10-index, co-authors, and institutions with their location for the map.",
-        "Citas de cada publicación, índice h e i10, coautores, e instituciones con su ubicación para el mapa."
+        "Citations for each publication, h-index and i10-index, co-authors, grants, and institutions with their location for the map.",
+        "Citas de cada publicación, índice h e i10, coautores, proyectos y fondos, e instituciones con su ubicación para el mapa."
       ],
       "how": [
         "Open API with a free key. Works are matched to his author profile and merged with ORCID by DOI or title.",
@@ -31,8 +31,8 @@
       "n": "Crossref",
       "st": "ok",
       "what": [
-        "Verification seal: the publisher's official record confirms the DOI and the journal.",
-        "Sello de verificación: el registro oficial de la editorial confirma el DOI y la revista."
+        "Verification seal: the publisher's official record confirms the DOI and the journal. Also volume, pages and funding.",
+        "Sello de verificación: el registro oficial de la editorial confirma el DOI y la revista. También volumen, páginas y fondos."
       ],
       "how": [
         "Open API, by DOI. Corrects the journal when another source lists a repository instead.",

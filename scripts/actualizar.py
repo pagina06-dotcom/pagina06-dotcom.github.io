@@ -11,6 +11,8 @@ Consulta las fuentes académicas, une los duplicados y escribe:
   datos/actividades.json     charlas, talleres y estadías encontradas en la web (actividades_web.py)
   datos/busqueda_web.json    memoria de las páginas ya revisadas, solo con una huella de su dirección (no va a la página)
   datos/informe.json         cómo fue esta ejecución: etapas, tiempos, consultas y qué cambió (Mi panel)
+  datos/antecedentes.json    proyectos y fondos, revisión por pares, volumen y páginas (antecedentes.py)
+  datos/cv-es.pdf, cv-en.pdf  CV con los mismos datos del sitio (cv.py); datos/cv.json dice de cuándo es
   datos/sitio.js             publicaciones, perfil, fuentes e informe + contenido/*.json, listo para la página
 
 Uso:
@@ -20,6 +22,7 @@ Uso:
   python scripts/actualizar.py --solo-s2  solo reintenta Semantic Scholar (lo usa el flujo si pidió esperar)
   python scripts/actualizar.py --solo-web  solo busca charlas, talleres y estadías en la web
   python scripts/actualizar.py --solo-mapa  solo ubica en el mapa las actividades de la web que falten
+  python scripts/actualizar.py --solo-antecedentes  solo busca proyectos, revisión por pares, volumen y páginas
   python scripts/actualizar.py --aceptar-cambios  publica aunque haya cambios bruscos (tras revisarlos)
 
 Reglas: no se inventa nada. Si una fuente falla se conservan sus datos de la semana anterior;
@@ -45,6 +48,8 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 import actividades_web
+import antecedentes
+import cv
 import informe_semanal as semanal
 import textos_ia
 import ubicaciones
@@ -1138,6 +1143,21 @@ def ubicar_actividades():
     log(f"  {resumen}")
 
 
+def buscar_antecedentes(obras):
+    """Proyectos y fondos, revisión por pares, volumen y páginas (antecedentes.py)."""
+    t0, ruta = time.time(), os.path.join(DATOS, "antecedentes.json")
+    lineas = leer_json(os.path.join(CONTENIDO, "lineas.json"), {"reglas": []})
+
+    def linea(texto):  # la misma regla que las publicaciones
+        o = {"id": None, "t": texto, "temas": []}
+        asignar_lineas([o], {"reglas": lineas["reglas"]})
+        return "research." + o["linea"] if o["linea"] else None
+    datos, resumen = antecedentes.recolectar(HOY, obras, leer_json(ruta), pedir, oa_url, OPENALEX_AUTHOR, ORCID, linea, log)
+    escribir_json(ruta, datos)
+    etapa("Proyectos, revisión por pares y datos de cada publicación", t0, resumen)
+    log(f"  {resumen}")
+
+
 def solo_web():
     """--solo-web: busca actividades en la web sin consultar las demás fuentes."""
     ruta = os.path.join(DATOS, "fuentes.json")
@@ -1177,7 +1197,18 @@ def armar_paquete():
         vis = actividades_web.visibles(acts["actividades"], contenido.get("busqueda_web"))
         rep = actividades_web.repetidas(vis, (contenido.get("eventos") or {}).get("eventos", []))
         datos["actividades"] = [{**{k: v for k, v in a.items() if k != "respaldo"}, "a_mano": a["id"] in rep} for a in vis]
+    ant = leer_json(os.path.join(DATOS, "antecedentes.json"))
+    if ant:  # igual que las actividades: se marca lo que ya está cargado a mano
+        rep = antecedentes.repetidos(ant["proyectos"], (contenido.get("proyectos") or {}).get("proyectos", []))
+        datos["antecedentes"] = {**ant, "proyectos": [{**p, "a_mano": i in rep} for i, p in enumerate(ant["proyectos"])]}
     paquete = {"contenido": contenido, "datos": datos}
+    ruta_cv = os.path.join(DATOS, "cv.json")
+    previo = leer_json(ruta_cv)
+    hecho = cv.generar(paquete, DATOS, previo, log)
+    if hecho:
+        if hecho != previo:
+            escribir_json(ruta_cv, hecho)
+        datos["cv"] = {"fecha": hecho["fecha"]}
     with open(os.path.join(DATOS, "sitio.js"), "w", encoding="utf-8") as f:
         f.write("// Generado por scripts/actualizar.py. No editar a mano.\n")
         f.write("window.SITIO = ")
@@ -1202,6 +1233,7 @@ def main():
     ap.add_argument("--reescribir-textos", action="store_true", help="reescribe todos los textos con IA, aunque sus datos no cambiaran")
     ap.add_argument("--solo-web", action="store_true", help="solo busca charlas, talleres y estadías en la web")
     ap.add_argument("--solo-mapa", action="store_true", help="solo ubica en el mapa las actividades de la web que falten")
+    ap.add_argument("--solo-antecedentes", action="store_true", help="solo busca proyectos, revisión por pares, volumen y páginas")
     ap.add_argument("--aceptar-cambios", action="store_true", help="publica aunque haya cambios bruscos")
     ap.add_argument("--aviso", metavar="RUTA", help="archivo donde dejar el detalle si la actualización se retiene")
     ap.add_argument("--informe", metavar="RUTA", help="archivo donde dejar el informe semanal de cambios (Markdown)")
@@ -1218,6 +1250,10 @@ def main():
         return
     if a.solo_web:
         solo_web()
+        return
+    if a.solo_antecedentes:
+        buscar_antecedentes(leer_json(os.path.join(DATOS, "publicaciones.json"))["obras"])
+        armar_paquete()
         return
     if a.solo_mapa:
         ubicar_actividades()
@@ -1320,6 +1356,7 @@ def main():
     textos_nuevos = escribir_textos(perfil, obras, estado, a.reescribir_textos)
     actividades_nuevas = buscar_actividades(estado)
     ubicar_actividades()
+    buscar_antecedentes(obras)
     if semana:
         semana["textos"] = textos_nuevos
         semana["actividades"] = actividades_nuevas
