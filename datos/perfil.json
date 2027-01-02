@@ -182,28 +182,6 @@
    "k": "aff"
   },
   {
-   "id": "I132053463",
-   "n": "Université libre de Bruxelles",
-   "ciudad": "Brussels",
-   "pais": "Belgium",
-   "ll": [
-    50.85045,
-    4.34878
-   ],
-   "ror": "https://ror.org/01r9htc13",
-   "anios": [
-    2013,
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2021,
-    2024
-   ],
-   "k": "aff"
-  },
-  {
    "id": "I13897259",
    "n": "Universidad Andrés Bello",
    "ciudad": "Santiago",
