@@ -51,7 +51,18 @@
    "fecha": "2026-12-17",
    "s": "inter.phil",
    "also": [],
-   "perfil_ia": true
+   "perfil_ia": true,
+   "geo": {
+    "c": [
+     "Kyoto, Japan",
+     "Kioto, Japón"
+    ],
+    "ll": [
+     35.02107,
+     135.75385
+    ],
+    "de": "GeoNames"
+   }
   },
   {
    "kind": [
@@ -77,7 +88,18 @@
    "fecha": "2026-12-17",
    "s": "research.wicked",
    "also": [],
-   "perfil_ia": true
+   "perfil_ia": true,
+   "geo": {
+    "c": [
+     "Brussels, Belgium",
+     "Bruselas, Bélgica"
+    ],
+    "ll": [
+     50.85045,
+     4.34878
+    ],
+    "de": "GeoNames"
+   }
   },
   {
    "kind": [
@@ -105,7 +127,8 @@
    "also": [
     "research.found"
    ],
-   "perfil_ia": true
+   "perfil_ia": true,
+   "geo": null
   },
   {
    "kind": [
@@ -131,7 +154,18 @@
    "fecha": "2026-12-17",
    "s": "cooperation.acad",
    "also": [],
-   "perfil_ia": true
+   "perfil_ia": true,
+   "geo": {
+    "c": [
+     "Kyoto, Japan",
+     "Kioto, Japón"
+    ],
+    "ll": [
+     35.02107,
+     135.75385
+    ],
+    "de": "GeoNames"
+   }
   },
   {
    "kind": [
@@ -185,7 +219,15 @@
    "fecha": "2026-12-17",
    "s": "research.qc",
    "also": [],
-   "perfil_ia": true
+   "perfil_ia": true,
+   "geo": {
+    "c": "Oxford, United Kingdom",
+    "ll": [
+     51.75222,
+     -1.25596
+    ],
+    "de": "OpenAlex"
+   }
   },
   {
    "kind": [
@@ -237,7 +279,15 @@
    "fecha": "2026-12-17",
    "s": "inter.phil",
    "also": [],
-   "perfil_ia": true
+   "perfil_ia": true,
+   "geo": {
+    "c": "Brussels, Belgium",
+    "ll": [
+     50.85045,
+     4.34878
+    ],
+    "de": "OpenAlex"
+   }
   },
   {
    "kind": [
@@ -263,7 +313,18 @@
    "fecha": "2026-12-17",
    "s": "research.cot",
    "also": [],
-   "perfil_ia": true
+   "perfil_ia": true,
+   "geo": {
+    "c": [
+     "Sapporo, Japan",
+     "Sapporo, Japón"
+    ],
+    "ll": [
+     43.06667,
+     141.35
+    ],
+    "de": "GeoNames"
+   }
   },
   {
    "kind": [
@@ -291,7 +352,8 @@
    "also": [
     "cooperation.sust"
    ],
-   "perfil_ia": true
+   "perfil_ia": true,
+   "geo": null
   },
   {
    "kind": [
