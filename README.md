@@ -10,6 +10,7 @@ Plantillas del sitio según el handoff de Claude Design (dirección «Grilla»),
 | `scripts/informe_semanal.py` | Informe semanal: qué cambió en el contenido y por qué |
 | `scripts/textos_ia.py` | Textos redactados con IA (Gemini) y los filtros que los comprueban |
 | `scripts/actividades_web.py` | Búsqueda web de charlas, talleres y estadías (Tavily + Gemini) y sus comprobaciones |
+| `scripts/ubicaciones.py` | Ciudad y coordenadas de esas actividades, para el mapa (GeoNames y OpenAlex) |
 | `contenido/*.json` | Lo que se carga por formulario: textos, perfiles, charlas, proyectos, escritos, correcciones |
 | `datos/*.json` | Lo que genera el recolector. No se edita a mano |
 | `datos/sitio.js` | Paquete que lee la página (contenido + datos) |
@@ -40,6 +41,7 @@ python scripts/actualizar.py --rapido   # sin buscar arXiv por título
 python scripts/actualizar.py --sin-red  # solo rearma datos/sitio.js después de editar contenido/
 python scripts/actualizar.py --solo-textos  # solo reescribe los textos con IA que lo necesiten
 python scripts/actualizar.py --solo-web     # solo busca charlas, talleres y estadías en la web
+python scripts/actualizar.py --solo-mapa    # solo ubica en el mapa las actividades que falten
 python scripts/actualizar.py --aceptar-cambios  # publica aunque haya cambios bruscos, después de revisarlos
 python -m unittest discover pruebas     # pruebas automáticas (sin red)
 ```

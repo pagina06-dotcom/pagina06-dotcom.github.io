@@ -132,6 +132,19 @@
       "id": "tavily"
     },
     {
+      "n": "GeoNames",
+      "st": "ok",
+      "what": [
+        "City and coordinates of the activities found on the web, for the journey map.",
+        "Ciudad y coordenadas de las actividades encontradas en la web, para el mapa de la trayectoria."
+      ],
+      "how": [
+        "Open database of places (CC BY), queried through Open-Meteo; universities are located with OpenAlex. Only exact names are accepted. If a name could be more than one place, the activity is listed without a point on the map.",
+        "Base abierta de lugares (CC BY), consultada a través de Open-Meteo; las universidades se ubican con OpenAlex. Solo se aceptan nombres exactos. Si un nombre puede ser de más de un lugar, la actividad aparece sin punto en el mapa."
+      ],
+      "id": "geonames"
+    },
+    {
       "n": "Medium · YouTube",
       "st": "plan",
       "what": [

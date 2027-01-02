@@ -233,6 +233,7 @@ Qué cambió en el contenido en cada actualización y por qué ([0012](decisione
 | `perfil_ia` | `true` cuando la IA ya eligió el perfil; sin él, `s` viene de `lineas.json` y se vuelve a pedir |
 | `url`, `fuente`, `fecha` | Página original, su dominio y cuándo se encontró |
 | `respaldo` | La frase que lo nombra y el texto de la fecha, tal cual |
+| `geo` | Ubicación para el mapa ([decisión 0015](decisiones/0015-ubicacion-de-las-actividades.md)): `c` ciudad y país (texto o `[inglés, español]`), `ll` coordenadas y `de` fuente (`GeoNames` u `OpenAlex`). `null` si se buscó y no es segura; sin el campo, falta buscarla |
 
 `busqueda_web.json` guarda `paginas`: huella de la dirección → `fecha` y resultado (`con actividades`, `sin actividades`, `no es sobre él`, `no se pudo leer`, `repetida`). Solo la huella, porque muchas páginas hablan de otras personas. La página no lo lee.
 

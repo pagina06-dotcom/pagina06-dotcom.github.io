@@ -19,6 +19,7 @@ Uso:
   python scripts/actualizar.py --sin-red  solo vuelve a armar datos/sitio.js (tras editar contenido/)
   python scripts/actualizar.py --solo-s2  solo reintenta Semantic Scholar (lo usa el flujo si pidió esperar)
   python scripts/actualizar.py --solo-web  solo busca charlas, talleres y estadías en la web
+  python scripts/actualizar.py --solo-mapa  solo ubica en el mapa las actividades de la web que falten
   python scripts/actualizar.py --aceptar-cambios  publica aunque haya cambios bruscos (tras revisarlos)
 
 Reglas: no se inventa nada. Si una fuente falla se conservan sus datos de la semana anterior;
@@ -46,6 +47,7 @@ import xml.etree.ElementTree as ET
 import actividades_web
 import informe_semanal as semanal
 import textos_ia
+import ubicaciones
 
 ORCID = "0000-0003-3014-8340"
 OPENALEX_AUTHOR = "A5026723884"
@@ -96,7 +98,8 @@ NOMBRES = {"orcid": "ORCID", "openalex": "OpenAlex", "crossref": "Crossref", "da
 SERVIDORES = {"pub.orcid.org": "ORCID", "api.openalex.org": "OpenAlex", "api.crossref.org": "Crossref",
               "api.datacite.org": "DataCite", "api.semanticscholar.org": "Semantic Scholar",
               "api.zbmath.org": "zbMATH Open", "export.arxiv.org": "arXiv",
-              "generativelanguage.googleapis.com": "Gemini", "api.tavily.com": "Tavily"}
+              "generativelanguage.googleapis.com": "Gemini", "api.tavily.com": "Tavily",
+              "geocoding-api.open-meteo.com": "GeoNames"}
 SELLOS = ("crossref", "datacite", "s2", "zbmath", "arxiv", "dblp")
 
 
@@ -1121,11 +1124,26 @@ def buscar_actividades(estado):
     return [{"t": a["title"], "y": a["y"], "ini": a["ini"], "kind": a["kind"], "fuente": a["fuente"], "url": a["url"]} for a in nuevas]
 
 
+def ubicar_actividades():
+    """Ciudad y coordenadas de las actividades de la web, para el mapa (ubicaciones.py). Solo busca las que faltan."""
+    t0, ruta = time.time(), os.path.join(DATOS, "actividades.json")
+    acts = leer_json(ruta)
+    if not acts:
+        return
+    antes = json.dumps(acts)
+    resumen = ubicaciones.ubicar(acts["actividades"], pedir, oa_url, log)
+    if json.dumps(acts) != antes:
+        escribir_json(ruta, acts)
+    etapa("Ubicación de las actividades en el mapa", t0, resumen)
+    log(f"  {resumen}")
+
+
 def solo_web():
     """--solo-web: busca actividades en la web sin consultar las demás fuentes."""
     ruta = os.path.join(DATOS, "fuentes.json")
     fuentes = leer_json(ruta)
     buscar_actividades(fuentes["estado"])
+    ubicar_actividades()
     escribir_json(ruta, fuentes)
     armar_paquete()
 
@@ -1183,6 +1201,7 @@ def main():
     ap.add_argument("--solo-textos", action="store_true", help="solo reescribe los textos con IA que lo necesiten")
     ap.add_argument("--reescribir-textos", action="store_true", help="reescribe todos los textos con IA, aunque sus datos no cambiaran")
     ap.add_argument("--solo-web", action="store_true", help="solo busca charlas, talleres y estadías en la web")
+    ap.add_argument("--solo-mapa", action="store_true", help="solo ubica en el mapa las actividades de la web que falten")
     ap.add_argument("--aceptar-cambios", action="store_true", help="publica aunque haya cambios bruscos")
     ap.add_argument("--aviso", metavar="RUTA", help="archivo donde dejar el detalle si la actualización se retiene")
     ap.add_argument("--informe", metavar="RUTA", help="archivo donde dejar el informe semanal de cambios (Markdown)")
@@ -1199,6 +1218,10 @@ def main():
         return
     if a.solo_web:
         solo_web()
+        return
+    if a.solo_mapa:
+        ubicar_actividades()
+        armar_paquete()
         return
 
     t_inicio = time.time()
@@ -1296,6 +1319,7 @@ def main():
 
     textos_nuevos = escribir_textos(perfil, obras, estado, a.reescribir_textos)
     actividades_nuevas = buscar_actividades(estado)
+    ubicar_actividades()
     if semana:
         semana["textos"] = textos_nuevos
         semana["actividades"] = actividades_nuevas

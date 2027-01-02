@@ -348,6 +348,9 @@ h1,h2,h3,p{margin:0}
 .yi .t{font-weight:600;line-height:1.35}
 .yi .m{font-size:13px;color:var(--muted)}
 .new{font:400 10.5px var(--mono);border:1px solid var(--ink);padding:1px 6px;margin-left:8px;vertical-align:2px}
+.yi .t a,.tl .t a{text-decoration:none}
+.yi .t a:hover,.tl .t a:hover{text-decoration:underline}
+.yi .src,.tl .src{font:400 11px var(--mono)}
 .tl{border-top:1px solid var(--line);margin-top:20px}
 .tl div{display:grid;grid-template-columns:200px 36px 1fr;padding:16px 0;border-bottom:1px solid var(--line)}
 .tl .y{font:400 13px var(--mono)}
@@ -355,12 +358,36 @@ h1,h2,h3,p{margin:0}
 .tl .t{font-weight:600;font-size:16.5px}
 .tl .m{font-size:14px;color:var(--muted)}
 @media (max-width:1150px){.jgrid{grid-template-columns:1fr}}
+@media (min-width:1151px){.mapbox{position:sticky;top:16px}}
 @media (max-width:760px){#map{height:260px}.bigyear{font-size:40px}.tl div{grid-template-columns:90px 24px 1fr}}
 .pin{width:10px;height:10px;border:1.5px solid var(--muted);background:var(--map-bg)}
+.pins{display:flex;gap:18px}
 .pin.on{width:16px;height:16px;border:0;background:var(--pc)}
 .pin.ring{box-shadow:0 0 0 7px var(--map-bg),0 0 0 8px var(--pc)}
+.pin.grupo{width:26px;height:26px;display:grid;place-items:center;color:var(--surface);font:600 14px/1 var(--mono);cursor:pointer}
+.pin.viaja{position:absolute;left:5px;top:5px}
+.leaflet-marker-icon:focus-visible .grupo{outline:2px solid var(--ink);outline-offset:3px}
 .leaflet-tooltip.plabel{background:var(--surface);color:var(--ink);border:0;border-radius:0;box-shadow:none;font:600 12px var(--sans);padding:2px 6px}
 .leaflet-tooltip.plabel::before{display:none}
+.lista{position:relative}
+.lista button{all:unset;cursor:pointer;display:block;white-space:nowrap}
+.lista button span{display:inline-block;margin-left:5px;transition:transform .2s}
+.lista button[aria-expanded="true"] span{transform:rotate(180deg)}
+.lista button:hover{text-decoration:underline;text-underline-offset:3px}
+.lista button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.lista ul{position:absolute;top:calc(100% + 2px);left:-6px;box-sizing:border-box;width:max-content;min-width:calc(100% + 12px);max-width:260px;overflow:auto;margin:0;padding:4px 0;list-style:none;background:var(--surface);border:1px solid var(--line);white-space:normal;animation:baja .2s ease-out}
+.lista ul[hidden]{display:none}
+.lista ul.sube{top:auto;bottom:calc(100% + 2px)}
+.leaflet-tooltip-left .lista ul{left:auto;right:-6px}
+.lista li{display:flex;gap:8px;padding:6px 10px}
+.lista li i{width:10px;height:10px;flex:none;margin-top:4px}
+.lista li b{display:block;font:600 12.5px/1.35 var(--sans)}
+.lista li b a{color:inherit;text-decoration:none}
+.lista li b a:hover{text-decoration:underline}
+.lista li small{display:block;font:400 11.5px/1.4 var(--sans);color:var(--muted)}
+@media (max-width:760px){#map:has(.lista ul:not([hidden])) .bigyear{visibility:hidden}}  /* la lista abierta quedaría debajo del año */
+@keyframes baja{from{opacity:0;transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.lista ul{animation:none}.lista button span{transition:none}}
 .leaflet-container{font-family:var(--sans);background:var(--map-bg)}
 .leaflet-control-attribution{font:400 10px var(--mono)!important}
 
